@@ -1,18 +1,21 @@
 local moran = require("moran")
 local Top = {}
 
-local MEMO = {}
-
 local kNoExclude = 0
 local kCharTrad = 1 -- t | f
 local kCharSimp = 2 -- t | j
 local kCharBoth = 3 -- t | f | j
 local kCharExtended = 4
 
+local MEMO = {
+    bucket = {},
+    size = 0,
+    cap = 3000,
+}
+
 function Top.init(env)
     env.charset = ReverseLookup("moran_charset")
     env.memo = MEMO
-    env.memo_cap = 3000
 
     local charset = env.engine.schema.config:get_string("moran/charset") or "both"
     if charset == "simp" then
@@ -69,21 +72,20 @@ function Top.InCharset(env, text, filter_cs)
 end
 
 function Top.CodepointInCharset(env, codepoint)
-    if env.memo[codepoint] ~= nil then
-        return env.memo[codepoint]
+    if not moran.unicode_code_point_is_chinese(codepoint) then
+        return kCharBoth
     end
-    if #env.memo > env.memo_cap then
-        local cnt = 0
-        for k, _ in pairs(env.memo) do
-            env.memo[k] = nil
-            cnt = cnt + 1
-            if cnt >= env.memo_cap / 2 then
+    if env.memo.bucket[codepoint] ~= nil then
+        return env.memo.bucket[codepoint]
+    end
+    if env.memo.size >= env.memo.cap then
+        for k in pairs(env.memo.bucket) do
+            env.memo.bucket[k] = nil
+            env.memo.size = env.memo.size - 1
+            if env.memo.size <= env.memo.cap / 2 then
                 break
             end
         end
-    end
-    if not moran.unicode_code_point_is_chinese(codepoint) then
-        return kCharBoth
     end
     local res = env.charset:lookup(utf8.char(codepoint))
     if res == nil or res == '' then
@@ -95,7 +97,8 @@ function Top.CodepointInCharset(env, codepoint)
     elseif res == 'j' then
         res = kCharSimp
     end
-    env.memo[codepoint] = res
+    env.memo.bucket[codepoint] = res
+    env.memo.size = env.memo.size + 1
     return res
 end
 
