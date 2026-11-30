@@ -34,6 +34,31 @@ function Module.open_rime_file(rel_path, pathsep)
     return nil
 end
 
+local function freeze_aux_table(codes, max_cp)
+    -- string.pack and string.unpack are only available on Lua 5.3+.
+    -- If they are not supported, just don't freeze the table.
+    if string.pack == nil or string.unpack == nil then
+        return codes
+    end
+    local offsets, values = {}, {}
+    local pos = 1
+    for cp = 0, max_cp + 1 do
+        offsets[cp + 1] = string.pack("<I4", pos)
+        local value = codes[cp]
+        if value then
+            values[#values + 1] = value
+            pos = pos + #value
+        end
+    end
+    local index, data = table.concat(offsets), table.concat(values)
+    return setmetatable({}, {
+        __index = function(_, cp)
+            if cp > max_cp then return nil end
+            local first, after = string.unpack("<I4I4", index, cp * 4 + 1)
+            if first < after then return data:sub(first, after - 1) end
+        end})
+end
+
 ---Load zrmdb.txt bundled with the standard Moran distribution.
 ---@return table<integer,table<string>>?
 function Module.load_zrmdb()
@@ -47,15 +72,24 @@ function Module.load_zrmdb()
         return nil
     end
     local aux_table = {}
+    local max_cp = 0
     for line in file:lines() do
         local key, value = line:match("^(.+)\t(.+)$")
         key = utf8.codepoint(key)
         if key and value then
             aux_table[key] = " " .. value
+            if key > max_cp then max_cp = key end
         end
     end
     file:close()
-    Module.aux_table = aux_table
+    -- freeze_aux_table could be inlined, but that way produces more
+    -- memory garbage.
+    Module.aux_table = freeze_aux_table(aux_table, max_cp)
+
+    -- collect intermediate garbage immediately
+    file = nil
+    aux_table = nil
+    collectgarbage("collect")
     return Module.aux_table
 end
 
