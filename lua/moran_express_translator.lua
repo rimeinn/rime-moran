@@ -331,6 +331,9 @@ function top.func(input, seg, env)
                 else
                     table.insert(deferred_set, cand)
                 end
+                if not ijrq_enabled and #immediate_set >= env.ijrq_defer then
+                    break
+                end
             end
             for i = 1, math.min(env.ijrq_defer, #immediate_set) do
                 top.output(env, immediate_set[i])
@@ -340,6 +343,11 @@ function top.func(input, seg, env)
             end
             for i = math.min(env.ijrq_defer, #immediate_set) + 1, #immediate_set do
                 top.output(env, immediate_set[i])
+            end
+            if not ijrq_enabled then
+                for cand in smart_iter do
+                    top.output(env, cand)
+                end
             end
         end
     end

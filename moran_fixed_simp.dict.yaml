@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261127"
+version: "20261129"
 sort: original
 columns:
   - text
@@ -63744,6 +63744,8 @@ P站	pvj
 启蒙主义	qmvy
 虔	qmw
 千瓦	qmwa
+前文	qmwf
+千问	qmwf
 前往	qmwh
 千门万户	qmwh
 虔	qmwh
