@@ -35,6 +35,11 @@ function Module.open_rime_file(rel_path, pathsep)
 end
 
 local function freeze_aux_table(codes, max_cp)
+    -- string.pack and string.unpack are only available on Lua 5.3+.
+    -- If they are not supported, just don't freeze the table.
+    if string.pack == nil or string.unpack == nil then
+        return codes
+    end
     local offsets, values = {}, {}
     local pos = 1
     for cp = 0, max_cp + 1 do
@@ -77,9 +82,14 @@ function Module.load_zrmdb()
         end
     end
     file:close()
-    -- the function could be inlined, but that way produces more
+    -- freeze_aux_table could be inlined, but that way produces more
     -- memory garbage.
     Module.aux_table = freeze_aux_table(aux_table, max_cp)
+
+    -- collect intermediate garbage immediately
+    file = nil
+    aux_table = nil
+    collectgarbage("collect")
     return Module.aux_table
 end
 
