@@ -4,7 +4,7 @@
 
 ---
 name: moran_fixed
-version: "20261127"
+version: "20261129"
 sort: by_weight
 columns:
   - text
@@ -65579,6 +65579,8 @@ P站	pvj
 啓蒙主義	qmvy
 瓩	qmw
 千瓦	qmwa
+前文	qmwf
+千問	qmwf
 前往	qmwh
 千門萬戶	qmwh
 虔	qmwh
