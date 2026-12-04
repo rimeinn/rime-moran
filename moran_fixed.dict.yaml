@@ -4,7 +4,7 @@
 
 ---
 name: moran_fixed
-version: "20261129"
+version: "20261206"
 sort: by_weight
 columns:
   - text
@@ -4301,7 +4301,6 @@ AVL樹	avlu
 白蘭	bllj
 篳路藍縷	blll
 白臉	bllm
-博麗靈夢	bllm
 白磷	blln
 敗落	bllo
 擺輪	bllp
@@ -23977,7 +23976,6 @@ F盤	fpj
 顧命大臣	gmdi
 關門大吉	gmdj
 革命道路	gmdl
-古明地戀	gmdl
 國民黨反動派	gmdp
 國美電器	gmdq
 國民黨人	gmdr
@@ -51862,7 +51860,7 @@ JK制服	jkvf
 來者不善，善者不來	lvbl
 濾波	lvbo
 戀棧不去	lvbq
-率部	lvbu
+呂布	lvbu
 來者不善	lvbu
 率兵	lvby
 來之不易	lvby
@@ -110864,7 +110862,7 @@ WiFi	wifi
 遠遠高於	yygy
 有一個朋友	yygy
 廮	yygy
-營	yyh
+熒	yyh
 影后	yyhb
 熒	yyhb
 伊于胡底	yyhd
@@ -110881,6 +110879,7 @@ WiFi	wifi
 英豪	yyhk
 嬰孩	yyhl
 瀛海	yyhl
+營	yyh
 依樣畫葫蘆	yyhl
 鶯	yyhn
 嫈	yyhn
