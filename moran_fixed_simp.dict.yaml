@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261129"
+version: "20261206"
 sort: original
 columns:
   - text
@@ -4176,7 +4176,6 @@ AVL树	avlu
 白兰	bllj
 筚路蓝缕	blll
 白脸	bllm
-博丽灵梦	bllm
 白磷	blln
 败落	bllo
 摆轮	bllp
@@ -23262,7 +23261,6 @@ F盘	fpj
 顾命大臣	gmdi
 关门大吉	gmdj
 革命道路	gmdl
-古明地恋	gmdl
 国民党反动派	gmdp
 国美电器	gmdq
 国民党人	gmdr
@@ -50353,7 +50351,7 @@ JK制服	jkvf
 来者不善，善者不来	lvbl
 滤波	lvbo
 恋栈不去	lvbq
-率部	lvbu
+吕布	lvbu
 来者不善	lvbu
 率兵	lvby
 来之不易	lvby
