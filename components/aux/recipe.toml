@@ -1,0 +1,9 @@
+[recipe]
+id = "aux"
+name = "輔篩"
+description = "輔助碼篩選爲主的輸入方式"
+dependencies = [":common", ":lib", ":components/chars"]
+
+[install]
+source = ["*.yaml"]
+assets = ["lua/**"]

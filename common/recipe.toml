@@ -1,0 +1,7 @@
+[recipe]
+id = "common"
+name = "通用配置框架"
+description = "各方案共享的通用配置框架"
+
+[install]
+source = ["*.yaml", "*.txt"]

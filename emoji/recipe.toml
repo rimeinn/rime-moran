@@ -1,0 +1,6 @@
+[recipe]
+name = "Emoji"
+description = "Emoji maintained by Project Moran"
+
+[install]
+assets = ["opencc/moran_emoji.ocd2", "opencc/moran_emoji.json"]
