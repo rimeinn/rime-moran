@@ -3,33 +3,30 @@
 local Module = {}
 
 ---A more robust io.open
+---Search the user data dir, then the shared data dir, then well-known
+---system dirs. Errors are only logged when the file is found nowhere.
 ---@param rel_path string a relative path
 function Module.open_rime_file(rel_path, pathsep)
-    -- Case 1: user dir
-    local path = rime_api.get_user_data_dir() .. pathsep .. rel_path
-    local file, err = io.open(path)
-    if file then
-        return file
-    else
-        log.error('moran: failed to open ' .. path .. ', error: ' .. err)
+    local dirs = { rime_api.get_user_data_dir() }
+    if rime_api.get_shared_data_dir then
+        table.insert(dirs, rime_api.get_shared_data_dir())
+    end
+    if pathsep ~= '\\' then
+        table.insert(dirs, '/usr/local/share/rime-data')
+        table.insert(dirs, '/usr/share/rime-data')
     end
 
-    -- Case 2: shared dir
-    if pathsep == '\\' then
-        return nil
-    end
-    local prefixes = {
-        '/usr/local/share/rime-data/',
-        '/usr/share/rime-data/'
-    }
-    for _, prefix in pairs(prefixes) do
-        path = prefix .. rel_path
-        file, err = io.open(path)
+    local errors = {}
+    for _, dir in ipairs(dirs) do
+        local path = dir .. pathsep .. rel_path
+        local file, err = io.open(path)
         if file then
             return file
-        else
-            log.error('moran: failed to open ' .. path .. ', error: ' .. err)
         end
+        table.insert(errors, 'moran: failed to open ' .. path .. ', error: ' .. tostring(err))
+    end
+    for _, msg in ipairs(errors) do
+        log.error(msg)
     end
     return nil
 end
