@@ -7,7 +7,7 @@
   + These skills may be found at https://github.com/rimeinn/agent-skills/ . If you couldn't find them locally, request for their installation, or directly read them from GitHub.
 - If user's choice of moran schema is undecided, confirm which schema the user is asking about, and always refer to the documentation.
 - Check if this is a git repo.
-  + If it is, first check if it's on the main branch. The main branch is for development. It can be turned into a "trad" distribution by running `make quick`.
+  + If it is, first check if it's on the main branch. The main branch is for development. Run `make dist` to assemble the flat traditional distribution in `dist/`.
 - Check if the directory is actually a user Rime directory.
   + If it is, both the "User Customization" and "Development" sections apply.
   + If the directory is not a user Rime directory, only "Development" applies.
@@ -80,6 +80,14 @@ This gate may be skipped only when the requested change is directly documented a
   + Common dev tasks: https://moran.rimeinn.org/book/develop/cheatsheet.md
   + Schemagen.py usage: https://moran.rimeinn.org/book/develop/schemagen/index.md
 
+### Packaging
+
+- Each component owns its install globs and direct dependencies in `recipe.toml`. Register its public name in the root catalog for both variants.
+- Distribution builds require the Plum 2 `rime` CLI on PATH or in `~/.rime/bin/`. Set `RIME` to an absolute executable path to override it. Run `make quick` followed by `rime install` at the repository root for local development. Plum follows relative paths in the component recipes directly. Distribution builds fetch the selected model through Plum’s `octagram-hant` or `octagram-hans` recipe.
+- `make dist` uses Plum to install directly into the flat distribution directory. `config/gen_catalog.py` combines all named recipes into `dist/catalog.toml`. `config/legacy/recipe.toml` supplies the standalone package entry point. `make_simp_dist.sh` applies simplified conversion to that layout.
+- Plum uses default globs when a source or asset list is empty. Keep the corresponding exclusions for components that install only one category.
+- Character data and generators live in `components/chars/`. Use the root Make targets to rebuild dependent dictionaries and OpenCC data.
+
 ### Commit message conventions
 
 - Follow the repository's existing commit style. Prefer short imperative subjects with a lowercase prefix such as `dict:`, `dict(chai):`, `fix:`, `fix(lua):`, `ci:`, `docs:`, `feat:` when applicable.
@@ -98,5 +106,5 @@ This gate may be skipped only when the requested change is directly documented a
 - Keep dictionary blocks sorted by the code column. Do not append entries to the end of the file unless that is the correct block and sorted position.
 - Respect block boundaries. Three-character words belong in the three-word block, longer phrases in the main phrase block, and special/test blocks should stay separate.
 - When editing entries whose code contains a fly-key pattern (`wz -> wk`, `xq -> xo`, `qx -> qo`), update the corresponding fly-key region as well. For example, changing the order of `ihwz` entries also requires checking the generated/parallel `ihwk` entries.
-- When adding a new decomposition for a character in `tools/data/moran_chai.txt`, keep existing decompositions unless the issue explicitly says the old decomposition is wrong and should be removed.
-- For intelligent/sentence dictionary additions without an explicit code, add them to `moran.words.dict.yaml` at the end of the first block after the YAML header.
+- When adding a new decomposition for a character in `components/chars/source/moran_chai.txt`, keep existing decompositions unless the issue explicitly says the old decomposition is wrong and should be removed.
+- For intelligent/sentence dictionary additions without an explicit code, add them to `dicts/moran.words.dict.yaml` at the end of the first block after the YAML header.

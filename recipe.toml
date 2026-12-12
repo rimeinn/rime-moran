@@ -1,0 +1,12 @@
+[recipe]
+id = "rime-moran"
+
+[install]
+source = ["*.yaml"]
+assets = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "moran_custom_phrases.txt",
+]
+exclude = ["recipe.yaml", "*.custom.yaml"]

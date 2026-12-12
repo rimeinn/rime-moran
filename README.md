@@ -15,6 +15,8 @@
 
 配方：℞ `rimeinn/rime-moran@simp` 簡化字版 ([線上試用](https://moran.rimeinn.org/zh-Hans/demo/))
 
+> 用 Plum 2 可按組件安裝。例如，`rime install rimeinn/rime-moran@main:fixed variant=hans` 安裝簡化字字詞模式及其依賴。省略 `variant` 時使用傳承字。在開發目錄中須先執行 `make quick`。
+
 本項目爲基於自然碼（雙拼和輔助碼）的、原生支持傳承字的 Rime 方案，簡稱「魔然」。它試圖在「漢字字形」、「效率和確定性」與「輸入體驗」之間取得平衡。具有[多種模式](https://github.com/rimeinn/rime-moran/wiki/%E5%90%84%E8%BC%B8%E5%85%A5%E6%A8%A1%E5%BC%8F%E8%AA%AA%E6%98%8E)、[五重反查](https://github.com/rimeinn/rime-moran/wiki/%E6%95%99%E7%A8%8B#%E5%85%B6%E4%BA%94%E6%9B%B0%E4%BA%94%E9%87%8D%E5%8F%8D%E6%9F%A5)、八萬字、百萬詞庫和多種快捷輸入功能。詳情請參閱[本項目維基](https://github.com/rimeinn/rime-moran/wiki)。
 
 > [!TIP]
@@ -37,10 +39,11 @@ https://github.com/user-attachments/assets/ca8a8c1f-d076-47de-94b0-4e935a99a516
 
 # 方案維護
 
-master 分支可使用如下命令進行日常維護：
+main 分支可使用如下命令進行日常維護：
 
 ```bash
-make quick                           # 快速更新單字信息
+make quick                           # 生成碼表及 OpenCC 資料
+rime install                         # 安裝本地傳承字版
 make dict                            # 更新詞庫中的輔助碼
 make dist                            # 產生純淨方案到 ./dist 目錄下
 make dist DESTDIR=~/Library/Rime     # 將方案拷貝到 DESTDIR
@@ -48,4 +51,4 @@ make test                            # 執行單元測試
 ./make_simp_dist.sh                  # 產生簡體版方案到 ./dist 目錄下
 ```
 
-注意：master 分支必須首先 `make quick` 後才能部署。
+修改 YAML、Lua 或配方後，重新執行 `rime install` 即可。若修改了生成器的輸入資料，請先執行 `make quick`。也可單獨安裝組件及其依賴，例如 `rime install ./components/fixed`。
