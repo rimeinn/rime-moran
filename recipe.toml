@@ -9,4 +9,14 @@ assets = [
   "*.gram",
   "moran_custom_phrases.txt",
 ]
-exclude = ["recipe.yaml", "*.custom.yaml"]
+exclude = [
+  "recipe.yaml",
+  "*.custom.yaml",
+  # 默認安裝 :standard。
+  # 以下由 :prelude、:squirrel 或 :full 安裝。
+  "default.yaml",
+  "key_bindings.yaml",
+  "punctuation.yaml",
+  "symbols.yaml",
+  "squirrel.yaml",
+]
