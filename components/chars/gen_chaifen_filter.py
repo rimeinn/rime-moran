@@ -1,6 +1,6 @@
 # gen_chai_filter.py -- 生成拆分濾鏡數據
 
-from utils import *
+from components.chars.utils import *
 
 for char in all_chars:
     tip = ''

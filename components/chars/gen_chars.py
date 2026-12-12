@@ -1,9 +1,9 @@
 # gen_chars.py -- 生成單字表
-
 import argparse
+from pathlib import Path
 
-from utils import *
-from zrmify import zrmify
+from components.chars.utils import *
+from tools.zrmify import zrmify
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--simplified', action='store_true')
@@ -16,7 +16,7 @@ else:
 
 print('# 自動生成，請勿編輯。')
 print("# AUTO-GENERATED. DO NOT EDIT.")
-header = open('tools/data/chars.dict.yaml').read()
+header = open(Path(__file__).parent / 'source/chars.dict.yaml').read()
 header = header.replace('YYYYmmdd', get_chars_version())
 print(header)
 

@@ -2,6 +2,7 @@
 
 import re
 from collections import defaultdict
+from pathlib import Path
 
 RE_ENTRY = re.compile(r"^([^\t#][^\t]*)\t([a-z]+)(?=\t|$)")
 
@@ -27,5 +28,5 @@ def gen_sogou(input_path, output_path):
 
 
 if __name__ == "__main__":
-    gen_sogou("moran_fixed.dict.yaml", "魔然繁_搜狗.txt")
-    gen_sogou("moran_fixed_simp.dict.yaml", "魔然简_搜狗.txt")
+    gen_sogou(Path(__file__).parent / "moran_fixed.dict.yaml", "魔然繁_搜狗.txt")
+    gen_sogou(Path(__file__).parent / "moran_fixed_simp.dict.yaml", "魔然简_搜狗.txt")

@@ -1,0 +1,17 @@
+[recipe]
+id = "tiger"
+dependencies = [
+  "../chars",
+]
+
+[install]
+source = [
+  "tiger.dict.yaml",
+  "tiger.schema.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

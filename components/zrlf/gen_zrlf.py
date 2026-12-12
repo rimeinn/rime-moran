@@ -1,8 +1,8 @@
 # gen_zrlf.py -- 生成兩分詞庫
-
 import argparse
+from pathlib import Path
 
-from utils import *
+from components.chars.utils import *
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--simplified', action='store_true')
@@ -35,9 +35,9 @@ columns:
   - code
   - weight
   - comment
-...'''.format(get_modified_date('tools/data/zrlf.txt').strftime('%y%m%d')))
+...'''.format(get_modified_date(Path(__file__).parent / 'data/zrlf.txt').strftime('%y%m%d')))
 
-for parts in tsv_reader('tools/data/zrlf.txt'):
+for parts in tsv_reader(Path(__file__).parent / 'data/zrlf.txt'):
     word = parts[0]
     code = parts[1]
     freq = char_freq_table.get(word, 0)

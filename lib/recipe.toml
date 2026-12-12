@@ -1,0 +1,25 @@
+[recipe]
+id = "lib"
+dependencies = [
+  "../components/chars",
+]
+
+[install]
+exclude = [
+  "*.yaml",
+  "*.txt",
+]
+assets = [
+  "lua/moran.lua",
+  "lua/moran_disable_phrase_memory.lua",
+  "lua/moran_fix_filter.lua",
+  "lua/moran_hint_filter.lua",
+  "lua/moran_ijrq_filter.lua",
+  "lua/moran_number.lua",
+  "lua/moran_pin.lua",
+  "lua/moran_processor.lua",
+  "lua/moran_reorder_filter.lua",
+  "lua/moran_shijian.lua",
+  "lua/moran_unicode.lua",
+  "lua/moran_unicode_display_filter.lua",
+]

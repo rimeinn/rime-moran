@@ -1,0 +1,132 @@
+# NOTE: 該 catalog 將各組件 recipe 分發到對應的 trad 和 simp 分支上。
+# 本地開發只使用各組件及頂層的 recipe.toml。
+# trad 和 simp 分支使用的頂層 catalog.toml 則由 gen_catalog.py 生成。
+
+########################################################################
+# 已構建的分發分支
+########################################################################
+[recipes.moran-hant]
+source = "rimeinn/rime-moran@trad"
+
+[recipes.moran-hans]
+source = "rimeinn/rime-moran@simp"
+
+########################################################################
+# 本地數據
+########################################################################
+[recipes.all]
+name = "全量安裝"
+dependencies = [
+  "moran-{variant}:full",
+  "octagram-{variant}",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.aux]
+name = "輔篩模式"
+dependencies = [
+  "moran-{variant}:aux",
+  "octagram-{variant}",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.chars]
+name = "單字與拆分提示"
+dependencies = ["moran-{variant}:chars"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.charset]
+name = "字符集過濾"
+dependencies = ["moran-{variant}:charset"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.common]
+name = "通用配置"
+dependencies = ["moran-{variant}:common"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.dicts]
+name = "整句詞庫"
+dependencies = ["moran-{variant}:dicts"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.emoji]
+name = "Emoji"
+dependencies = ["moran-{variant}:emoji"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.english]
+name = "英語輸入"
+dependencies = ["moran-{variant}:english"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.fixed]
+name = "字詞模式"
+dependencies = ["moran-{variant}:fixed"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.japanese]
+name = "簡易日語"
+dependencies = [
+  "moran-{variant}:japanese",
+  "octagram-{variant}",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.lib]
+name = "共享 Lua 模組"
+dependencies = ["moran-{variant}:lib"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.moran]
+name = "默認模式"
+dependencies = [
+  "moran-{variant}:moran",
+  "octagram-{variant}",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.orthography]
+name = "字形轉換"
+dependencies = ["moran-hant:orthography"]
+
+[recipes.moran-prelude]
+name = "魔然預設配置"
+source = "./config/prelude"
+
+[recipes.sentence]
+name = "整句模式"
+dependencies = [
+  "moran-{variant}:sentence",
+  "octagram-{variant}",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.squirrel]
+name = "鼠鬚管配置"
+source = "./config/frontend/squirrel"
+
+[recipes.tiger]
+name = "虎碼單字"
+dependencies = ["moran-{variant}:tiger"]
+params.variant = { default = "hant", values = ["hant", "hans"] }
+
+[recipes.zrlf]
+name = "自然兩分"
+dependencies = ["moran-{variant}:zrlf"]
+params.variant = { default = "hant", values = ["hant", "hans"] }

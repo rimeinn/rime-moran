@@ -1,0 +1,14 @@
+[recipe]
+id = "zrlf"
+
+[install]
+source = [
+  "zrlf.dict.yaml",
+  "zrlf.schema.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

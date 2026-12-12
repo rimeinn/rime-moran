@@ -1,0 +1,14 @@
+[recipe]
+id = "charset"
+dependencies = [
+  "../../lib",
+]
+
+[install]
+source = [
+  "moran_charset.dict.yaml",
+  "moran_charset.schema.yaml",
+]
+assets = [
+  "lua/moran_charset_filter.lua",
+]

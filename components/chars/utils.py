@@ -1,10 +1,11 @@
 import os
 from collections import OrderedDict, defaultdict
 from datetime import datetime
+from pathlib import Path
 from typing import Iterable, Iterator, Tuple, overload
 
 
-def tsv_reader(path: str) -> Iterator[list[str]]:
+def tsv_reader(path: str | Path) -> Iterator[list[str]]:
     """Yield each line which is parsed as list of strings. """
     with open(path, 'r') as f:
         for line in f:
@@ -27,9 +28,9 @@ def get_keys(parts: list[str], key_indices: int | Iterable[int]) -> str | Tuple[
 
 
 @overload
-def read_tsv(path: str, key_indices: int, value_index: int) -> dict[str, str]: ...
+def read_tsv(path: str | Path, key_indices: int, value_index: int) -> dict[str, str]: ...
 @overload
-def read_tsv(path: str, key_indices: Iterable[int], value_index: int) -> dict[tuple[str, ...], str]: ...
+def read_tsv(path: str | Path, key_indices: Iterable[int], value_index: int) -> dict[tuple[str, ...], str]: ...
 def read_tsv(path, key_indices, value_index):
     """Read a TSV file into a dict."""
     res: dict[str | tuple[str, ...], str] = OrderedDict()
@@ -46,9 +47,9 @@ def read_tsv(path, key_indices, value_index):
     return res
 
 @overload
-def read_tsv_many(path: str, key_indices: int, value_index: int) -> dict[str, list[str]]: ...
+def read_tsv_many(path: str | Path, key_indices: int, value_index: int) -> dict[str, list[str]]: ...
 @overload
-def read_tsv_many(path: str, key_indices: Iterable[int], value_index: int) -> dict[tuple[str, ...], list[str]]: ...
+def read_tsv_many(path: str | Path, key_indices: Iterable[int], value_index: int) -> dict[tuple[str, ...], list[str]]: ...
 def read_tsv_many(path, key_indices, value_index):
     res: dict[str | tuple[str, ...], list[str]] = defaultdict(list)
     for parts in tsv_reader(path):
@@ -58,11 +59,11 @@ def read_tsv_many(path, key_indices, value_index):
     return res
 
 
-pinyin_table = read_tsv_many('tools/data/chars.txt', 0, 1)
-freq_trad_table = read_tsv('tools/data/chars.txt', (0, 1), 2)
-freq_simp_table = read_tsv('tools/data/chars.txt', (0, 1), 3)
-chai_table = read_tsv('tools/data/moran_chai.txt', (0, 1), 2)
-aux_table = read_tsv_many('tools/data/moran_chai.txt', 0, 1)
+pinyin_table = read_tsv_many(Path(__file__).parent / 'source/chars.txt', 0, 1)
+freq_trad_table = read_tsv(Path(__file__).parent / 'source/chars.txt', (0, 1), 2)
+freq_simp_table = read_tsv(Path(__file__).parent / 'source/chars.txt', (0, 1), 3)
+chai_table = read_tsv(Path(__file__).parent / 'source/moran_chai.txt', (0, 1), 2)
+aux_table = read_tsv_many(Path(__file__).parent / 'source/moran_chai.txt', 0, 1)
 
 
 # 僅考慮有讀音的字
@@ -76,8 +77,8 @@ def get_modified_date(file_path):
 
 
 def get_chars_version():
-    chaidate = get_modified_date('tools/data/moran_chai.txt')
-    charsdate = get_modified_date('tools/data/chars.txt')
+    chaidate = get_modified_date(Path(__file__).parent / 'source/moran_chai.txt')
+    charsdate = get_modified_date(Path(__file__).parent / 'source/chars.txt')
     return max(chaidate, charsdate).strftime('%Y%m%d')
 
 

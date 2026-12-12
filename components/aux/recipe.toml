@@ -2,8 +2,18 @@
 id = "aux"
 name = "輔篩"
 description = "輔助碼篩選爲主的輸入方式"
-dependencies = [":common", ":lib", ":components/chars"]
+dependencies = [
+  "../../dicts",
+  "../fixed",
+  "../english",
+  "../charset",
+  "../tiger",
+]
 
 [install]
-source = ["*.yaml"]
-assets = ["lua/**"]
+source = [
+  "moran_aux.schema.yaml",
+]
+assets = [
+  "lua/moran_aux_translator.lua",
+]

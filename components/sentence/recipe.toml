@@ -1,0 +1,24 @@
+[recipe]
+id = "sentence"
+dependencies = [
+  "../../common",
+  "../../lib",
+  "../../dicts",
+  "../charset",
+  "../english",
+  "../tiger",
+  "../zrlf",
+  "../../emoji",
+  "../../orthography",
+]
+
+[install]
+source = [
+  "moran_sentence.schema.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

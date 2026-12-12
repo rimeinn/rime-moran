@@ -1,0 +1,19 @@
+[recipe]
+id = "chars"
+dependencies = [
+  "../../common",
+]
+
+[install]
+source = [
+  "moran.chars.dict.yaml",
+  "moran_reverse.schema.yaml",
+]
+assets = [
+  "lua/moran_charset_comment_filter.lua",
+  "lua/zrmdb.txt",
+  "opencc/moran_chaifen.json",
+  "opencc/moran_pinyinhint.json",
+  "opencc/moran_chaifen.ocd2",
+  "opencc/moran_pinyinhint.ocd2",
+]

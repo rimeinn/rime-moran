@@ -1,0 +1,16 @@
+[recipe]
+id = "orthography"
+
+[install]
+exclude = [
+  "*.yaml",
+  "*.txt",
+]
+assets = [
+  "opencc/moran_s2dzing.json",
+  "opencc/moran_t2dzing.json",
+  "opencc/moran_t2s.json",
+  "opencc/moran_TSCharacters.ocd2",
+  "opencc/moran_dzing_variants.ocd2",
+  "opencc/moran_TSPhrases.txt",
+]

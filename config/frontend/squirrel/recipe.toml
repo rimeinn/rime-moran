@@ -1,0 +1,13 @@
+[recipe]
+id = "squirrel"
+
+[install]
+source = [
+  "squirrel.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

@@ -1,0 +1,12 @@
+[recipe]
+id = "full"
+dependencies = [
+  "../components/hybrid",
+  "../components/aux",
+  "../components/japanese",
+  "./prelude",
+  "./frontend/squirrel",
+]
+
+[install]
+exclude = ["**"]

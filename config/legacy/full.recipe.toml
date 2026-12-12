@@ -1,0 +1,6 @@
+[recipe]
+dependencies = [
+  ":standard",
+  ":prelude",
+  ":squirrel",
+]

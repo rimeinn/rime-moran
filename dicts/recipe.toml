@@ -1,0 +1,21 @@
+[recipe]
+id = "dicts"
+dependencies = [
+  "../components/chars",
+]
+
+[install]
+source = [
+  "moran.extended.dict.yaml",
+  "moran.base.dict.yaml",
+  "moran.computer.dict.yaml",
+  "moran.moe.dict.yaml",
+  "moran.tencent.dict.yaml",
+  "moran.words.dict.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

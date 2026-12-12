@@ -11,10 +11,10 @@ sync_moe.py -- 同步上游萌百詞條
 import re
 from collections import defaultdict
 
-import requests
-from utils import *
-
 import opencc
+import requests
+
+from components.chars.utils import *
 
 t2s = opencc.OpenCC('t2s.json')
 s2t = opencc.OpenCC('s2t.json')

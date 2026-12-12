@@ -45,7 +45,7 @@ def main() -> None:
     if len(sys.argv) > 1:
         target_path = Path(sys.argv[1])
     else:
-        target_path = Path(__file__).resolve().parent.parent / "opencc" / "moran_emoji.txt"
+        target_path = Path(__file__).resolve().parent / "opencc" / "moran_emoji.txt"
 
     if not target_path.exists():
         print(f"[ERROR] File not found: {target_path}", file=sys.stderr)

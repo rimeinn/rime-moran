@@ -3,10 +3,10 @@
 # 本項目詞庫自提交至 rime/rime-essay 後，承衆高手校對糾錯。本腳本自動
 # 從 rime-essay 拉取修改到項目詞庫中。
 
-import pandas as pd
-from rime_dict import base_dict, latest_essay
-
 import opencc
+import pandas as pd
+
+from tools.rime_dict import base_dict, latest_essay
 
 CC = opencc.OpenCC('t2s.json')
 def normalize(s):
@@ -35,7 +35,7 @@ new_base.loc[new_base['text'].isin(change_map.keys()), 'text'] = \
     new_base.loc[new_base['text'].isin(change_map.keys()), 'text'].map(change_map)
 
 print('Writing...')
-with open('../moran.base.dict.yaml', 'w') as f:
+with open('dicts/moran.base.dict.yaml', 'w') as f:
     for _, row in new_base.iterrows():
         if not row['is_entry']:
             f.write(f"{row['line']}\n")

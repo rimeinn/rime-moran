@@ -3,18 +3,15 @@
 set -e
 set -x
 
-# 若 BUILD_TYPE 为 github，则在准备完内容后直接退出，由 GitHub 负责 zip 打包。
-# 否则调用 7z 产生 7z 包。
-BUILD_TYPE="$1"
-
-TOPDIR=$(realpath .)
+TOPDIR=$(cd "$(dirname "$0")" && pwd)
+cd "$TOPDIR"
 
 ########################################################################
-# 从 git HEAD 中产生 dist 目录
+# 从当前源码生成 dist 目录
 ########################################################################
 rm -rf dist
-make dist
-cp -a tools dist
+make dist VARIANT=hans
+export PYTHONPATH="$TOPDIR"
 cd dist
 
 ########################################################################
@@ -23,8 +20,8 @@ cd dist
 # 成以简体字频为准的码表。
 ########################################################################
 echo 更新单字字频...
-uv run tools/gen_chars.py --simplified > moran.chars.dict.yaml
-uv run tools/gen_zrlf.py --simplified > zrlf.dict.yaml
+uv run --project "$TOPDIR" python -m components.chars.gen_chars --simplified > moran.chars.dict.yaml
+uv run --project "$TOPDIR" python -m components.zrlf.gen_zrlf --simplified > zrlf.dict.yaml
 
 ########################################################################
 # 替换辅助码
@@ -40,17 +37,16 @@ compact_dicts=(
 )
 
 simplifyDict() {  # 将 $1 中的所有汉字繁转简
-    cp $1 $1.bak
-    opencc -c opencc/moran_t2s.json -i $1.bak -o $1
-    rm $1.bak
+    cp "$1" "$1.bak"
+    opencc -c opencc/moran_t2s.json -i "$1.bak" -o "$1"
+    rm "$1.bak"
 }
 
 for dict in "${compact_dicts[@]}"; do
-    simplifyDict $dict &
+    simplifyDict "$dict"
 done
-wait
 
-uv run tools/update_compact_dicts.sh yes
+"$TOPDIR/dicts/update_compact_dicts.sh" yes .
 
 ########################################################################
 # 替換碼表
@@ -68,10 +64,6 @@ perl -i -pe 's/dictionary: moran_fixed/dictionary: moran_fixed_simp/' moran.sche
 # 简体版中首选使用简体八股文模型
 ########################################################################
 echo 替换简体语法模型...
-rm zh-hant-t-essay-bg{c,w}.gram
-wget 'https://github.com/lotem/rime-octagram-data/raw/hans/zh-hans-t-essay-bgc.gram' -O zh-hans-t-essay-bgc.gram &
-wget 'https://github.com/lotem/rime-octagram-data/raw/hans/zh-hans-t-essay-bgw.gram' -O zh-hans-t-essay-bgw.gram &
-wait
 perl -i -pe 's/zh-hant-t-essay-bgw/zh-hans-t-essay-bgw/' moran.yaml
 perl -i -pe 's/zh-hant-t-essay-bgc/zh-hans-t-essay-bgc/' moran.yaml
 
@@ -95,8 +87,8 @@ done
 ########################################################################
 opencc_dict -i opencc/moran_emoji.ocd2 -o opencc/moran_emoji.txt -f ocd2 -t text
 simplifyDict opencc/moran_emoji.txt
-sort -k 1,1 -u opencc/moran_emoji.txt > /tmp/moran_emoji.txt
-mv /tmp/moran_emoji.txt opencc/moran_emoji.txt
+sort -k 1,1 -u opencc/moran_emoji.txt > opencc/moran_emoji.sorted
+mv opencc/moran_emoji.sorted opencc/moran_emoji.txt
 opencc_dict -i opencc/moran_emoji.txt -o opencc/moran_emoji.ocd2 -f text -t ocd2
 rm -f opencc/moran_emoji.txt
 
@@ -109,12 +101,3 @@ simplifyDict lua/moran_charset_comment_filter.lua
 simplifyDict lua/moran_pin.lua
 simplifyDict lua/moran_processor.lua
 simplifyDict moran_custom_phrases.txt
-
-########################################################################
-# 打包
-########################################################################
-cd ..
-echo 打包...
-
-# 清除工具
-rm -rf dist/tools

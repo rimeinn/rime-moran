@@ -1,0 +1,17 @@
+[recipe]
+id = "japanese"
+dependencies = [
+  "../hybrid",
+]
+
+[install]
+source = [
+  "moran_japanese.dict.yaml",
+  "moran_japanese.schema.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

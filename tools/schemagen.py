@@ -10,18 +10,21 @@
 #
 
 import argparse
+import sys
 import traceback
 from collections import *
 from itertools import *
 from operator import *
+from pathlib import Path
 from typing import Any
 
-import flypyify
+import opencc
 import regex
-import zrmify
 from pypinyin import lazy_pinyin
 
-import opencc
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools import flypyify, zrmify
 
 double_pinyin_choices = ['zrm', 'flypy']
 auxiliary_code_choices = ['zrm', 'user']
@@ -93,7 +96,7 @@ def to_auxiliary_codes(char):
     if not auxiliary_table:
         match args.auxiliary_code:
             case 'zrm':
-                auxiliary_table = read_zrmdb_table('tools/data/zrmdb.txt')
+                auxiliary_table = read_zrmdb_table(Path(__file__).resolve().parents[1] / 'components/chars/lua/zrmdb.txt')
             case 'user':
                 auxiliary_table = read_zrmdb_table('tools/data/userdb.txt')
             case _:

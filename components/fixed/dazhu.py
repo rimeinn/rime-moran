@@ -4,8 +4,12 @@ import os
 import re
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 import opencc
+
+FIXED = Path(__file__).resolve().parent
+COMPONENTS = FIXED.parent
 
 
 class FakeOpenCC:
@@ -72,7 +76,7 @@ def make_opencc(config):
     if not config:
         return FakeOpenCC()
     cwd = os.getcwd()
-    os.chdir('opencc')
+    os.chdir(COMPONENTS.parent / 'orthography/opencc')
     cc = opencc.OpenCC(config)
     os.chdir(cwd)
     return cc
@@ -108,7 +112,7 @@ def main(args):
             table.add(word, stem)
 
     # additional symbols
-    with open('moran_fixed.symbols.dict.yaml', 'r') as f:
+    with open(FIXED / 'moran_fixed.symbols.dict.yaml', 'r') as f:
         for l in f:
             matches = re.findall(r'(.*)\t(o[a-z]+)', l)
             if not matches: continue
@@ -116,7 +120,7 @@ def main(args):
             table.add(char, code)
 
     # additional chars
-    with open('moran.chars.dict.yaml', 'r') as f:
+    with open(COMPONENTS / 'chars/moran.chars.dict.yaml', 'r') as f:
         for l in f:
             matches = re.findall(r'^([^\t]+)\t([a-z]+;[a-z]+)\t(\d+)', l)
             if not matches: continue
@@ -125,7 +129,7 @@ def main(args):
             table.add(char, ''.join(code.split(';')) + 'o', w)
 
     # liangfen
-    with open('zrlf.dict.yaml', 'r') as f:
+    with open(COMPONENTS / 'zrlf/zrlf.dict.yaml', 'r') as f:
         for l in f:
             matches = re.findall(r'([^\t]+)\t([a-z]+)', l)
             if not matches: continue
@@ -141,7 +145,7 @@ def main(args):
     #         table.add(char, 'obh' + code)
 
     # 拆分表
-    with open('opencc/moran_chaifen.txt', 'r') as f:
+    with open(COMPONENTS / 'chars/opencc/moran_chaifen.txt', 'r') as f:
         for l in f:
             try:
                 [zi, chai] = l.strip().split('\t')
@@ -154,7 +158,7 @@ def main(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--dict', default='moran_fixed.dict.yaml', help='簡碼碼表文件')
+    parser.add_argument('--dict', default=FIXED / 'moran_fixed.dict.yaml', help='簡碼碼表文件')
     parser.add_argument('--opencc', '-c',
                         default='moran_t2s.json',
                         help='轉換詞表（空表示不轉換）')

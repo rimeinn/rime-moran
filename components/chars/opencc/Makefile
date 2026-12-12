@@ -1,5 +1,7 @@
 OCD2_FILES=moran_chaifen.ocd2 moran_pinyinhint.ocd2
 
+all: $(OCD2_FILES)
+
 %.ocd2: %.txt
 	opencc_dict -i $< -o $@ -f text -t ocd2
 

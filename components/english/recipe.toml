@@ -1,0 +1,15 @@
+[recipe]
+id = "english"
+dependencies = [
+  "../../common",
+  "../../lib",
+]
+
+[install]
+source = [
+  "moran_english.dict.yaml",
+  "moran_english.schema.yaml",
+]
+assets = [
+  "lua/moran_english.lua",
+]

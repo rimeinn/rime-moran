@@ -1,0 +1,16 @@
+[recipe]
+id = "prelude"
+
+[install]
+source = [
+  "default.yaml",
+  "key_bindings.yaml",
+  "punctuation.yaml",
+  "symbols.yaml",
+]
+exclude = [
+  "lua/**",
+  "opencc/**",
+  "*.gram",
+  "rime.lua",
+]

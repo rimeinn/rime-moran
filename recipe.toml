@@ -1,0 +1,12 @@
+[recipe]
+id = "rime-moran"
+dependencies = [
+  "./config",
+  "octagram-hant",
+  "bopomofo",
+  "cangjie",
+  "stroke",
+]
+
+[install]
+exclude = ["**"]

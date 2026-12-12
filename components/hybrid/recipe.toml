@@ -1,0 +1,14 @@
+[recipe]
+id = "moran"
+dependencies = [
+  "../sentence",
+  "../fixed",
+]
+
+[install]
+source = [
+  "moran.schema.yaml",
+]
+assets = [
+  "lua/moran_express_translator.lua",
+]

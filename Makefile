@@ -1,105 +1,41 @@
-DESTDIR ?= $(abspath ./dist)
+DESTDIR ?= $(CURDIR)/dist
 
-quick: chars zrmdb chaifen opencc zrlf octagram
-dict: update-compact-dicts
+quick: chars zrmdb zrlf opencc
 all: quick dict
+dict: update-compact-dicts
 
-lint-python:
-	uv run --group dev ruff check tools
-	uv run --group dev mypy tools
+chars zrmdb chaifen mdict:
+	$(MAKE) -C components/chars $@
 
-############
-# 單字信息 #
-############
-chars_output := moran.chars.dict.yaml opencc/moran_chaifen.txt lua/zrmdb.txt
-chars: moran.chars.dict.yaml
-zrlf: zrlf.dict.yaml
-zrmdb: lua/zrmdb.txt
-chaifen: opencc/moran_chaifen.txt
+zrlf:
+	$(MAKE) -C components/zrlf
 
-moran.chars.dict.yaml: tools/data/chars.txt tools/data/moran_chai.txt tools/gen_chars.py
-	uv run tools/gen_chars.py > $@
-zrlf.dict.yaml: tools/data/zrlf.txt tools/gen_zrlf.py
-	uv run tools/gen_zrlf.py > $@
-lua/zrmdb.txt: tools/data/moran_chai.txt tools/gen_zrmdb.py
-	uv run tools/gen_zrmdb.py > $@
-opencc/moran_chaifen.txt: tools/data/moran_chai.txt tools/gen_chaifen_filter.py
-	uv run tools/gen_chaifen_filter.py > $@
-
-##########
-# OpenCC #
-##########
 opencc: chaifen
-	make -C opencc
+	$(MAKE) -C components/chars opencc
+	$(MAKE) -C emoji/opencc
+	$(MAKE) -C orthography/opencc
 
-########
-# 詞庫 #
-########
-update-compact-dicts:
-	uv run ./tools/update_compact_dicts.sh
+update-compact-dicts: zrmdb
+update-compact-dicts sync-essay:
+	$(MAKE) -C dicts $@
 
-sync-essay:
-	uv run tools/sync_essay.py
+dazhu: chars zrlf opencc
+	$(MAKE) -C components/fixed dazhu
 
-############
-# 語言模型 #
-############
-octagram: zh-hant-t-essay-bgc.gram zh-hant-t-essay-bgw.gram
-
-zh-hant-t-essay-bgc.gram:
-	wget -nc 'https://github.com/lotem/rime-octagram-data/raw/hant/zh-hant-t-essay-bgc.gram'
-
-zh-hant-t-essay-bgw.gram:
-	wget -nc 'https://github.com/lotem/rime-octagram-data/raw/hant/zh-hant-t-essay-bgw.gram'
-
-#########
-# mdict #
-#########
-
-mdict: moran.mdd moran.mdx
-
-moran.mdd: tools/mdict/main.css
-	mdict -a tools/mdict moran.mdd
-
-moran.mdx: tools/data/chars.txt tools/data/moran_chai.txt tools/gen_mdx.py 
-	uv run tools/gen_mdx.py moran.mdx
-
-########
-# 其他 #
-########
-dazhu:
-	uv run tools/dazhu.py > dazhu-hant2s.txt
-	uv run tools/dazhu.py -c='' > dazhu-hant.txt
-	uv run tools/dazhu.py -c='' --dict moran_fixed_simp.dict.yaml > dazhu-hans.txt
+dist: quick
+	$(MAKE) -C config dist DESTDIR="$(abspath $(DESTDIR))"
 
 clean:
-	rm -rf mdict-out
-	rm -f moran.mdd moran.mdx
+	$(MAKE) -C components/chars clean
+	$(MAKE) -C components/zrlf clean
+	$(MAKE) -C components/fixed clean
+	$(MAKE) -C emoji/opencc clean
+	$(MAKE) -C orthography/opencc clean
 	rm -rf dist
-	rm -f $(chars_output)
-	rm -f zrlf.dict.yaml
-	rm -f dazhu*.txt
-	make -C opencc clean
 
-# Installs the traditional version into DESTDIR
-dist: quick
-	mkdir -p $(DESTDIR)
-	cp -a README*.md LICENSE AGENTS.md etc $(DESTDIR)
-	cp -a moran*.yaml moran*.txt $(DESTDIR)
-	cp -a default.yaml key_bindings.yaml punctuation.yaml symbols.yaml $(DESTDIR)
-	cp -a recipe.yaml recipes $(DESTDIR)
-	cp -a squirrel.yaml $(DESTDIR)
-	cp -a tiger.*.yaml zrlf.*.yaml $(DESTDIR)
-	cp -a *.gram $(DESTDIR)
-
-	mkdir -p $(DESTDIR)/lua
-	cp -a lua/* $(DESTDIR)/lua
-
-	mkdir -p $(DESTDIR)/opencc
-	cp -a opencc/*.ocd2 opencc/*.json $(DESTDIR)/opencc
-	cp -a opencc/moran_TSPhrases.txt $(DESTDIR)/opencc
-
-	rm -rf dist/*.userdb  # Just in case
+lint-python:
+	uv run --group dev ruff check tools components config dicts emoji
+	uv run --group dev mypy --explicit-package-bases tools components config dicts emoji
 
 test: dist
 	cp -a /usr/share/opencc/* dist/opencc       2>/dev/null || true
@@ -112,4 +48,5 @@ test: dist
 	mira -C /tmp/mira-cache tests/moran_aux.test.yaml
 	rm -rf /tmp/mira-cache
 
-.PHONY: quick all dict chars zrlf zrmdb chaifen update-compact-dicts sync-essay dazhu opencc mdict dist test lint-python octagram
+.PHONY: quick all dict chars zrmdb chaifen mdict zrlf opencc update-compact-dicts \
+        sync-essay dazhu dist clean lint-python test

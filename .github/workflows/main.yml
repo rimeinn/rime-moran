@@ -14,7 +14,13 @@ jobs:
       - name: Setup uv
         uses: astral-sh/setup-uv@v7
       - name: Install dependencies
-        run: sudo apt-get update && sudo apt-get install -y opencc p7zip-full
+        run: sudo apt-get update && sudo apt-get install -y librime1t64 opencc p7zip-full
+      - name: Install Plum 2
+        run: |
+          mkdir "$RUNNER_TEMP/plum"
+          curl -fsSL https://github.com/lotem/rime-cli/releases/download/v0.2.1/rime-cli-Linux.tar.gz |
+            tar -xz -C "$RUNNER_TEMP/plum"
+          find "$RUNNER_TEMP/plum" -type f -name rime -printf '%h\n' >> "$GITHUB_PATH"
       - name: Build
         run: |
           if [ ${{ matrix.variant }} == trad ]; then
@@ -36,17 +42,6 @@ jobs:
             dist/moran.moe.dict.yaml
             dist/moran.computer.dict.yaml
             dist/moran.words.dict.yaml
-      - name: Deploy to branch
-        if: github.ref == 'refs/heads/main'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: dist
-          publish_branch: ${{ matrix.variant }}
-      # - name: Setup tmate session
-      #   if: ${{ failure() }}
-      #   uses: mxschmitt/action-tmate@v3
-
   mdict:
     if: ${{ github.repository == 'rimeinn/rime-moran' }}
     runs-on: ubuntu-26.04
@@ -72,7 +67,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Build Sogou phrases
-        run: python3 tools/gen_sogou.py
+        run: python3 components/fixed/gen_sogou.py
       - name: Upload Sogou phrases
         uses: actions/upload-artifact@v7
         with:
@@ -163,13 +158,32 @@ jobs:
       - name: 檢查 Python 工具格式與 import 順序
         run: make lint-python
       - name: 檢查簡體碼表是否有繁體字
-        run: uv run tools/check_simp_table.py
+        run: uv run components/fixed/check_simp_table.py
       - name: 檢查 Emoji 詞庫格式
-        run: uv run tools/check_emoji.py
+        run: uv run emoji/check_emoji.py
       - name: 檢查詞庫裏是否混入了多空格
         run: |
           perl -ne '
             $c=1 if /^\.\.\./;
             die "Bad line: $ARGV: $_" if $c && /^[^#].*  /;
             $c=0 if eof
-          ' *.dict.yaml
+          ' components/*/*.dict.yaml dicts/*.dict.yaml
+
+  publish:
+    if: github.repository == 'rimeinn/rime-moran' && github.ref == 'refs/heads/main'
+    needs: [test, demo, dict-qa]
+    runs-on: ubuntu-26.04
+    strategy:
+      matrix:
+        variant: [trad, simp]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          name: "${{ matrix.variant == 'trad' && 'Trad' || 'Simp' }}-FullPack"
+          path: dist
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: dist
+          publish_branch: ${{ matrix.variant }}
