@@ -185,9 +185,9 @@ use_preset_vocabulary: false
 一字衝擊螺絲刀	yi;aa zi;bz is;xv ji;fu lo;il si;ss dk;gp
 一定	yi;aa dy;bp
 一定僅爲所想	yi;aa dy;bp jn;rj wz;vh so;hj xd;xx
-一定是我打開方式不對	yi;aa dy;bp ui;op wo;pd da;fd kl;mk fh;wd ui;gy bu;ad dv;ct
+一定是我打開方式不對	yi;aa dy;bp ui;op wo;pd da;fd kl;mk fh;dg ui;gy bu;ad dv;ct
 一定是我打開的姿勢不對	yi;aa dy;bp ui;op wo;pd da;fd kl;mk de;bu zi;nc ui;lv bu;ad dv;ct
-一定是我打開的方式不對	yi;aa dy;bp ui;op wo;pd da;fd kl;mk de;bu fh;wd ui;gy bu;ad dv;ct
+一定是我打開的方式不對	yi;aa dy;bp ui;op wo;pd da;fd kl;mk de;bu fh;dg ui;gy bu;ad dv;ct
 一定是阿共的陰謀	yi;aa dy;bp ui;op aa;ek gs;cb de;bu yn;ey mb;ym
 一定會到永遠	yi;aa dy;bp hv;ro dk;dv ys;dd yr;zy
 一定會沒事的	yi;aa dy;bp hv;ro mz;du ui;aa de;bu
@@ -268,7 +268,7 @@ use_preset_vocabulary: false
 一文字則宗	yi;aa wf;wi zi;bz ze;db zs;bu
 一文字隼人	yi;aa wf;wi zi;bz sp;vu rf;pd
 一斤鴨梨	yi;aa jn;pa ya;nj li;ml
-一方通行	yi;aa fh;wd ts;zy xy;xi
+一方通行	yi;aa fh;dg ts;zy xy;xi
 一族之規	yi;aa zu;fu vi;dd gv;fj
 一族的團結	yi;aa zu;fu de;bu tr;kv jx;sj
 一日一惡	yi;aa ri;aa yi;aa ee;xy
@@ -462,7 +462,7 @@ use_preset_vocabulary: false
 一花依世界	yi;aa hw;ch yi;ry ui;ca jx;tj
 一芽大	yi;aa ya;cy da;ad
 一莊戰	yi;aa vd;cv vj;gd
-一萬個洗白方法	yi;aa wj;cy ge;rg xi;dx bl;pa fh;wd fa;dq
+一萬個洗白方法	yi;aa wj;cy ge;rg xi;dx bl;pa fh;dg fa;dq
 一萬萬	yi;aa wj;cy wj;cy
 一葉之秋	yi;aa ye;cm vi;dd qq;hh
 一蓮二幽三大八	yi;aa lm;cl er;aa yb;uy sj;aa da;ad ba;pd
@@ -1095,7 +1095,7 @@ use_preset_vocabulary: false
 三振障壁	sj;aa vf;fi vh;ev bi;tb
 三擇老師	sj;aa ze;fx lk;lb ui;vb
 三文魚壽司	sj;aa wf;wi yu;dh ub;uc si;gk
-三方會談	sj;aa fh;wd hv;ro tj;yy
+三方會談	sj;aa fh;dg hv;ro tj;yy
 三日尻望	sj;aa ri;aa kk;uj wh;wo
 三日曆	sj;aa ri;aa li;oh
 三日月	sj;aa ri;aa yt;pa
@@ -1322,7 +1322,7 @@ use_preset_vocabulary: false
 三葉草娘	sj;aa ye;cm ck;cz nd;nl
 三葉草革命	sj;aa ye;cm ck;cz ge;ca my;re
 三蒲波旁	sj;aa pu;cp bo;dp ph;wf
-三藏方丈	sj;aa zh;cz fh;wd vh;ad
+三藏方丈	sj;aa zh;cz fh;dg vh;ad
 三藏法師	sj;aa zh;cz fa;dq ui;vb
 三號坦克	sj;aa hk;hh tj;td ke;eg
 三號小孩	sj;aa hk;hh xc;ad hl;zh
@@ -1335,7 +1335,7 @@ use_preset_vocabulary: false
 三角力量	sj;aa jc;dy li;gp ld;ol
 三角區	sj;aa jc;dy qu;kp
 三角千歌	sj;aa jc;dy qm;pa ge;qg
-三角圓方叉	sj;aa jc;dy yr;ky fh;wd ia;yd
+三角圓方叉	sj;aa jc;dy yr;ky fh;dg ia;yd
 三角嫉妒	sj;aa jc;dy ji;nj du;nh
 三角幻想曲	sj;aa jc;dy hr;yg xd;xx qu;aa
 三角形	sj;aa jc;dy xy;pk
@@ -1698,7 +1698,7 @@ use_preset_vocabulary: false
 上高涼楓	uh;aa gk;wk ld;dj fg;mf
 上鳴電氣	uh;aa my;kn dm;yd qi;qm
 下一個	xw;ab yi;aa ge;rg
-下一個遠方	xw;ab yi;aa ge;rg yr;zy fh;wd
+下一個遠方	xw;ab yi;aa ge;rg yr;zy fh;dg
 下一次	xw;ab yi;aa ci;dq
 下一站旅程	xw;ab yi;aa vj;lv lv;fp ig;hi
 下一站與你	xw;ab yi;aa vj;lv yu;ba ni;re
@@ -1880,7 +1880,7 @@ use_preset_vocabulary: false
 不好惹	bu;ad hk;nz re;xr
 不如小凜	bu;ad ru;nk xc;ad ln;db
 不如就從相遇講起	bu;ad ru;nk jq;yj cs;xv xd;mo yu;zy jd;yg qi;zj
-不如旅行去遠方	bu;ad ru;nk lv;fp xy;xi qu;ts yr;zy fh;wd
+不如旅行去遠方	bu;ad ru;nk lv;fp xy;xi qu;ts yr;zy fh;dg
 不如練練劍	bu;ad ru;nk lm;sj lm;sj jm;dq
 不如跳舞	bu;ad ru;nk tc;zv wu;rf
 不如逃吧	bu;ad ru;nk tk;zv ba;kb
@@ -2096,7 +2096,7 @@ use_preset_vocabulary: false
 不爲衆	bu;ad wz;vh vs;xd
 不理想人格	bu;ad li;wl xd;xx rf;pd ge;mg
 不甜的蘋果	bu;ad tm;ug de;bu py;cp go;tm
-不用努力就能實現夢想的方法	bu;ad ys;kf nu;ln li;gp jq;yj ng;sb ui;bg xm;wj mg;cx xd;xx de;bu fh;wd fa;dq
+不用努力就能實現夢想的方法	bu;ad ys;kf nu;ln li;gp jq;yj ng;sb ui;bg xm;wj mg;cx xd;xx de;bu fh;dg fa;dq
 不留星痕	bu;ad lq;td xy;ou hf;bg
 不留痕跡	bu;ad lq;td hf;bg ji;zy
 不當哥哥了	bu;ad dh;tk ge;kd ge;kd le;aa
@@ -2133,7 +2133,7 @@ use_preset_vocabulary: false
 不知火衣	bu;ad vi;ku ho;dd yi;dd
 不知者無煩惱	bu;ad vi;ku ve;ol wu;rh fj;hy nk;xi
 不知道	bu;ad vi;ku dk;zu
-不知道梗曲的製作方法之歌	bu;ad vi;ku dk;zu gg;mg qu;aa de;bu vi;yv zo;rv fh;wd fa;dq vi;dd ge;qg
+不知道梗曲的製作方法之歌	bu;ad vi;ku dk;zu gg;mg qu;aa de;bu vi;yv zo;rv fh;dg fa;dq vi;dd ge;qg
 不知道的心情	bu;ad vi;ku dk;zu de;bu xn;dd qy;xq
 不知醉	bu;ad vi;ku zv;yz
 不破主騎論	bu;ad po;up vu;dw qi;mq lp;yl
@@ -2184,7 +2184,7 @@ use_preset_vocabulary: false
 不聽話的豬豬豬豬	bu;ad ty;ex hw;yu de;bu vu;uv vu;uv vu;uv vu;uv
 不能同意更多	bu;ad ng;sb ts;kk yi;xy gg;ad do;xx
 不能和不去選舉投票的男人交往的五個理由	bu;ad ng;sb he;hk bu;ad qu;ts xr;zx ju;fy tb;fu pc;xu de;bu nj;tl rf;pd jc;li wh;xv de;bu wu;aa ge;rg li;wl yb;aa
-不能描寫的方式	bu;ad ng;sb mc;fm xx;bh de;bu fh;wd ui;gy
+不能描寫的方式	bu;ad ng;sb mc;fm xx;bh de;bu fh;dg ui;gy
 不能播放	bu;ad ng;sb bo;ff fh;wf
 不能死去	bu;ad ng;sb si;db qu;ts
 不能沒有你	bu;ad ng;sb mz;du yb;ou ni;re
@@ -2296,7 +2296,7 @@ use_preset_vocabulary: false
 不運的爆彈	bu;ad yp;zj de;bu bk;hb dj;gd
 不過只限帥哥	bu;ad go;zg vi;kb xm;eg uy;jv ge;kd
 不過如此	bu;ad go;zg ru;nk ci;vb
-不過是在性方面的含意啦	bu;ad go;zg ui;op zl;ut xy;xu fh;wd mm;aa de;bu hj;rk yi;xy la;kl
+不過是在性方面的含意啦	bu;ad go;zg ui;op zl;ut xy;xu fh;dg mm;aa de;bu hj;rk yi;xy la;kl
 不過是蜘蛛什麼的	bu;ad go;zg ui;op vi;iv vu;iv uf;ru me;my de;bu
 不過是跟表姐妹的戀愛物語	bu;ad go;zg ui;op gf;zg bc;fy jx;nq mz;nw de;bu lm;xs ai;xw wu;nw yu;yw
 不道德公會	bu;ad dk;zu de;xx gs;sb hv;ro
@@ -2405,7 +2405,7 @@ use_preset_vocabulary: false
 世界懷抱着傷痛	ui;ca jx;tj hy;xh bk;fb ve;yo uh;ry ts;by
 世界戰隊聯賽	ui;ca jx;tj vj;gd dv;eu lm;ea sl;bb
 世界文	ui;ca jx;tj wf;wi
-世界是座魔方大廈	ui;ca jx;tj ui;op zo;gz mo;gm fh;wd da;ad ua;gx
+世界是座魔方大廈	ui;ca jx;tj ui;op zo;gz mo;gm fh;dg da;ad ua;gx
 世界是我的	ui;ca jx;tj ui;op wo;pd de;bu
 世界最後之日	ui;ca jx;tj zv;oq hb;xw vi;dd ri;aa
 世界末日	ui;ca jx;tj mo;ad ri;aa
@@ -2784,7 +2784,7 @@ use_preset_vocabulary: false
 中村大樹	vs;aa cp;mc da;ad uu;mc
 中村太亮	vs;aa cp;mc tl;dd ld;wj
 中村希	vs;aa cp;mc xi;ib
-中村彼方	vs;aa cp;mc bi;xp fh;wd
+中村彼方	vs;aa cp;mc bi;xp fh;dg
 中村悠一	vs;aa cp;mc yb;xw yi;aa
 中村慈	vs;aa cp;mc ci;xz
 中村明日美子	vs;aa cp;mc my;oo ri;aa mz;dy zi;aa
@@ -3393,7 +3393,7 @@ use_preset_vocabulary: false
 九層糕	jq;py cg;uc gk;mg
 九崎凜子	jq;py qi;uq ln;db zi;aa
 九州	jq;py vb;id
-九州方言	jq;py vb;id fh;wd yj;wk
+九州方言	jq;py vb;id fh;dg yj;wk
 九州腔	jq;py vb;id qd;ok
 九州話	jq;py vb;id hw;yu
 九年義務教育漏網之魚	jq;py nm;ra yi;yw wu;mw jc;wx yu;os lb;dl wh;sw vi;dd yu;dh
@@ -3938,7 +3938,7 @@ use_preset_vocabulary: false
 五彩雞	wu;aa cl;pc ji;vx
 五德刨	wu;aa de;xx pk;db
 五指茄	wu;aa vi;fv jw;cj
-五星出東方	wu;aa xy;ou iu;aa ds;ad fh;wd
+五星出東方	wu;aa xy;ou iu;aa ds;ad fh;dg
 五星花	wu;aa xy;ou hw;ch
 五星頂級株式會社	wu;aa xy;ou dy;yd ji;sj vu;mv ui;gy hv;ro ue;ut
 五更日向	wu;aa gg;ad ri;aa xd;pk
@@ -4473,7 +4473,7 @@ use_preset_vocabulary: false
 亨格利	hg;wl ge;mg li;hd
 享受慢生活音樂	xd;wz ub;vy mj;xm ug;na ho;du yn;lo yt;my
 享受旅行吧	xd;wz ub;vy lv;fp xy;xi ba;kb
-享受這個世界的方法	xd;wz ub;vy ve;zy ge;rg ui;ca jx;tj de;bu fh;wd fa;dq
+享受這個世界的方法	xd;wz ub;vy ve;zy ge;rg ui;ca jx;tj de;bu fh;dg fa;dq
 享樂主義者的幸福餐桌	xd;wz le;my vu;dw yi;yw ve;ol de;bu xy;tu fu;uf cj;uy vo;mo
 享樂狂宴邀影	xd;wz le;my kd;qw yj;bn yk;zj yy;pj
 京乃圓	jy;wx nl;pg yr;ky
@@ -4665,7 +4665,7 @@ use_preset_vocabulary: false
 人民的公主	rf;pd mn;ag de;bu gs;sb vu;dw
 人民郵電出版社	rf;pd mn;ag yb;ei dm;yd iu;aa bj;pf ue;ut
 人氣妹妹與受難的我	rf;pd qi;qm mz;nw mz;nw yu;ba ub;vy nj;vh de;bu wo;pd
-人氣聲優的養成方式	rf;pd qi;qm ug;eq yb;rw de;bu yh;yl ig;gg fh;wd ui;gy
+人氣聲優的養成方式	rf;pd qi;qm ug;eq yb;rw de;bu yh;yl ig;gg fh;dg ui;gy
 人海	rf;pd hl;dm
 人海戰術	rf;pd hl;dm vj;gd uu;xu
 人渣	rf;pd va;di
@@ -4770,7 +4770,7 @@ use_preset_vocabulary: false
 人間客	rf;pd jm;mo ke;bg
 人間布洛芬	rf;pd jm;mo bu;ju lo;dg ff;cf
 人間應又雪	rf;pd jm;mo yy;xv yb;vd xt;yx
-人間方程式	rf;pd jm;mo fh;wd ig;hi ui;gy
+人間方程式	rf;pd jm;mo fh;dg ig;hi ui;gy
 人間是什麼顏色	rf;pd jm;mo ui;op uf;ru me;my yj;yy se;db
 人間未遂	rf;pd jm;mo wz;ex sv;zu
 人間歡喜	rf;pd jm;mo hr;qv xi;uk
@@ -4807,7 +4807,7 @@ use_preset_vocabulary: false
 人類恐懼症	rf;pd lz;yl ks;xg ju;xq vg;bv
 人類惡	rf;pd lz;yl ee;xy
 人類才勇敢	rf;pd lz;yl cl;ap ys;ly gj;we
-人類方程式	rf;pd lz;yl fh;wd ig;hi ui;gy
+人類方程式	rf;pd lz;yl fh;dg ig;hi ui;gy
 人類是無法相互理解的	rf;pd lz;yl ui;op wu;rh fa;dq xd;mo hu;aa li;wl jx;jn de;bu
 人類暮光閃閃	rf;pd lz;yl mu;om gd;ea uj;mr uj;mr
 人類未遂	rf;pd lz;yl wz;ex sv;zu
@@ -5223,7 +5223,7 @@ use_preset_vocabulary: false
 以藏	yi;rd zh;cz
 以身戮惡	yi;rd uf;pp lu;gl ee;xy
 以逸待勞	yi;rd yi;zt dl;xs lk;lb
-以那種方式降世	yi;rd na;el vs;hv fh;wd ui;gy jd;ef ui;ca
+以那種方式降世	yi;rd na;el vs;hv fh;dg ui;gy jd;ef ui;ca
 以願之名	yi;rd yr;yy vi;dd my;xk
 仰天遙望白雲飄	yh;re tm;ad yk;zf wh;wo bl;pa yp;yy pc;fp
 仰望半月之空	yh;re wh;wo bj;bf yt;pa vi;dd ks;xg
@@ -5292,7 +5292,7 @@ use_preset_vocabulary: false
 任天堂	rf;rr tm;ad th;tk
 任天堂公司	rf;rr tm;ad th;tk gs;sb si;gk
 任天堂力量	rf;rr tm;ad th;tk li;gp ld;ol
-任天堂官方中文化遊戲	rf;rr tm;ad th;tk gr;bg fh;wd vs;aa wf;wi hw;rb yb;zy xi;gd
+任天堂官方中文化遊戲	rf;rr tm;ad th;tk gr;bg fh;dg vs;aa wf;wi hw;rb yb;zy xi;gd
 任天堂戰爭	rf;rr tm;ad th;tk vj;gd vg;va
 任天堂明星大亂鬥	rf;rr tm;ad th;tk my;oo xy;ou da;ad lr;gy db;wa
 任天堂直播會	rf;rr tm;ad th;tk vi;uq bo;ff hv;ro
@@ -6015,9 +6015,9 @@ use_preset_vocabulary: false
 伯尼	bo;rb ni;ub
 伯恩	bo;rb en;xy
 伯恩哈德	bo;rb en;xy ha;kh de;xx
-伯方真妃	bo;rb fh;wd vf;uj fz;nj
-伯方鹽娘	bo;rb fh;wd yj;lm nd;nl
-伯方鹽業	bo;rb fh;wd yj;lm ye;yl
+伯方真妃	bo;rb fh;dg vf;uj fz;nj
+伯方鹽娘	bo;rb fh;dg yj;lm nd;nl
+伯方鹽業	bo;rb fh;dg yj;lm ye;yl
 伯明翰	bo;rb my;oo hj;yu
 伯格柴慕斯	bo;rb ge;mg il;mc mu;xm si;jq
 伯樂	bo;rb le;my
@@ -6061,7 +6061,7 @@ use_preset_vocabulary: false
 似乎達成共識	si;ry hu;pa da;zy ig;gg gs;cb ui;yg
 似似花	si;ry si;ry hw;ch
 似曾相識	si;ry cg;ob xd;mo ui;yg
-似曾相識的地方	si;ry cg;ob xd;mo ui;yg de;bu di;ty fh;wd
+似曾相識的地方	si;ry cg;ob xd;mo ui;yg de;bu di;ty fh;dg
 似月停空	si;ry yt;pa ty;rt ks;xg
 似李	si;ry li;mz
 似水旋律	si;ry uv;ad xr;fp lv;xy
@@ -6112,7 +6112,7 @@ use_preset_vocabulary: false
 但是但是因爲啊	dj;rd ui;op dj;rd ui;op yn;kd wz;vh aa;ka
 但是僅限帥哥	dj;rd ui;op jn;rj xm;eg uy;jv ge;kd
 但是我拒絕	dj;rd ui;op wo;pd ju;fj jt;sb
-但是是性方面的意思	dj;rd ui;op ui;op xy;xu fh;wd mm;aa de;bu yi;xy si;xt
+但是是性方面的意思	dj;rd ui;op ui;op xy;xu fh;dg mm;aa de;bu yi;xy si;xt
 但是是男的	dj;rd ui;op ui;op nj;tl de;bu
 但書	dj;rd uu;oy
 但杜宇	dj;rd du;mt yu;by
@@ -6779,7 +6779,7 @@ use_preset_vocabulary: false
 你會記得你喫過多少片麪包嗎	ni;re hv;ro ji;yj de;xc ni;re ii;kq go;zg do;xx uk;xp pm;pa mm;mm bk;gs ma;km
 你會變成我看不見的花	ni;re hv;ro bm;ws ig;gg wo;pd kj;ou bu;ad jm;oe de;bu hw;ch
 你有什麼不滿嗎	ni;re yb;ou uf;ru me;my bu;ad mj;dr ma;km
-你有想去的地方嗎	ni;re yb;ou xd;xx qu;ts de;bu di;ty fh;wd ma;km
+你有想去的地方嗎	ni;re yb;ou xd;xx qu;ts de;bu di;ty fh;dg ma;km
 你未見過的天空	ni;re wz;ex jm;oe go;zg de;bu tm;ad ks;xg
 你歡喜最	ni;re hr;qv xi;uk zv;oq
 你死亡的夏天	ni;re si;db wh;da de;bu xw;wz tm;ad
@@ -7080,7 +7080,7 @@ use_preset_vocabulary: false
 來栖加奈子	ll;ad qi;mx jw;lk nl;du zi;aa
 來栖夏芽	ll;ad qi;mx xw;wz ya;cy
 來栖川姬子	ll;ad qi;mx ir;pa ji;ni zi;aa
-來栖彼方	ll;ad qi;mx bi;xp fh;wd
+來栖彼方	ll;ad qi;mx bi;xp fh;dg
 來栖戶亞	ll;ad qi;mx hu;pk ya;aa
 來栖曉	ll;ad qi;mx xc;oy
 來栖泊	ll;ad qi;mx po;db
@@ -7114,7 +7114,7 @@ use_preset_vocabulary: false
 來自宇宙的威脅	ll;ad zi;pa yu;by vb;by de;bu wz;gn xx;ol
 來自已完結的世界	ll;ad zi;pa yi;vg wj;by jx;sj de;bu ui;ca jx;tj
 來自幸運邏輯	ll;ad zi;pa xy;tu yp;zj lo;zl ji;ie
-來自彼方的鎮魂歌	ll;ad zi;pa bi;xp fh;wd de;bu vf;jv hp;gy ge;qg
+來自彼方的鎮魂歌	ll;ad zi;pa bi;xp fh;dg de;bu vf;jv hp;gy ge;qg
 來自微熱的神祕	ll;ad zi;pa wz;xw re;hv de;bu uf;uu mi;ub
 來自意大利的少年	ll;ad zi;pa yi;xy da;ad li;hd de;bu uk;xp nm;ra
 來自愛因斯坦之愛	ll;ad zi;pa ai;xw yn;kd si;jq tj;td vi;dd ai;xw
@@ -7127,7 +7127,7 @@ use_preset_vocabulary: false
 來自星遺物中的覺醒	ll;ad zi;pa xy;ou yi;zg wu;nw vs;aa de;bu jt;jb xy;yx
 來自暗的呼聲	ll;ad zi;pa an;oy de;bu hu;kh ug;eq
 來自暗黑的軍勢	ll;ad zi;pa an;oy hz;ha de;bu jp;bi ui;lv
-來自東方的神祕力量	ll;ad zi;pa ds;ad fh;wd de;bu uf;uu mi;ub li;gp ld;ol
+來自東方的神祕力量	ll;ad zi;pa ds;ad fh;dg de;bu uf;uu mi;ub li;gp ld;ol
 來自死角的一擊	ll;ad zi;pa si;db jc;dy de;bu yi;aa ji;fu
 來自深淵	ll;ad zi;pa uf;dm yr;da
 來自瓦納海姆	ll;ad zi;pa wa;ad na;sn hl;dm mu;nm
@@ -7297,8 +7297,8 @@ use_preset_vocabulary: false
 俄羅斯之旅	ee;rw lo;sv si;jq vi;dd lv;fp
 俄羅斯人	ee;rw lo;sv si;jq rf;pd
 俄羅斯套娃	ee;rw lo;sv si;jq tk;di wa;ng
-俄羅斯方塊	ee;rw lo;sv si;jq fh;wd ky;tg
-俄羅斯方塊早期發行權糾紛	ee;rw lo;sv si;jq fh;wd ky;tg zk;ou qi;oq fa;du xy;xi qr;mv jq;sj ff;sf
+俄羅斯方塊	ee;rw lo;sv si;jq fh;dg ky;tg
+俄羅斯方塊早期發行權糾紛	ee;rw lo;sv si;jq fh;dg ky;tg zk;ou qi;oq fa;du xy;xi qr;mv jq;sj ff;sf
 俄羅斯極端民族主義組織	ee;rw lo;sv si;jq ji;mj dr;le mn;ag zu;fu vu;dw yi;yw zu;sq vi;sg
 俄羅斯聯邦	ee;rw lo;sv si;jq lm;ea bh;ef
 俄羅斯聯邦武裝力量	ee;rw lo;sv si;jq lm;ea bh;ef wu;vy vd;yv li;gp ld;ol
@@ -7318,7 +7318,7 @@ use_preset_vocabulary: false
 俊達舞	jp;rj da;zy wu;rf
 俊達萌	jp;rj da;zy mg;cm
 俊達萌想聽你說喜歡達萌	jp;rj da;zy mg;cm xd;xx ty;ex ni;re uo;yd xi;uk hr;qv da;zy mg;cm
-俊達餅的製作方法	jp;rj da;zy by;ub de;bu vi;yv zo;rv fh;wd fa;dq
+俊達餅的製作方法	jp;rj da;zy by;ub de;bu vi;yv zo;rv fh;dg fa;dq
 俏皮小當家	qc;rx pi;ad xc;ad dh;tk jw;bu
 俏皮小花仙	qc;rx pi;ad xc;ad hw;ch xm;ru
 俗稱	su;rg ig;hr
@@ -7947,7 +7947,7 @@ use_preset_vocabulary: false
 停服	ty;rt fu;oy
 停服手遊	ty;rt fu;oy ub;pa yb;zy
 停止	ty;rt vi;aa
-停止作爲溫柔的人的方法	ty;rt vi;aa zo;rv wz;vh wf;dm rb;mm de;bu rf;pd de;bu fh;wd fa;dq
+停止作爲溫柔的人的方法	ty;rt vi;aa zo;rv wz;vh wf;dm rb;mm de;bu rf;pd de;bu fh;dg fa;dq
 停轉的行星	ty;rt vr;iv de;bu xy;xi xy;ou
 停雲	ty;rt yp;yy
 停電	ty;rt dm;yd
@@ -8043,7 +8043,7 @@ use_preset_vocabulary: false
 偶像騎士團長伊娃	ou;ry xd;rx qi;mq ui;aa tr;kv vh;ad yi;ry wa;ng
 偶動畫	ou;ry ds;lv hw;ya
 偶尤大肥羊	ou;ry yb;ad da;ad fz;ob yh;da
-偶方	ou;ry fh;wd
+偶方	ou;ry fh;dg
 偶活	ou;ry ho;du
 偶活友	ou;ry ho;du yb;yu
 偶活學園	ou;ry ho;du xt;zb yr;ky
@@ -8961,7 +8961,7 @@ use_preset_vocabulary: false
 光的信號	gd;ea de;bu xn;ry hk;hh
 光的去向	gd;ea de;bu qu;ts xd;pk
 光的岸面	gd;ea de;bu an;ug mm;aa
-光的彼方	gd;ea de;bu bi;xp fh;wd
+光的彼方	gd;ea de;bu bi;xp fh;dg
 光的戰士	gd;ea de;bu vj;gd ui;aa
 光的戰役	gd;ea de;bu vj;gd yi;xu
 光的盡頭	gd;ea de;bu jn;mh tb;yd
@@ -9037,7 +9037,7 @@ use_preset_vocabulary: false
 光遇	gd;ea yu;zy
 光道主宰者	gd;ea dk;zu vu;dw zl;bx ve;ol
 光道宰制者	gd;ea dk;zu zl;bx vi;dg ve;ol
-光道方舟大天使	gd;ea dk;zu fh;wd vb;pd da;ad tm;ad ui;rl
+光道方舟大天使	gd;ea dk;zu fh;dg vb;pd da;ad tm;ad ui;rl
 光道的裁決	gd;ea dk;zu de;bu cl;yg jt;dd
 光道細劍	gd;ea dk;zu xi;st jm;dq
 光道聖域	gd;ea dk;zu ug;wk yu;th
@@ -9055,7 +9055,7 @@ use_preset_vocabulary: false
 光驅娘	gd;ea qu;mq nd;nl
 光點喵	gd;ea dm;hv mc;km
 光點科技	gd;ea dm;hv ke;hd ji;fv
-光點科技官方	gd;ea dm;hv ke;hd ji;fv gr;bg fh;wd
+光點科技官方	gd;ea dm;hv ke;hd ji;fv gr;bg fh;dg
 克倫威爾	ke;eg lp;rl wz;gn er;ay
 克倫特	ke;eg lp;rl te;ns
 克克	ke;eg ke;eg
@@ -9569,7 +9569,7 @@ use_preset_vocabulary: false
 內館啜	nz;kr gr;ug io;ku
 內鬼	nz;kr gv;pd
 全不靠	qr;rw bu;ad kk;fg
-全世界最早的早晨出現的地方	qr;rw ui;ca jx;tj zv;oq zk;ou de;bu zk;ou if;oi iu;aa xm;wj de;bu di;ty fh;wd
+全世界最早的早晨出現的地方	qr;rw ui;ca jx;tj zv;oq zk;ou de;bu zk;ou if;oi iu;aa xm;wj de;bu di;ty fh;dg
 全世界都死了	qr;rw ui;ca jx;tj db;ev si;db le;aa
 全人類	qr;rw rf;pd lz;yl
 全人類的天樂錄	qr;rw rf;pd lz;yl de;bu tm;ad le;my lu;jl
@@ -9677,7 +9677,7 @@ use_preset_vocabulary: false
 全虞美	qr;rw yu;hw mz;dy
 全裝海盜姬	qr;rw vd;yv hl;dm dk;mc ji;ni
 全言葉	qr;rw yj;wk ye;cm
-全貴方	qr;rw gv;bg fh;wd
+全貴方	qr;rw gv;bg fh;dg
 全身扮裝	qr;rw uf;pp bj;ff vd;yv
 全身而退	qr;rw uf;pp er;aa tv;zg
 全速	qr;rw su;zu
@@ -9872,7 +9872,7 @@ use_preset_vocabulary: false
 八戒	ba;pd jx;gc
 八戶時惠	ba;pd hu;pk ui;os hv;xh
 八手	ba;pd ub;pa
-八方旅人	ba;pd fh;wd lv;fp rf;pd
+八方旅人	ba;pd fh;dg lv;fp rf;pd
 八日堂朔莉	ba;pd ri;aa th;tk uo;on li;cl
 八月之風	ba;pd yt;pa vi;dd fg;ji
 八月的幽靈	ba;pd yt;pa de;bu yb;uy ly;wl
@@ -10319,7 +10319,7 @@ use_preset_vocabulary: false
 其其	qi;ba qi;ba
 其原有沙	qi;ba yr;ix yb;ou ua;du
 其實一旦接受了這種設定	qi;ba ui;bg yi;aa dj;oa jx;fq ub;vy le;aa ve;zy vs;hv ue;yu dy;bp
-其實宗方根本不會喝酒	qi;ba ui;bg zs;bu fh;wd gf;mg bf;aa bu;ad hv;ro he;kh jq;dy
+其實宗方根本不會喝酒	qi;ba ui;bg zs;bu fh;dg gf;mg bf;aa bu;ad hv;ro he;kh jq;dy
 其實我不會潛水	qi;ba ui;bg wo;pd bu;ad hv;ro qm;do uv;ad
 其實我對混合咖啡還蠻有自信的	qi;ba ui;bg wo;pd dv;ct hp;dk he;rk ka;kj fz;kf hl;zh mj;is yb;ou zi;pa xn;ry de;bu
 其實我是	qi;ba ui;bg wo;pd ui;op
@@ -10329,7 +10329,7 @@ use_preset_vocabulary: false
 其實是義妹啦	qi;ba ui;bg ui;op yi;yw mz;nw la;kl
 其實是隻有半價而已	qi;ba ui;bg ui;op vi;vy yb;ou bj;bf jw;rj er;aa yi;vg
 其實第一次我是拒絕的	qi;ba ui;bg di;vp yi;aa ci;dq wo;pd ui;op ju;fj jt;sb de;bu
-其方美鈴	qi;ba fh;wd mz;dy ly;jl
+其方美鈴	qi;ba fh;dg mz;dy ly;jl
 具現化	ju;ba xm;wj hw;rb
 具足蟲之歌	ju;ba zu;kv is;ii vi;dd ge;qg
 典元泉	dm;ba yr;aw qr;ub
@@ -10799,7 +10799,7 @@ use_preset_vocabulary: false
 冰結界	by;du jx;sj jx;tj
 冰結界之鏡	by;du jx;sj jx;tj vi;dd jy;jj
 冰結界之龍	by;du jx;sj jx;tj vi;dd ls;lg
-冰結界的三方陣	by;du jx;sj jx;tj de;bu sj;aa fh;wd vf;ei
+冰結界的三方陣	by;du jx;sj jx;tj de;bu sj;aa fh;dg vf;ei
 冰結界的依巫	by;du jx;sj jx;tj de;bu yi;ry wu;gc
 冰結界的紋章	by;du jx;sj jx;tj de;bu wf;sw vh;lz
 冰結界的舞姬	by;du jx;sj jx;tj de;bu wu;rf ji;ni
@@ -10948,7 +10948,7 @@ use_preset_vocabulary: false
 凌美雪	ly;dl mz;dy xt;yx
 凌翼航姬	ly;dl yi;yg hh;vk ji;ni
 凌肖	ly;dl xc;xo
-凌舞八方	ly;dl wu;rf ba;pd fh;wd
+凌舞八方	ly;dl wu;rf ba;pd fh;dg
 凌若	ly;dl ro;cy
 凌遲乙女	ly;dl ii;zn yi;aa nv;aa
 凌雪閣	ly;dl xt;yx ge;mg
@@ -11048,7 +11048,7 @@ use_preset_vocabulary: false
 凰清音	hd;jh qy;dq yn;lo
 凰澤美兔	hd;jh ze;dx mz;dy tu;dd
 凰羽	hd;jh yu;xx
-凰蓮皮埃爾阿方索	hd;jh lm;cl pi;ad ai;tu er;ay aa;ek fh;wd so;sb
+凰蓮皮埃爾阿方索	hd;jh lm;cl pi;ad ai;tu er;ay aa;ek fh;dg so;sb
 凰鈴音	hd;jh ly;jl yn;lo
 凱亞	kl;jq ya;aa
 凱亞亞爾伯里奇	kl;jq ya;aa ya;aa er;ay bo;rb li;aa qi;dk
@@ -11443,7 +11443,7 @@ use_preset_vocabulary: false
 初代埃羅芒阿老師	iu;yd dl;ry ai;tu lo;sv mh;cw aa;ek lk;lb ui;vb
 初代奧特曼	iu;yd dl;ry ao;db te;ns mj;oy
 初代廚	iu;yd dl;ry iu;gc
-初代東方憲助	iu;yd dl;ry ds;ad fh;wd xm;bx vu;lq
+初代東方憲助	iu;yd dl;ry ds;ad fh;dg xm;bx vu;lq
 初代火影	iu;yd dl;ry ho;dd yy;pj
 初代目火影	iu;yd dl;ry mu;aa ho;dd yy;pj
 初代雷影	iu;yd dl;ry lz;yt yy;pj
@@ -11865,11 +11865,11 @@ use_preset_vocabulary: false
 前往霓虹燈海	qm;qd wh;xv ni;ye hs;ig dg;hd hl;dm
 前搖	qm;qd yk;ff
 前文明	qm;qd wf;wi my;oo
-前方之前	qm;qd fh;wd vi;dd qm;qd
-前方之風	qm;qd fh;wd vi;dd fg;ji
-前方無法歌唱	qm;qd fh;wd wu;rh fa;dq ge;qg ih;ki
-前方高能	qm;qd fh;wd gk;wk ng;sb
-前方高能反應	qm;qd fh;wd gk;wk ng;sb fj;py yy;xv
+前方之前	qm;qd fh;dg vi;dd qm;qd
+前方之風	qm;qd fh;dg vi;dd fg;ji
+前方無法歌唱	qm;qd fh;dg wu;rh fa;dq ge;qg ih;ki
+前方高能	qm;qd fh;dg gk;wk ng;sb
+前方高能反應	qm;qd fh;dg gk;wk ng;sb fj;py yy;xv
 前期劇情登場角色	qm;qd qi;oq ju;dj qy;xq dg;dd ih;ty jt;dy se;db
 前泊	qm;qd po;db
 前燈尾燈	qm;qd dg;hd wz;um dg;hd
@@ -12152,7 +12152,7 @@ use_preset_vocabulary: false
 劉志豪	lq;dj vi;xu hk;ub
 劉思岑	lq;dj si;xt cf;uj
 劉慈欣	lq;dj ci;xz xn;qj
-劉方單	lq;dj fh;wd dj;kd
+劉方單	lq;dj fh;dg dj;kd
 劉明月	lq;dj my;oo yt;pa
 劉明珠	lq;dj my;oo vu;wv
 劉易斯	lq;dj yi;ow si;jq
@@ -12240,7 +12240,7 @@ use_preset_vocabulary: false
 劊子手	gv;dh zi;aa ub;pa
 劍世界	jm;dq ui;ca jx;tj
 劍之反射	jm;dq vi;dd fj;py ue;cu
-劍之彼方	jm;dq vi;dd bi;xp fh;wd
+劍之彼方	jm;dq vi;dd bi;xp fh;dg
 劍之御巫	jm;dq vi;dd yu;xx wu;gc
 劍之指揮	jm;dq vi;dd vi;fv hv;fj
 劍之榮耀	jm;dq vi;dd rs;mb yk;gd
@@ -12783,7 +12783,7 @@ use_preset_vocabulary: false
 動物愛好者	ds;lv wu;nw ai;xw hk;nz ve;ol
 動物控	ds;lv wu;nw ks;fk
 動物新世代	ds;lv wu;nw xn;jq ui;ca dl;ry
-動物方城市	ds;lv wu;nw fh;wd ig;ti ui;wj
+動物方城市	ds;lv wu;nw fh;dg ig;ti ui;wj
 動物朋友	ds;lv wu;nw pg;oo yb;yu
 動物朋友展覽區	ds;lv wu;nw pg;oo yb;yu vj;uy lj;jl qu;kp
 動物森友會	ds;lv wu;nw sf;ml yb;yu hv;ro
@@ -12866,7 +12866,7 @@ use_preset_vocabulary: false
 勝利獎券	ug;lf li;hd jd;qj qr;df
 勝利的凱歌	ug;lf li;hd de;bu kl;jq ge;qg
 勝利的引導者	ug;lf li;hd de;bu yn;ga dk;cd ve;ol
-勝利的方程式	ug;lf li;hd de;bu fh;wd ig;hi ui;gy
+勝利的方程式	ug;lf li;hd de;bu fh;dg ig;hi ui;gy
 勝利的終點	ug;lf li;hd de;bu vs;sd dm;hv
 勝利者	ug;lf li;hd ve;ol
 勝利者們的輓歌	ug;lf li;hd ve;ol mf;rm de;bu wj;im ge;qg
@@ -13111,21 +13111,21 @@ use_preset_vocabulary: false
 北斗星	bz;ag db;du xy;ou
 北斗星司	bz;ag db;du xy;ou si;gk
 北斗神拳	bz;ag db;du uf;uu qr;uf
-北方大藏	bz;ag fh;wd da;ad zh;cz
-北方奈月	bz;ag fh;wd nl;du yt;pa
-北方戰役	bz;ag fh;wd vj;gd yi;xu
-北方拓芙	bz;ag fh;wd to;fu fu;cf
-北方棲妹	bz;ag fh;wd qi;mq mz;nw
-北方棲姬	bz;ag fh;wd qi;mq ji;ni
-北方水姬	bz;ag fh;wd uv;ad ji;ni
-北方海域	bz;ag fh;wd hl;dm yu;th
-北方聯合陣營設備裝備	bz;ag fh;wd lm;ea he;rk vf;ei yy;lb ue;yu bz;ry vd;yv bz;ry
-北方託芙	bz;ag fh;wd to;yq fu;cf
-北方迷彩	bz;ag fh;wd mi;zm cl;pc
-北方醬	bz;ag fh;wd jd;yj
-北方鐵道萌化部	bz;ag fh;wd tx;jg dk;zu mg;cm hw;rb bu;ek
-北方風味	bz;ag fh;wd fg;ji wz;kw
-北方飛翔	bz;ag fh;wd fz;ff xd;yy
+北方大藏	bz;ag fh;dg da;ad zh;cz
+北方奈月	bz;ag fh;dg nl;du yt;pa
+北方戰役	bz;ag fh;dg vj;gd yi;xu
+北方拓芙	bz;ag fh;dg to;fu fu;cf
+北方棲妹	bz;ag fh;dg qi;mq mz;nw
+北方棲姬	bz;ag fh;dg qi;mq ji;ni
+北方水姬	bz;ag fh;dg uv;ad ji;ni
+北方海域	bz;ag fh;dg hl;dm yu;th
+北方聯合陣營設備裝備	bz;ag fh;dg lm;ea he;rk vf;ei yy;lb ue;yu bz;ry vd;yv bz;ry
+北方託芙	bz;ag fh;dg to;yq fu;cf
+北方迷彩	bz;ag fh;dg mi;zm cl;pc
+北方醬	bz;ag fh;dg jd;yj
+北方鐵道萌化部	bz;ag fh;dg tx;jg dk;zu mg;cm hw;rb bu;ek
+北方風味	bz;ag fh;dg fg;ji wz;kw
+北方飛翔	bz;ag fh;dg fz;ff xd;yy
 北朝鮮	bz;ag ik;ou xm;yy
 北木小梅	bz;ag mu;ad xc;ad mz;mm
 北木常勝	bz;ag mu;ad ih;jk ug;lf
@@ -13184,7 +13184,7 @@ use_preset_vocabulary: false
 北浦嗣巳	bz;ag pu;df si;sc si;ag
 北海道	bz;ag hl;dm dk;zu
 北海道娘	bz;ag hl;dm dk;zu nd;nl
-北海道方言	bz;ag hl;dm dk;zu fh;wd yj;wk
+北海道方言	bz;ag hl;dm dk;zu fh;dg yj;wk
 北海道的現役獵人被丟到異世界	bz;ag hl;dm dk;zu de;bu xm;wj yi;xu lx;ql rf;pd bz;yp dq;pq dk;dv yi;tg ui;ca jx;tj
 北海道腔	bz;ag hl;dm dk;zu qd;ok
 北海道辣妹賊拉可愛	bz;ag hl;dm dk;zu la;xu mz;nw zz;br la;fl ke;dk ai;xw
@@ -13312,7 +13312,7 @@ use_preset_vocabulary: false
 十二月的煙花	ui;aa er;aa yt;pa de;bu yj;ht hw;ch
 十二棱子	ui;aa er;aa lg;ml zi;aa
 十二獸	ui;aa er;aa ub;qu
-十二獸的方合	ui;aa er;aa ub;qu de;bu fh;wd he;rk
+十二獸的方合	ui;aa er;aa ub;qu de;bu fh;dg he;rk
 十二獸的會局	ui;aa er;aa ub;qu de;bu hv;ro ju;uk
 十二獸的相剋	ui;aa er;aa ub;qu de;bu xd;mo ke;dk
 十二生肖	ui;aa er;aa ug;na xc;xo
@@ -13386,7 +13386,7 @@ use_preset_vocabulary: false
 十文字雅達利	ui;aa wf;wi zi;bz ya;vy da;zy li;hd
 十文字青	ui;aa wf;wi zi;bz qy;of
 十文字香穗	ui;aa wf;wi zi;bz xd;ho sv;hh
-十方俠骨	ui;aa fh;wd xw;rj gu;go
+十方俠骨	ui;aa fh;dg xw;rj gu;go
 十日草輔	ui;aa ri;aa ck;cz fu;if
 十日談	ui;aa ri;aa tj;yy
 十時愛梨	ui;aa ui;os ai;xw li;ml
@@ -13940,22 +13940,22 @@ use_preset_vocabulary: false
 南戶唯	nj;ua hu;pk wz;kv
 南斯拉夫	nj;ua si;jq la;fl fu;ad
 南斯拉夫內戰	nj;ua si;jq la;fl fu;ad nz;kr vj;gd
-南方公園	nj;ua fh;wd gs;sb yr;ky
-南方凜	nj;ua fh;wd ln;db
-南方四賤客	nj;ua fh;wd si;aa jm;bj ke;bg
-南方奸商	nj;ua fh;wd jm;ng uh;wk
-南方安保派駐	nj;ua fh;wd an;bn bk;rd pl;dp vu;mv
-南方彩虹的露西	nj;ua fh;wd cl;pc hs;ig de;bu lu;yl xi;aa
-南方日鶴	nj;ua fh;wd ri;aa he;nv
-南方普通話	nj;ua fh;wd pu;ob ts;zy hw;yu
-南方棲戰姬	nj;ua fh;wd qi;mq vj;gd ji;ni
-南方棲戰鬼	nj;ua fh;wd qi;mq vj;gd gv;pd
-南方棲鬼	nj;ua fh;wd qi;mq gv;pd
-南方海域	nj;ua fh;wd hl;dm yu;th
-南方海域強襲偵察	nj;ua fh;wd hl;dm yu;th qd;gi xi;yl vf;rv ia;bj
-南方海域強襲偵查	nj;ua fh;wd hl;dm yu;th qd;gi xi;yl vf;rv ia;md
-南方醫科大學	nj;ua fh;wd yi;yu ke;hd da;ad xt;zb
-南方飛鶴	nj;ua fh;wd fz;ff he;nv
+南方公園	nj;ua fh;dg gs;sb yr;ky
+南方凜	nj;ua fh;dg ln;db
+南方四賤客	nj;ua fh;dg si;aa jm;bj ke;bg
+南方奸商	nj;ua fh;dg jm;ng uh;wk
+南方安保派駐	nj;ua fh;dg an;bn bk;rd pl;dp vu;mv
+南方彩虹的露西	nj;ua fh;dg cl;pc hs;ig de;bu lu;yl xi;aa
+南方日鶴	nj;ua fh;dg ri;aa he;nv
+南方普通話	nj;ua fh;dg pu;ob ts;zy hw;yu
+南方棲戰姬	nj;ua fh;dg qi;mq vj;gd ji;ni
+南方棲戰鬼	nj;ua fh;dg qi;mq vj;gd gv;pd
+南方棲鬼	nj;ua fh;dg qi;mq gv;pd
+南方海域	nj;ua fh;dg hl;dm yu;th
+南方海域強襲偵察	nj;ua fh;dg hl;dm yu;th qd;gi xi;yl vf;rv ia;bj
+南方海域強襲偵查	nj;ua fh;dg hl;dm yu;th qd;gi xi;yl vf;rv ia;md
+南方醫科大學	nj;ua fh;dg yi;yu ke;hd da;ad xt;zb
+南方飛鶴	nj;ua fh;dg fz;ff he;nv
 南日向	nj;ua ri;aa xd;pk
 南早紀	nj;ua zk;ou ji;sj
 南昌艦娘	nj;ua ih;oo jm;vj nd;nl
@@ -14070,7 +14070,7 @@ use_preset_vocabulary: false
 博士楊	bo;uc ui;aa yh;my
 博士的家	bo;uc ui;aa de;bu jw;bu
 博士的鯊魚和狗	bo;uc ui;aa de;bu ua;yu yu;dh he;hk gb;qj
-博多東方祭	bo;uc do;xx ds;ad fh;wd ji;uy
+博多東方祭	bo;uc do;xx ds;ad fh;dg ji;uy
 博多藤四郎	bo;uc do;xx tg;ct si;aa lh;el
 博多豚骨拉麪	bo;uc do;xx tp;ou gu;go la;fl mm;mm
 博多豚骨拉麪團	bo;uc do;xx tp;ou gu;go la;fl mm;mm tr;kv
@@ -14170,7 +14170,7 @@ use_preset_vocabulary: false
 卡咪龜娘	ka;ub mi;km gv;da nd;nl
 卡哇伊	ka;ub wa;kg yi;ry
 卡嘉莉尤拉阿斯哈	ka;ub jw;uj li;cl yb;ad la;fl aa;ek si;jq ha;kh
-卡在了奇怪的地方	ka;ub zl;ut le;aa qi;dk gy;xu de;bu di;ty fh;wd
+卡在了奇怪的地方	ka;ub zl;ut le;aa qi;dk gy;xu de;bu di;ty fh;dg
 卡坤	ka;ub kp;tu
 卡塔琳娜邁耶	ka;ub ta;td ln;wl na;nn ml;zw ye;ee
 卡塔莉娜克拉艾斯	ka;ub ta;td li;cl na;nn ke;eg la;fl ai;ci si;jq
@@ -14997,7 +14997,7 @@ use_preset_vocabulary: false
 友情的火箭鑽頭狀態	yb;yu qy;xq de;bu ho;dd jm;vq zr;jz tb;yd vd;qp tl;xn
 友情破顏拳	yb;yu qy;xq po;up yj;yy qr;uf
 友情破顏掌	yb;yu qy;xq po;up yj;yy vh;uk
-友方誤射	yb;yu fh;wd wu;yw ue;cu
+友方誤射	yb;yu fh;dg wu;yw ue;cu
 友永朱音	yb;yu ys;dd vu;pw yn;lo
 友永隊	yb;yu ys;dd dv;eu
 友瓦日影	yb;yu wa;ad ri;aa yy;pj
@@ -15065,7 +15065,7 @@ use_preset_vocabulary: false
 反擊的毒牙	fj;py ji;fu de;bu du;fm ya;ap
 反政教分離主義	fj;py vg;wv jc;wx ff;bd li;vl vu;dw yi;yw
 反斗奇兵	fj;py db;du qi;dk by;qb
-反方向的鐘	fj;py fh;wd xd;pk de;bu vs;jt
+反方向的鐘	fj;py fh;dg xd;pk de;bu vs;jt
 反枕	fj;py vf;mg
 反查	fj;py ia;md
 反正不是親生噠	fj;py vg;av bu;ad ui;op qn;jq ug;na da;kd
@@ -15324,7 +15324,7 @@ use_preset_vocabulary: false
 古式由加利	gu;uk ui;gy yb;aa jw;lk li;hd
 古式美雪	gu;uk ui;gy mz;dy xt;yx
 古役	gu;uk yi;xu
-古役與地方役種	gu;uk yi;xu yu;ba di;ty fh;wd yi;xu vs;hv
+古役與地方役種	gu;uk yi;xu yu;ba di;ty fh;dg yi;xu vs;hv
 古怒田健志	gu;uk nu;xn tm;aa jm;rj vi;xu
 古怪工作臺	gu;uk gy;xu gs;aa zo;rv tl;uv
 古恩納魯戴姆	gu;uk en;xy na;sn lu;yo dl;gg mu;nm
@@ -15363,7 +15363,7 @@ use_preset_vocabulary: false
 古書屋敷殺人事件	gu;uk uu;oy wu;uv fu;wf ua;uu rf;pd ui;aa jm;rn
 古書屋殺人事件	gu;uk uu;oy wu;uv ua;uu rf;pd ui;aa jm;rn
 古月娜	gu;uk yt;pa na;nn
-古月方源	gu;uk yt;pa fh;wd yr;dy
+古月方源	gu;uk yt;pa fh;dg yr;dy
 古月鳥	gu;uk yt;pa nc;ph
 古朗基	gu;uk lh;ol ji;tq
 古朗基語	gu;uk lh;ol ji;tq yu;yw
@@ -15516,7 +15516,7 @@ use_preset_vocabulary: false
 只屬於你的旅途	vi;kb uu;uu yu;fd ni;re de;bu lv;fp tu;zy
 只屬於你的旋律	vi;kb uu;uu yu;fd ni;re de;bu xr;fp lv;xy
 只屬於你的點點滴滴	vi;kb uu;uu yu;fd ni;re de;bu dm;hv dm;hv di;dd di;dd
-只屬於兩個人的方舟	vi;kb uu;uu yu;fd ld;ar ge;rg rf;pd de;bu fh;wd vb;pd
+只屬於兩個人的方舟	vi;kb uu;uu yu;fd ld;ar ge;rg rf;pd de;bu fh;dg vb;pd
 只屬於我們的未來天空	vi;kb uu;uu yu;fd wo;pd mf;rm de;bu wz;ex ll;ad tm;ad ks;xg
 只屬於我的旅途	vi;kb uu;uu yu;fd wo;pd de;bu lv;fp tu;zy
 只屬於我的祕密	vi;kb uu;uu yu;fd wo;pd de;bu mi;ub mi;ub
@@ -15529,7 +15529,7 @@ use_preset_vocabulary: false
 只是墮落	vi;kb ui;op do;to lo;cl
 只是很認真	vi;kb ui;op hf;xg rf;yr vf;uj
 只是朋友	vi;kb ui;op pg;oo yb;yu
-只是活着就已經圓形三角形正方形了	vi;kb ui;op ho;du ve;yo jq;yj yi;vg jy;sg yr;ky xy;pk sj;aa jc;dy xy;pk vg;av fh;wd xy;pk le;aa
+只是活着就已經圓形三角形正方形了	vi;kb ui;op ho;du ve;yo jq;yj yi;vg jy;sg yr;ky xy;pk sj;aa jc;dy xy;pk vg;av fh;dg xy;pk le;aa
 只是爲你好	vi;kb ui;op wz;vh ni;re hk;nz
 只是穿着制服而已	vi;kb ui;op ir;xy ve;yo vi;dg fu;oy er;aa yi;vg
 只是被人討厭這件事像死一樣可怕	vi;kb ui;op bz;yp rf;pd tk;yc yj;iq ve;zy jm;rn ui;aa xd;rx si;db yi;aa yh;my ke;dk pa;xb
@@ -15581,7 +15581,7 @@ use_preset_vocabulary: false
 只要有夢想	vi;kb yk;xn yb;ou mg;cx xd;xx
 只要有妹妹就好了	vi;kb yk;xn yb;ou mz;nw mz;nw jq;yj hk;nz le;aa
 只要活着就好	vi;kb yk;xn ho;du ve;yo jq;yj hk;nz
-只要能到達那個地方	vi;kb yk;xn ng;sb dk;dv da;zy na;el ge;rg di;ty fh;wd
+只要能到達那個地方	vi;kb yk;xn ng;sb dk;dv da;zy na;el ge;rg di;ty fh;dg
 只要貝爾哲布布大小姐喜歡就好	vi;kb yk;xn bz;ob er;ay ve;kv bu;ju bu;ju da;ad xc;ad jx;nq xi;uk hr;qv jq;yj hk;nz
 只要還在響徹	vi;kb yk;xn hl;zh zl;ut xd;yx ie;xw
 只要還活着	vi;kb yk;xn hl;zh ho;du ve;yo
@@ -15618,7 +15618,7 @@ use_preset_vocabulary: false
 召喚師索拉諾	vk;kd hr;kh ui;vb so;sb la;fl no;yr
 召喚惡魔	vk;kd hr;kh ee;xy mo;gm
 召喚斷路器	vk;kd hr;kh dr;ja lu;zg qi;kk
-召喚方式	vk;kd hr;kh fh;wd ui;gy
+召喚方式	vk;kd hr;kh fh;dg ui;gy
 召喚法師	vk;kd hr;kh fa;dq ui;vb
 召喚獸	vk;kd hr;kh ub;qu
 召喚獸技能	vk;kd hr;kh ub;qu ji;fv ng;sb
@@ -15710,7 +15710,7 @@ use_preset_vocabulary: false
 可愛即正義	ke;dk ai;xw ji;eg vg;av yi;yw
 可愛大螞蟻	ke;dk ai;xw da;ad ma;im yi;iy
 可愛女友	ke;dk ai;xw nv;aa yb;yu
-可愛女友的獲取方法	ke;dk ai;xw nv;aa yb;yu de;bu ho;qh qu;ey fh;wd fa;dq
+可愛女友的獲取方法	ke;dk ai;xw nv;aa yb;yu de;bu ho;qh qu;ey fh;dg fa;dq
 可愛妮可的女子之道	ke;dk ai;xw ni;nn ke;dk de;bu nv;aa zi;aa vi;dd dk;zu
 可愛小狼	ke;dk ai;xw xc;ad lh;ql
 可愛控	ke;dk ai;xw ks;fk
@@ -15928,7 +15928,7 @@ use_preset_vocabulary: false
 右島鈴桃	yb;ku dk;nu ly;jl tk;mv
 右手持盾左手持劍	yb;ku ub;pa ii;fs dp;po zo;ug ub;pa ii;fs jm;dq
 右手換盾左手換劍	yb;ku ub;pa hr;fh dp;po zo;ug ub;pa hr;fh jm;dq
-右方之火	yb;ku fh;wd vi;dd ho;dd
+右方之火	yb;ku fh;dg vi;dd ho;dd
 右田日日姬	yb;ku tm;aa ri;aa ri;aa ji;ni
 右田真暗	yb;ku tm;aa vf;uj an;oy
 右田雙鐵	yb;ku tm;aa ud;vy tx;jg
@@ -16293,7 +16293,7 @@ use_preset_vocabulary: false
 吉良吉廣	ji;ku ld;dg ji;ku gd;gh
 吉良吉影	ji;ku ld;dg ji;ku yy;pj
 吉良小百合	ji;ku ld;dg xc;ad bl;ab he;rk
-吉良彼方	ji;ku ld;dg bi;xp fh;wd
+吉良彼方	ji;ku ld;dg bi;xp fh;dg
 吉良荷莉喬斯達	ji;ku ld;dg he;ch li;cl qc;ph si;jq da;zy
 吉茵珂絲	ji;ku yn;cy ke;wk si;ss
 吉蒙里	ji;ku mg;cm li;aa
@@ -16573,10 +16573,10 @@ use_preset_vocabulary: false
 向星星許願	xd;pk xy;ou xy;ou xu;yw yr;yy
 向星空許願	xd;pk xy;ou ks;xg xu;yw yr;yy
 向晚	xd;pk wj;om
-向有光的地方	xd;pk yb;ou gd;ea de;bu di;ty fh;wd
+向有光的地方	xd;pk yb;ou gd;ea de;bu di;ty fh;dg
 向朗	xd;pk lh;ol
 向朝陽之所在	xd;pk vk;ou yh;ey vi;dd so;hj zl;ut
-向朝霞的彼方	xd;pk vk;ou xw;yj de;bu bi;xp fh;wd
+向朝霞的彼方	xd;pk vk;ou xw;yj de;bu bi;xp fh;dg
 向未來的感謝	xd;pk wz;ex ll;ad de;bu gj;xx xx;yu
 向未來連接	xd;pk wz;ex ll;ad lm;zi jx;fq
 向森之魔物獻上花束	xd;pk sf;ml vi;dd mo;gm wu;nw xm;qg uh;aa hw;ch uu;ad
@@ -16613,10 +16613,10 @@ use_preset_vocabulary: false
 向着繁星	xd;pk ve;yo fj;sm xy;ou
 向着遙遠的那邊	xd;pk ve;yo yk;zf yr;zy de;bu na;el bm;zf
 向着遠處的天空	xd;pk ve;yo yr;zy iu;hi de;bu tm;ad ks;xg
-向着那個地方	xd;pk ve;yo na;el ge;rg di;ty fh;wd
+向着那個地方	xd;pk ve;yo na;el ge;rg di;ty fh;dg
 向着那廣闊的夜空	xd;pk ve;yo na;el gd;gh ko;mh de;bu ye;wd ks;xg
-向着那片雲之彼方	xd;pk ve;yo na;el pm;pa yp;yy vi;dd bi;xp fh;wd
-向着閃爍的前方	xd;pk ve;yo uj;mr uo;hl de;bu qm;qd fh;wd
+向着那片雲之彼方	xd;pk ve;yo na;el pm;pa yp;yy vi;dd bi;xp fh;dg
+向着閃爍的前方	xd;pk ve;yo uj;mr uo;hl de;bu qm;qd fh;dg
 向着閃耀的未來	xd;pk ve;yo uj;mr yk;gd de;bu wz;ex ll;ad
 向着黑暗的彼岸	xd;pk ve;yo hz;ha an;oy de;bu bi;xp an;ug
 向秋風揮手	xd;pk qq;hh fg;ji hv;fj ub;pa
@@ -16674,7 +16674,7 @@ use_preset_vocabulary: false
 君彼女	jp;ky bi;xp nv;aa
 君成田晃佑	jp;ky ig;gg tm;aa hd;og yb;ry
 君日本語本當上手	jp;ky ri;aa bf;aa yu;yw bf;aa dh;tk uh;aa ub;pa
-君月士方	jp;ky yt;pa ui;aa fh;wd
+君月士方	jp;ky yt;pa ui;aa fh;dg
 君有云	jp;ky yb;ou yp;es
 君望	jp;ky wh;wo
 君望永遠	jp;ky wh;wo ys;dd yr;zy
@@ -16990,7 +16990,7 @@ use_preset_vocabulary: false
 告訴我你的祕密吧	gk;kn su;yi wo;pd ni;re de;bu mi;ub mi;ub ba;kb
 告訴我吧	gk;kn su;yi wo;pd ba;kb
 告訴我吧達爾文	gk;kn su;yi wo;pd ba;kb da;zy er;ay wf;wi
-告訴我忘記你的方法	gk;kn su;yi wo;pd wh;xw ji;yj ni;re de;bu fh;wd fa;dq
+告訴我忘記你的方法	gk;kn su;yi wo;pd wh;xw ji;yj ni;re de;bu fh;dg fa;dq
 周不疑	vb;kt bu;ad yi;bp
 周佶	vb;kt ji;rj
 周侗	vb;kt ds;rt
@@ -17219,7 +17219,7 @@ use_preset_vocabulary: false
 和你在一起的天空	he;hk ni;re zl;ut yi;aa qi;zj de;bu tm;ad ks;xg
 和你失聯	he;hk ni;re ui;pf lm;ea
 和你戀愛什麼的是不可能的	he;hk ni;re lm;xs ai;xw uf;ru me;my de;bu ui;op bu;ad ke;dk ng;sb de;bu
-和你戀愛的戀愛方法	he;hk ni;re lm;xs ai;xw de;bu lm;xs ai;xw fh;wd fa;dq
+和你戀愛的戀愛方法	he;hk ni;re lm;xs ai;xw de;bu lm;xs ai;xw fh;dg fa;dq
 和你相似的我	he;hk ni;re xd;mo si;ry de;bu wo;pd
 和你約定	he;hk ni;re yt;su dy;bp
 和修舊多宗太	he;hk xq;rp jq;cj do;xx zs;bu tl;dd
@@ -17391,7 +17391,7 @@ use_preset_vocabulary: false
 咒腕之哈桑	vb;kj wj;ow vi;dd ha;kh sh;mr
 咒藍	vb;kj lj;cj
 咒血王	vb;kj xt;pa wh;aa
-咒術迴戰	vb;kj uu;xu hv;kk vj;gd
+咒術迴戰	vb;kj uu;xu hv;zh vj;gd
 咒術師	vb;kj uu;xu ui;vb
 咒術師伊芙	vb;kj uu;xu ui;vb yi;ry fu;cf
 咒術師米特拉	vb;kj uu;xu ui;vb mi;dd te;ns la;fl
@@ -17931,7 +17931,7 @@ use_preset_vocabulary: false
 唯是此般	wz;kv ui;op ci;vb bj;vu
 唯有吶喊的青春	wz;kv yb;ou na;kn hj;kx de;bu qy;of ip;of
 唯有永遠可以兩人共築	wz;kv yb;ou ys;dd yr;zy ke;dk yi;rd ld;ar rf;pd gs;cb vu;vm
-唯有緊握之手方能譜寫之物	wz;kv yb;ou jn;sy wo;fw vi;dd ub;pa fh;wd ng;sb pu;yp xx;bh vi;dd wu;nw
+唯有緊握之手方能譜寫之物	wz;kv yb;ou jn;sy wo;fw vi;dd ub;pa fh;dg ng;sb pu;yp xx;bh vi;dd wu;nw
 唯有這拯救你的花	wz;kv yb;ou ve;zy vg;fi jq;wq ni;re de;bu hw;ch
 唯瑞樹	wz;kv rv;we uu;mc
 唯花	wz;kv hw;ch
@@ -18142,7 +18142,7 @@ use_preset_vocabulary: false
 喜歡你的心情	xi;uk hr;qv ni;re de;bu xn;dd qy;xq
 喜歡你萬歲	xi;uk hr;qv ni;re wj;cy sv;vx
 喜歡到病入膏肓	xi;uk hr;qv dk;dv by;bb ru;pd gk;og hd;ow
-喜歡和喜歡的方程式	xi;uk hr;qv he;hk xi;uk hr;qv de;bu fh;wd ig;hi ui;gy
+喜歡和喜歡的方程式	xi;uk hr;qv he;hk xi;uk hr;qv de;bu fh;dg ig;hi ui;gy
 喜歡喜歡喜歡喜歡喜歡喜歡喜歡喜歡喜歡	xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv
 喜歡喜歡親愛的	xi;uk hr;qv xi;uk hr;qv qn;jq ai;xw de;bu
 喜歡喜歡軟綿綿	xi;uk hr;qv xi;uk hr;qv rr;iq mm;sb mm;sb
@@ -18367,7 +18367,7 @@ use_preset_vocabulary: false
 單排輪玩家	dj;kd pl;ff lp;il wj;wy jw;bu
 單推	dj;kd tv;fv
 單擺刃拷問機械	dj;kd bl;fb rf;dd kk;fk wf;mk ji;mj xx;mj
-單方面的愛	dj;kd fh;wd mm;aa de;bu ai;xw
+單方面的愛	dj;kd fh;dg mm;aa de;bu ai;xw
 單曉雨	dj;kd xc;oy yu;ad
 單曲	dj;kd qu;aa
 單核細胞	dj;kd he;mh xi;st bk;ob
@@ -18792,7 +18792,7 @@ use_preset_vocabulary: false
 四代水影	si;aa dl;ry uv;ad yy;pj
 四代火影	si;aa dl;ry ho;dd yy;pj
 四代目土影	si;aa dl;ry mu;aa tu;aa yy;pj
-四代目東方憲助	si;aa dl;ry mu;aa ds;ad fh;wd xm;bx vu;lq
+四代目東方憲助	si;aa dl;ry mu;aa ds;ad fh;dg xm;bx vu;lq
 四代目水影	si;aa dl;ry mu;aa uv;ad yy;pj
 四代目江戶城	si;aa dl;ry mu;aa jd;dg hu;pk ig;ti
 四代目火影	si;aa dl;ry mu;aa ho;dd yy;pj
@@ -18894,13 +18894,13 @@ use_preset_vocabulary: false
 四散凋零	si;aa sj;wo dc;dv ly;yl
 四散的烏鴉與靜謐的白色巨塔的崩塌	si;aa sj;wo de;bu wu;ph ya;ny yu;ba jy;qv mi;ym de;bu bl;pa se;db ju;kk ta;td de;bu bg;up ta;ty
 四斤大豆三根皮帶	si;aa jn;pa da;ad db;aa sj;aa gf;mg pi;ad dl;jb
-四方八方肘鐵炮	si;aa fh;wd ba;pd fh;wd vb;oc tx;jg pk;hb
-四方回憶	si;aa fh;wd hv;kk yi;xy
-四方川菖蒲	si;aa fh;wd ir;pa ih;ci pu;cp
-四方滿	si;aa fh;wd mj;dr
-四方田犬丸	si;aa fh;wd tm;aa qr;dd wj;jd
-四方神白虎	si;aa fh;wd uf;uu bl;pa hu;hj
-四方茉莉	si;aa fh;wd mo;cm li;cl
+四方八方肘鐵炮	si;aa fh;dg ba;pd fh;dg vb;oc tx;jg pk;hb
+四方回憶	si;aa fh;dg hv;kk yi;xy
+四方川菖蒲	si;aa fh;dg ir;pa ih;ci pu;cp
+四方滿	si;aa fh;dg mj;dr
+四方田犬丸	si;aa fh;dg tm;aa qr;dd wj;jd
+四方神白虎	si;aa fh;dg uf;uu bl;pa hu;hj
+四方茉莉	si;aa fh;dg mo;cm li;cl
 四時如歌	si;aa ui;os ru;nk ge;qg
 四時草之綠	si;aa ui;os ck;cz vi;dd lv;sl
 四時草之緣	si;aa ui;os ck;cz vi;dd yr;st
@@ -19529,14 +19529,14 @@ use_preset_vocabulary: false
 土御門靜	tu;aa yu;xx mf;aa jy;qv
 土撥鼠	tu;aa bo;ff uu;ju
 土撥鼠獸	tu;aa bo;ff uu;ju ub;qu
-土方	tu;aa fh;wd
-土方令	tu;aa fh;wd ly;rs
-土方勇美	tu;aa fh;wd ys;ly mz;dy
-土方十四郎	tu;aa fh;wd ui;aa si;aa lh;el
-土方徵美	tu;aa fh;wd vg;xw mz;dy
-土方歲三	tu;aa fh;wd sv;vx sj;aa
-土方紀風	tu;aa fh;wd ji;sj fg;ji
-土方葵	tu;aa fh;wd kv;cg
+土方	tu;aa fh;dg
+土方令	tu;aa fh;dg ly;rs
+土方勇美	tu;aa fh;dg ys;ly mz;dy
+土方十四郎	tu;aa fh;dg ui;aa si;aa lh;el
+土方徵美	tu;aa fh;dg vg;xw mz;dy
+土方歲三	tu;aa fh;dg sv;vx sj;aa
+土方紀風	tu;aa fh;dg ji;sj fg;ji
+土方葵	tu;aa fh;dg kv;cg
 土木夏克	tu;aa mu;ad xw;wz ke;eg
 土狼犬娘	tu;aa lh;ql qr;dd nd;nl
 土王	tu;aa wh;aa
@@ -19657,7 +19657,7 @@ use_preset_vocabulary: false
 在希望之前相會	zl;ut xi;ib wh;wo vi;dd qm;qd xd;mo hv;ro
 在平常的夜晚的海邊	zl;ut py;aa ih;jk de;bu ye;wd wj;om de;bu hl;dm bm;zf
 在座寫輕小說的各位全都有病	zl;ut zo;gz xx;bh qy;ig xc;ad uo;yd de;bu ge;wk wz;rl qr;rw db;ev yb;ou by;bb
-在彩虹的彼方	zl;ut cl;pc hs;ig de;bu bi;xp fh;wd
+在彩虹的彼方	zl;ut cl;pc hs;ig de;bu bi;xp fh;dg
 在想要消失的夜晚	zl;ut xd;xx yk;xn xc;dx ui;pf de;bu ye;wd wj;om
 在意的那個她	zl;ut yi;xy de;bu na;el ge;rg ta;ny
 在憲	zl;ut xm;bx
@@ -19666,7 +19666,7 @@ use_preset_vocabulary: false
 在投幣洗衣房裏睡着了	zl;ut tb;fu bi;jb xi;dx yi;dd fh;hf li;wy uv;oi vk;yo le;aa
 在拂曉的水平線上	zl;ut fu;ff xc;oy de;bu uv;ad py;aa xm;sq uh;aa
 在拉了翔之後把智能手機直接掉在了馬桶裏	zl;ut la;fl le;aa xd;yy vi;dd hb;xw ba;fb vi;ov ng;sb ub;pa ji;mj vi;uq jx;fq dc;fv zl;ut le;aa ma;ah ts;my li;wy
-在搖曳海波的彼方	zl;ut yk;ff ye;ap hl;dm bo;dp de;bu bi;xp fh;wd
+在搖曳海波的彼方	zl;ut yk;ff ye;ap hl;dm bo;dp de;bu bi;xp fh;dg
 在教室再會	zl;ut jc;wx ui;bv zl;aa hv;ro
 在星球終結之際呼吸着	zl;ut xy;ou qq;wq vs;sd jx;sj vi;dd ji;ej hu;kh xi;kj vo;yo
 在星遺物中沉睡的深層	zl;ut xy;ou yi;zg wu;nw vs;aa if;dj uv;oi de;bu uf;dm cg;uc
@@ -19682,7 +19682,7 @@ use_preset_vocabulary: false
 在櫻吹雪飛舞之中	zl;ut yy;my iv;kq xt;yx fz;ff wu;rf vi;dd vs;aa
 在櫻花樹下	zl;ut yy;my hw;ch uu;mc xw;ab
 在櫻花紛飛的那天之後	zl;ut yy;my hw;ch ff;sf fz;ff de;bu na;el tm;ad vi;dd hb;xw
-在水一方	zl;ut uv;ad yi;aa fh;wd
+在水一方	zl;ut uv;ad yi;aa fh;dg
 在永恆的終點	zl;ut ys;dd hg;xa de;bu vs;sd dm;hv
 在沒有你的世界裏無論聲音還是顏色都不存在	zl;ut mz;du yb;ou ni;re de;bu ui;ca jx;tj li;wy wu;rh lp;yl ug;eq yn;lo hl;zh ui;op yj;yy se;db db;ev bu;ad cp;uz zl;ut
 在沒有油的時候	zl;ut mz;du yb;ou yb;dy de;bu ui;os hb;ru
@@ -19714,9 +19714,9 @@ use_preset_vocabulary: false
 在盛滿秋色的風中起舞	zl;ut ug;mi mj;dr qq;hh se;db de;bu fg;ji vs;aa qi;zj wu;rf
 在相思樹下	zl;ut xd;mo si;xt uu;mc xw;ab
 在眉心點火	zl;ut mz;om xn;dd dm;hv ho;dd
-在看不見的地方死去	zl;ut kj;ou bu;ad jm;oe de;bu di;ty fh;wd si;db qu;ts
+在看不見的地方死去	zl;ut kj;ou bu;ad jm;oe de;bu di;ty fh;dg si;db qu;ts
 在睡不着的夜裏把你喰食	zl;ut uv;oi bu;ad ve;yo de;bu ye;wd li;wy ba;fb ni;re cj;ku ui;rl
-在祕密的前方等待着	zl;ut mi;ub mi;ub de;bu qm;qd fh;wd dg;vs dl;xs ve;yo
+在祕密的前方等待着	zl;ut mi;ub mi;ub de;bu qm;qd fh;dg dg;vs dl;xs ve;yo
 在神聖的夜晚	zl;ut uf;uu ug;wk de;bu ye;wd wj;om
 在祭典上大喊	zl;ut ji;uy dm;ba uh;aa da;ad hj;kx
 在稻妻城說晚安	zl;ut dk;hj qi;na ig;ti uo;yd wj;om an;bn
@@ -19745,12 +19745,12 @@ use_preset_vocabulary: false
 在超市後吸菸的故事	zl;ut ik;zv ui;wj hb;xw xi;kj yj;cy de;bu gu;wg ui;aa
 在超市後門吸菸的二人	zl;ut ik;zv ui;wj hb;xw mf;aa xi;kj yj;cy de;bu er;aa rf;pd
 在路上	zl;ut lu;zg uh;aa
-在追逐的夢想前方	zl;ut vv;zv vu;zu de;bu mg;cx xd;xx qm;qd fh;wd
+在追逐的夢想前方	zl;ut vv;zv vu;zu de;bu mg;cx xd;xx qm;qd fh;dg
 在這世界	zl;ut ve;zy ui;ca jx;tj
 在這世界的角落	zl;ut ve;zy ui;ca jx;tj de;bu jc;dy lo;cl
 在這世界盡頭詠唱愛的少女	zl;ut ve;zy ui;ca jx;tj jn;mh tb;yd ys;yy ih;ki ai;xw de;bu uk;xp nv;aa
 在這個世界與你同行	zl;ut ve;zy ge;rg ui;ca jx;tj yu;ba ni;re ts;kk hh;xi
-在這個地方	zl;ut ve;zy ge;rg di;ty fh;wd
+在這個地方	zl;ut ve;zy ge;rg di;ty fh;dg
 在這嶄新的季節裏	zl;ut ve;zy vj;uv xn;jq de;bu ji;hz jx;vj li;wy
 在這春日的天空	zl;ut ve;zy ip;of ri;aa de;bu tm;ad ks;xg
 在這條街上現在和你一起	zl;ut ve;zy tc;rt jx;xg uh;aa xm;wj zl;ut he;hk ni;re yi;aa qi;zj
@@ -19774,7 +19774,7 @@ use_preset_vocabulary: false
 在那個夏天等待	zl;ut na;el ge;rg xw;wz tm;ad dg;vs dl;xs
 在那個夏日的某天	zl;ut na;el ge;rg xw;wz ri;aa de;bu mb;mg tm;ad
 在那座橋發誓	zl;ut na;el zo;gz qc;mq fa;du ui;yv
-在那星的彼方	zl;ut na;el xy;ou de;bu bi;xp fh;wd
+在那星的彼方	zl;ut na;el xy;ou de;bu bi;xp fh;dg
 在那棵樹下相會吧	zl;ut na;el ke;mg uu;mc xw;ab xd;mo hv;ro ba;kb
 在那樣的一天一步一步走	zl;ut na;el yh;my de;bu yi;aa tm;ad yi;aa bu;vx yi;aa bu;vx zb;tv
 在那樣的雨天	zl;ut na;el yh;my de;bu yu;ad tm;ad
@@ -19795,7 +19795,7 @@ use_preset_vocabulary: false
 在雨中溺沒	zl;ut yu;ad vs;aa ni;dr mz;du
 在雨被爆破的世界裏	zl;ut yu;ad bz;yp bk;hb po;up de;bu ui;ca jx;tj li;wy
 在雪的盡頭呼喚你的名字	zl;ut xt;yx de;bu jn;mh tb;yd hu;kh hr;kh ni;re de;bu my;xk zi;bz
-在雪花綻開的那個地方	zl;ut xt;yx hw;ch vj;sd kl;mk de;bu na;el ge;rg di;ty fh;wd
+在雪花綻開的那個地方	zl;ut xt;yx hw;ch vj;sd kl;mk de;bu na;el ge;rg di;ty fh;dg
 在雪花閃耀的歸路上	zl;ut xt;yx hw;ch uj;mr yk;gd de;bu gv;vj lu;zg uh;aa
 在雪融化之前	zl;ut xt;yx rs;ig hw;rb vi;dd qm;qd
 在青梅竹馬的妹妹家開始家庭教師的工作後	zl;ut qy;of mz;mm vu;gg ma;ah de;bu mz;nw mz;nw jw;bu kl;mk ui;nt jw;bu ty;gt jc;wx ui;vb de;bu gs;aa zo;rv hb;xw
@@ -19887,7 +19887,7 @@ use_preset_vocabulary: false
 地心漂流	di;ty xn;dd pc;dp lq;di
 地心說	di;ty xn;dd uo;yd
 地怨虞	di;ty yr;xe yu;hw
-地方役	di;ty fh;wd yi;xu
+地方役	di;ty fh;dg yi;xu
 地星劍士	di;ty xy;ou jm;dq ui;aa
 地核俠	di;ty he;mh xw;rj
 地榆	di;ty yu;my
@@ -20239,7 +20239,7 @@ use_preset_vocabulary: false
 埃及九柱神	ai;tu ji;nd jq;py vu;mv uf;uu
 埃及九榮神	ai;tu ji;nd jq;py rs;mb uf;uu
 埃及大動員	ai;tu ji;nd da;ad ds;lv yr;kb
-埃及方塊	ai;tu ji;nd fh;wd ky;tg
+埃及方塊	ai;tu ji;nd fh;dg ky;tg
 埃及王子	ai;tu ji;nd wh;aa zi;aa
 埃及神	ai;tu ji;nd uf;uu
 埃及神明們的日常	ai;tu ji;nd uf;uu my;oo mf;rm de;bu ri;aa ih;jk
@@ -20964,12 +20964,12 @@ use_preset_vocabulary: false
 境田翔一	jy;tj tm;aa xd;yy yi;aa
 境界	jy;tj jx;tj
 境界上的地平線	jy;tj jx;tj uh;aa de;bu di;ty py;aa xm;sq
-境界之彼方	jy;tj jx;tj vi;dd bi;xp fh;wd
+境界之彼方	jy;tj jx;tj vi;dd bi;xp fh;dg
 境界之輪迴	jy;tj jx;tj vi;dd lp;il hv;zh
 境界亡靈	jy;tj jx;tj wh;da ly;wl
 境界戰機	jy;tj jx;tj vj;gd ji;mj
 境界生命物語	jy;tj jx;tj ug;na my;re wu;nw yu;yw
-境界的彼方	jy;tj jx;tj de;bu bi;xp fh;wd
+境界的彼方	jy;tj jx;tj de;bu bi;xp fh;dg
 境界的輪迴	jy;tj jx;tj de;bu lp;il hv;zh
 境界線	jy;tj jx;tj xm;sq
 境界線上的地平線	jy;tj jx;tj xm;sq uh;aa de;bu di;ty py;aa xm;sq
@@ -21597,7 +21597,7 @@ use_preset_vocabulary: false
 夏科婭	xw;wz ke;hd ya;ny
 夏空	xw;wz ks;xg
 夏空之光	xw;wz ks;xg vi;dd gd;ea
-夏空彼方	xw;wz ks;xg bi;xp fh;wd
+夏空彼方	xw;wz ks;xg bi;xp fh;dg
 夏空應援	xw;wz ks;xg yy;xv yr;fy
 夏空的英仙座	xw;wz ks;xg de;bu yy;cy xm;ru zo;gz
 夏空與海市蜃樓	xw;wz ks;xg yu;ba hl;dm ui;wj uf;ii lb;ml
@@ -21744,7 +21744,7 @@ use_preset_vocabulary: false
 夕神輝夜	xi;pd uf;uu hv;gj ye;wd
 夕神迅	xi;pd uf;uu xp;zu
 夕立	xi;pd li;da
-夕立方程式	xi;pd li;da fh;wd ig;hi ui;gy
+夕立方程式	xi;pd li;da fh;dg ig;hi ui;gy
 夕紫葉	xi;pd zi;sc ye;cm
 夕紫葉伊札瓦	xi;pd zi;sc ye;cm yi;ry va;mg wa;ad
 夕絲	xi;pd si;ss
@@ -22513,7 +22513,7 @@ use_preset_vocabulary: false
 夢璃凜	mg;cx li;wl ln;db
 夢璃夜天星	mg;cx li;wl ye;wd tm;ad xy;ou
 夢留別	mg;cx lq;td bx;dd
-夢的七次方	mg;cx de;bu qi;ag ci;dq fh;wd
+夢的七次方	mg;cx de;bu qi;ag ci;dq fh;dg
 夢的光點	mg;cx de;bu gd;ea dm;hv
 夢的前奏曲	mg;cx de;bu qm;qd zb;tf qu;aa
 夢的帷幕	mg;cx de;bu wz;jv mu;jm
@@ -22610,7 +22610,7 @@ use_preset_vocabulary: false
 夢野祕密子	mg;cx ye;ly mi;ub mi;ub zi;aa
 夢野紗鳥	mg;cx ye;ly ua;su nc;ph
 夢錐	mg;cx vv;jv
-夢開始的地方	mg;cx kl;mk ui;nt de;bu di;ty fh;wd
+夢開始的地方	mg;cx kl;mk ui;nt de;bu di;ty fh;dg
 夢間集	mg;cx jm;mo ji;vm
 夢闕山河	mg;cx qt;mj uj;aa he;dk
 夢關山	mg;cx gr;ma uj;aa
@@ -22654,14 +22654,14 @@ use_preset_vocabulary: false
 大久保藍子	da;ad jq;pd bk;rd lj;cj zi;aa
 大久保貴	da;ad jq;pd bk;rd gv;bg
 大九	da;ad jq;py
-大九州東方祭	da;ad jq;py vb;id ds;ad fh;wd ji;uy
+大九州東方祭	da;ad jq;py vb;id ds;ad fh;dg ji;uy
 大亂鬥	da;ad lr;gy db;wa
 大事年表	da;ad ui;aa nm;ra bc;fy
 大井	da;ad jy;aa
 大井麻利衣	da;ad jy;aa ma;gl li;hd yi;dd
 大亞當	da;ad ya;aa dh;tk
 大人	da;ad rf;pd
-大人也不知道的尋夢方法	da;ad rf;pd ye;gg bu;ad vi;ku dk;zu de;bu xp;ck mg;cx fh;wd fa;dq
+大人也不知道的尋夢方法	da;ad rf;pd ye;gg bu;ad vi;ku dk;zu de;bu xp;ck mg;cx fh;dg fa;dq
 大人們的樂園	da;ad rf;pd mf;rm de;bu le;my yr;ky
 大人渣	da;ad rf;pd va;di
 大人的玩具	da;ad rf;pd de;bu wj;wy ju;ba
@@ -23995,7 +23995,7 @@ use_preset_vocabulary: false
 天才王子的赤字國家重生術	tm;ad cl;ap wh;aa zi;aa de;bu ii;tb zi;bz go;kh jw;bu is;pa ug;na uu;xu
 天才玩偶	tm;ad cl;ap wj;wy ou;ry
 天才病	tm;ad cl;ap by;bb
-天才美少女學生會長教你民主主義的破壞方法	tm;ad cl;ap mz;dy uk;xp nv;aa xt;zb ug;na hv;ro vh;ad jc;wx ni;re mn;ag vu;dw vu;dw yi;yw de;bu po;up hy;th fh;wd fa;dq
+天才美少女學生會長教你民主主義的破壞方法	tm;ad cl;ap mz;dy uk;xp nv;aa xt;zb ug;na hv;ro vh;ad jc;wx ni;re mn;ag vu;dw vu;dw yi;yw de;bu po;up hy;th fh;dg fa;dq
 天才般的我	tm;ad cl;ap bj;vu de;bu wo;pd
 天才麻將少女	tm;ad cl;ap ma;gl jd;pc uk;xp nv;aa
 天才麻將少女阿知賀篇	tm;ad cl;ap ma;gl jd;pc uk;xp nv;aa aa;ek vi;ku he;bj pm;vb
@@ -24305,7 +24305,7 @@ use_preset_vocabulary: false
 天空與風跳起的戀愛圓舞曲	tm;ad ks;xg yu;ba fg;ji tc;zv qi;zj de;bu lm;xs ai;xw yr;ky wu;rf qu;aa
 天空色廣播	tm;ad ks;xg se;db gd;gh bo;ff
 天空覆層的觀測者	tm;ad ks;xg fu;xf cg;uc de;bu gr;jv ce;dz ve;ol
-天空觸手可及的地方	tm;ad ks;xg iu;ju ub;pa ke;dk ji;nd de;bu di;ty fh;wd
+天空觸手可及的地方	tm;ad ks;xg iu;ju ub;pa ke;dk ji;nd de;bu di;ty fh;dg
 天空訓練員	tm;ad ks;xg xp;yi lm;sj yr;kb
 天空軌道	tm;ad ks;xg gv;ij dk;zu
 天空追逐區域	tm;ad ks;xg vv;zv vu;zu qu;kp yu;th
@@ -24446,7 +24446,7 @@ use_preset_vocabulary: false
 天邪鬼黃	tm;ad xx;ey gv;pd hd;cb
 天邪龍王	tm;ad xx;ey ls;lg wh;aa
 天部秋成	tm;ad bu;ek qq;hh ig;gg
-天都彼方	tm;ad du;ev bi;xp fh;wd
+天都彼方	tm;ad du;ev bi;xp fh;dg
 天酒馨	tm;ad jq;dy xn;xu
 天里美奈	tm;ad li;aa mz;dy nl;du
 天野凜	tm;ad ye;ly ln;db
@@ -24514,7 +24514,7 @@ use_preset_vocabulary: false
 天青車道	tm;ad qy;of ie;aa dk;zu
 天音	tm;ad yn;lo
 天音巫呼	tm;ad yn;lo wu;gc hu;kh
-天音彼方	tm;ad yn;lo bi;xp fh;wd
+天音彼方	tm;ad yn;lo bi;xp fh;dg
 天音月咲	tm;ad yn;lo yt;pa xc;kg
 天音月夜	tm;ad yn;lo yt;pa ye;wd
 天音瑪麗	tm;ad yn;lo ma;wm li;ll
@@ -24541,7 +24541,7 @@ use_preset_vocabulary: false
 天體圖	tm;ad ti;gd tu;kh
 天體壓制用最終兵器傑頓	tm;ad ti;gd ya;ty vi;dg ys;kf zv;oq vs;sd by;qb qi;kk jx;rj dp;yt
 天體操控	tm;ad ti;gd ck;fz ks;fk
-天體的方式	tm;ad ti;gd de;bu fh;wd ui;gy
+天體的方式	tm;ad ti;gd de;bu fh;dg ui;gy
 天體的秩序	tm;ad ti;gd de;bu vi;hu xu;gy
 天體與生命體鏈接	tm;ad ti;gd yu;ba ug;na my;re ti;gd lm;jl jx;fq
 天體英雄	tm;ad ti;gd yy;cy xs;vh
@@ -25003,7 +25003,7 @@ use_preset_vocabulary: false
 奇蹟之光臨	qi;dk ji;zz vi;dd gd;ea ln;ik
 奇蹟之年	qi;dk ji;zz vi;dd nm;ra
 奇蹟之復活	qi;dk ji;zz vi;dd fu;xf ho;du
-奇蹟之方舟	qi;dk ji;zz vi;dd fh;wd vb;pd
+奇蹟之方舟	qi;dk ji;zz vi;dd fh;dg vb;pd
 奇蹟之殘照	qi;dk ji;zz vi;dd cj;dj vk;hv
 奇蹟之海	qi;dk ji;zz vi;dd hl;dm
 奇蹟之發掘	qi;dk ji;zz vi;dd fa;du jt;fq
@@ -26139,7 +26139,7 @@ use_preset_vocabulary: false
 如果的話	ru;nk go;tm de;bu hw;yu
 如果突然想起我	ru;nk go;tm tu;xq rj;hq xd;xx qi;zj wo;pd
 如果窺見到夢想	ru;nk go;tm kv;xg jm;oe dk;dv mg;cx xd;xx
-如果終點還在前方	ru;nk go;tm vs;sd dm;hv hl;zh zl;ut qm;qd fh;wd
+如果終點還在前方	ru;nk go;tm vs;sd dm;hv hl;zh zl;ut qm;qd fh;dg
 如果給我打錢的話	ru;nk go;tm gz;sh wo;pd da;fd qm;jj de;bu hw;yu
 如果能在夢中改變世界	ru;nk go;tm ng;sb zl;ut mg;cx vs;aa gl;wj bm;ws ui;ca jx;tj
 如果能在夢中相遇	ru;nk go;tm ng;sb zl;ut mg;cx vs;aa xd;mo yu;zy
@@ -27512,7 +27512,7 @@ use_preset_vocabulary: false
 宅女	vl;bq nv;aa
 宅女是如何煉成的	vl;bq nv;aa ui;op ru;nk he;rk lm;hj ig;gg de;bu
 宅學家的自我修養	vl;bq xt;zb jw;bu de;bu zi;pa wo;pd xq;rp yh;yl
-宅方	vl;bq fh;wd
+宅方	vl;bq fh;dg
 宅物	vl;bq wu;nw
 宅男	vl;bq nj;tl
 宅男不該活在世界上事件	vl;bq nj;tl bu;ad gl;yh ho;du zl;ut ui;ca jx;tj uh;aa ui;aa jm;rn
@@ -27617,7 +27617,7 @@ use_preset_vocabulary: false
 宇宙神作	yu;by vb;by uf;uu zo;rv
 宇宙科學警備隊	yu;by vb;by ke;hd xt;zb jy;yj bz;ry dv;eu
 宇宙空間站	yu;by vb;by ks;xg jm;mo vj;lv
-宇宙立方	yu;by vb;by li;da fh;wd
+宇宙立方	yu;by vb;by li;da fh;dg
 宇宙第一小兔兔	yu;by vb;by di;vp yi;aa xc;ad tu;dd tu;dd
 宇宙級的愛	yu;by vb;by ji;sj de;bu ai;xw
 宇宙耀變龍	yu;by vb;by yk;gd bm;ws ls;lg
@@ -28263,8 +28263,8 @@ use_preset_vocabulary: false
 宗形巡	zs;bu xy;pk xp;zi
 宗教審判庭	zs;bu jc;wx uf;bf pj;db ty;gt
 宗教概念	zs;bu jc;wx gl;mj nm;xj
-宗方京助	zs;bu fh;wd jy;wx vu;lq
-宗方甚六	zs;bu fh;wd uf;qa lq;wb
+宗方京助	zs;bu fh;dg jy;wx vu;lq
+宗方甚六	zs;bu fh;dg uf;qa lq;wb
 宗次郎	zs;bu ci;dq lh;el
 宗次郎之歌	zs;bu ci;dq lh;el vi;dd ge;qg
 宗派	zs;bu pl;dp
@@ -28280,13 +28280,13 @@ use_preset_vocabulary: false
 宗預	zs;bu yu;yy
 宗黃紅燒肉	zs;bu hd;cb hs;sg uk;hy rb;ad
 官志宏	gr;bg vi;xu hs;bh
-官方吐槽	gr;bg fh;wd tu;kt ck;mc
-官方圖集	gr;bg fh;wd tu;kh ji;vm
-官方展板	gr;bg fh;wd vj;uy bj;mf
-官方整活	gr;bg fh;wd vg;vi ho;du
-官方有病	gr;bg fh;wd yb;ou by;bb
-官方玩梗	gr;bg fh;wd wj;wy gg;mg
-官方逼死同人	gr;bg fh;wd bi;zf si;db ts;kk rf;pd
+官方吐槽	gr;bg fh;dg tu;kt ck;mc
+官方圖集	gr;bg fh;dg tu;kh ji;vm
+官方展板	gr;bg fh;dg vj;uy bj;mf
+官方整活	gr;bg fh;dg vg;vi ho;du
+官方有病	gr;bg fh;dg yb;ou by;bb
+官方玩梗	gr;bg fh;dg wj;wy gg;mg
+官方逼死同人	gr;bg fh;dg bi;zf si;db ts;kk rf;pd
 官渡之戰	gr;bg du;dd vi;dd vj;gd
 官逼同死	gr;bg bi;zf ts;kk si;db
 官配	gr;bg pz;yj
@@ -28628,7 +28628,7 @@ use_preset_vocabulary: false
 家用機	jw;bu ys;kf ji;mj
 家用版曲目	jw;bu ys;kf bj;pf qu;aa mu;aa
 家用遊戲機	jw;bu ys;kf yb;zy xi;gd ji;mj
-家的方向	jw;bu de;bu fh;wd xd;pk
+家的方向	jw;bu de;bu fh;dg xd;pk
 家破人亡	jw;bu po;up rf;pd wh;da
 家虎	jw;bu hu;hj
 家裏有礦	jw;bu li;wy yb;ou kd;ug
@@ -28684,7 +28684,7 @@ use_preset_vocabulary: false
 寂靜之道	ji;bu jy;qv vi;dd dk;zu
 寂靜修女	ji;bu jy;qv xq;rp nv;aa
 寂靜地綻放	ji;bu jy;qv di;ty vj;sd fh;wf
-寂靜榮譽方舟騎士	ji;bu jy;qv rs;mb yu;jy fh;wd vb;pd qi;mq ui;aa
+寂靜榮譽方舟騎士	ji;bu jy;qv rs;mb yu;jy fh;dg vb;pd qi;mq ui;aa
 寂靜榮譽暗黑騎士	ji;bu jy;qv rs;mb yu;jy an;oy hz;ha qi;mq ui;aa
 寂靜火焰	ji;bu jy;qv ho;dd yj;hj
 寂靜的冬夜	ji;bu jy;qv de;bu ds;wd ye;wd
@@ -28838,7 +28838,7 @@ use_preset_vocabulary: false
 寒刃	hj;bd rf;dd
 寒千落	hj;bd qm;pa lo;cl
 寒哥	hj;bd ge;kd
-寒夜方舟	hj;bd ye;wd fh;wd vb;pd
+寒夜方舟	hj;bd ye;wd fh;dg vb;pd
 寒天	hj;bd tm;ad
 寒川谷尋	hj;bd ir;pa gu;bk xp;ck
 寒木春華	hj;bd mu;ad ip;of hw;ca
@@ -28906,7 +28906,7 @@ use_preset_vocabulary: false
 實現吧	ui;bg xm;wj ba;kb
 實現夢想者	ui;bg xm;wj mg;cx xd;xx ve;ol
 實現正義部	ui;bg xm;wj vg;av yi;yw bu;ek
-實現的彼方	ui;bg xm;wj de;bu bi;xp fh;wd
+實現的彼方	ui;bg xm;wj de;bu bi;xp fh;dg
 實羽優希	ui;bg yu;xx yb;rw xi;ib
 實莉	ui;bg li;cl
 實踐級	ui;bg jm;zj ji;sj
@@ -28970,7 +28970,7 @@ use_preset_vocabulary: false
 寫給社交恐懼症的一首歌	xx;bh gz;sh ue;ut jc;li ks;xg ju;xq vg;bv de;bu yi;aa ub;qz ge;qg
 寫給秋末的你	xx;bh gz;sh qq;hh mo;ad de;bu ni;re
 寫給網球王子們	xx;bh gz;sh wh;sw qq;wq wh;aa zi;aa mf;rm
-寫給遠方的歌	xx;bh gz;sh yr;zy fh;wd de;bu ge;qg
+寫給遠方的歌	xx;bh gz;sh yr;zy fh;dg de;bu ge;qg
 寫輪眼	xx;bh lp;il yj;og
 寬叔遺作	kr;bd uu;yx yi;zg zo;rv
 寬吻海豚	kr;bd wf;kw hl;dm tp;ou
@@ -29212,7 +29212,7 @@ use_preset_vocabulary: false
 將全世界的幸福	jd;pc qr;rw ui;ca jx;tj de;bu xy;tu fu;uf
 將凋逝的音樂盒	jd;pc dc;dv ui;zv de;bu yn;lo yt;my he;mh
 將勇者的重要部位暴力拆遷	jd;pc ys;ly ve;ol de;bu vs;pa yk;xn bu;ek wz;rl bk;ou li;gp il;fi qm;zs
-將四方形的世界踏成相遇的圓	jd;pc si;aa fh;wd xy;pk de;bu ui;ca jx;tj ta;zt ig;gg xd;mo yu;zy de;bu yr;ky
+將四方形的世界踏成相遇的圓	jd;pc si;aa fh;dg xy;pk de;bu ui;ca jx;tj ta;zt ig;gg xd;mo yu;zy de;bu yr;ky
 將國之天鷹星	jd;pc go;kh vi;dd tm;ad yy;nv xy;ou
 將國之鷲星	jd;pc go;kh vi;dd jq;nj xy;ou
 將國戡亂記	jd;pc go;kh kj;gu lr;gy ji;yj
@@ -29533,7 +29533,7 @@ use_preset_vocabulary: false
 小動物之星	xc;ad ds;lv wu;nw vi;dd xy;ou
 小勝	xc;ad ug;lf
 小包	xc;ad bk;gs
-小北方	xc;ad bz;ag fh;wd
+小北方	xc;ad bz;ag fh;dg
 小千	xc;ad qm;pa
 小千早	xc;ad qm;pa zk;ou
 小千村柚柚	xc;ad qm;pa cp;mc yb;my yb;my
@@ -29610,7 +29610,7 @@ use_preset_vocabulary: false
 小型打磨機	xc;ad xy;tx da;fd mo;um ji;mj
 小型挖掘機	xc;ad xy;tx wa;fw jt;fq ji;mj
 小型挖溝機	xc;ad xy;tx wa;fw gb;dg ji;mj
-小型東方樂祭	xc;ad xy;tx ds;ad fh;wd le;my ji;uy
+小型東方樂祭	xc;ad xy;tx ds;ad fh;dg le;my ji;uy
 小型油壓破碎機	xc;ad xy;tx yb;dy ya;ty po;up sv;uz ji;mj
 小型活動劇情	xc;ad xy;tx ho;du ds;lv ju;dj qy;xq
 小型液壓破碎機	xc;ad xy;tx ye;dy ya;ty po;up sv;uz ji;mj
@@ -30256,7 +30256,7 @@ use_preset_vocabulary: false
 小白君的公寓	xc;ad bl;pa jp;ky de;bu gs;sb yu;by
 小白咲月	xc;ad bl;pa xc;kg yt;pa
 小白川愛菜	xc;ad bl;pa ir;pa ai;xw cl;cc
-小白方	xc;ad bl;pa fh;wd
+小白方	xc;ad bl;pa fh;dg
 小白狼	xc;ad bl;pa lh;ql
 小白球	xc;ad bl;pa qq;wq
 小白龍	xc;ad bl;pa ls;lg
@@ -30759,7 +30759,7 @@ use_preset_vocabulary: false
 少女地獄	uk;xp nv;aa di;ty yu;qq
 少女夜行性	uk;xp nv;aa ye;wd xy;xi xy;xu
 少女失格	uk;xp nv;aa ui;pf ge;mg
-少女如來的原諒方式	uk;xp nv;aa ru;nk ll;ad de;bu yr;ix ld;yj fh;wd ui;gy
+少女如來的原諒方式	uk;xp nv;aa ru;nk ll;ad de;bu yr;ix ld;yj fh;dg ui;gy
 少女妄想中	uk;xp nv;aa wh;nw xd;xx vs;aa
 少女學校	uk;xp nv;aa xt;zb xc;mj
 少女寸劇	uk;xp nv;aa cp;ad ju;dj
@@ -31039,7 +31039,7 @@ use_preset_vocabulary: false
 尤里亞斯	yb;ad li;aa ya;aa si;jq
 尤里兵營	yb;ad li;aa by;qb yy;lb
 尤里卡	yb;ad li;aa ka;ub
-尤里卡的施愛方式	yb;ad li;aa ka;ub de;bu ui;fy ai;xw fh;wd ui;gy
+尤里卡的施愛方式	yb;ad li;aa ka;ub de;bu ui;fy ai;xw fh;dg ui;gy
 尤里卡突襲者	yb;ad li;aa ka;ub tu;xq xi;yl ve;ol
 尤里卡農	yb;ad li;aa ka;ub ns;qi
 尤里嘉諾	yb;ad li;aa jw;uj no;yr
@@ -32507,7 +32507,7 @@ use_preset_vocabulary: false
 左撇子	zo;ug px;fb zi;aa
 左文字小夜	zo;ug wf;wi zi;bz xc;ad ye;wd
 左文字派	zo;ug wf;wi zi;bz pl;dp
-左方之地	zo;ug fh;wd vi;dd di;ty
+左方之地	zo;ug fh;dg vi;dd di;ty
 左施	zo;ug ui;fy
 左木	zo;ug mu;ad
 左棻	zo;ug ff;cm
@@ -32674,7 +32674,7 @@ use_preset_vocabulary: false
 巫女志保	wu;gc nv;aa vi;xu bk;rd
 巫女抱	wu;gc nv;aa bk;fb
 巫女服	wu;gc nv;aa fu;oy
-巫女服穿戴方法	wu;gc nv;aa fu;oy ir;xy dl;gg fh;wd fa;dq
+巫女服穿戴方法	wu;gc nv;aa fu;oy ir;xy dl;gg fh;dg fa;dq
 巫女版	wu;gc nv;aa bj;pf
 巫女的求神	wu;gc nv;aa de;bu qq;ad uf;uu
 巫女神小依	wu;gc nv;aa uf;uu xc;ad yi;ry
@@ -33247,11 +33247,11 @@ use_preset_vocabulary: false
 希望的學園與絕望的高中生	xi;ib wh;wo de;bu xt;zb yr;ky yu;ba jt;sb wh;wo de;bu gk;wk vs;aa ug;na
 希望的宇宙的	xi;ib wh;wo de;bu yu;by vb;by de;bu
 希望的形狀	xi;ib wh;wo de;bu xy;pk vd;qp
-希望的彼方	xi;ib wh;wo de;bu bi;xp fh;wd
+希望的彼方	xi;ib wh;wo de;bu bi;xp fh;dg
 希望的戰士	xi;ib wh;wo de;bu vj;gd ui;aa
 希望的棱鏡	xi;ib wh;wo de;bu lg;ml jy;jj
 希望的花蕾	xi;ib wh;wo de;bu hw;ch lz;cl
-希望的配方	xi;ib wh;wo de;bu pz;yj fh;wd
+希望的配方	xi;ib wh;wo de;bu pz;yj fh;dg
 希望的鐘聲	xi;ib wh;wo de;bu vs;jt ug;eq
 希望皇	xi;ib wh;wo hd;bw
 希望皇霍普	xi;ib wh;wo hd;bw ho;yv pu;ob
@@ -34865,7 +34865,7 @@ use_preset_vocabulary: false
 廣島	gd;gh dk;nu
 廣島城	gd;gh dk;nu ig;ti
 廣島弁	gd;gh dk;nu bm;cs
-廣島方言	gd;gh dk;nu fh;wd yj;wk
+廣島方言	gd;gh dk;nu fh;dg yj;wk
 廣島縣	gd;gh dk;nu xm;xx
 廣島縣立竹原南高等學校	gd;gh dk;nu xm;xx li;da vu;gg yr;ix nj;ua gk;wk dg;vs xt;zb xc;mj
 廣島腔	gd;gh dk;nu qd;ok
@@ -34959,7 +34959,7 @@ use_preset_vocabulary: false
 建國後不許成精	jm;zy go;kh hb;xw bu;ad xu;yw ig;gg jy;mq
 建國後動物不許成精	jm;zy go;kh hb;xw ds;lv wu;nw bu;ad xu;yw ig;gg jy;mq
 建寧公主	jm;zy ny;bd gs;sb vu;dw
-建御名方	jm;zy yu;xx my;xk fh;wd
+建御名方	jm;zy yu;xx my;xk fh;dg
 建御雷	jm;zy yu;xx lz;yt
 建御雷之男神	jm;zy yu;xx lz;yt vi;dd nj;tl uf;uu
 建御雷神	jm;zy yu;xx lz;yt uf;uu
@@ -35018,7 +35018,7 @@ use_preset_vocabulary: false
 弓場拓磨	gs;vg ih;ty to;fu mo;um
 弓場沙織	gs;vg ih;ty ua;du vi;sg
 弓場隊	gs;vg ih;ty dv;eu
-弓家葉方	gs;vg jw;bu ye;cm fh;wd
+弓家葉方	gs;vg jw;bu ye;cm fh;dg
 弓弦艾莉歐諾拉	gs;vg xm;gx ai;ci li;cl ou;qq no;yr la;fl
 弓沙也加	gs;vg ua;du ye;gg jw;lk
 弓病黃泉	gs;vg by;bb hd;cb qr;ub
@@ -35423,7 +35423,7 @@ use_preset_vocabulary: false
 張飛	vh;gi fz;ff
 張飛娘	vh;gi fz;ff nd;nl
 張馨予	vh;gi xn;xu yu;sa
-張馨方	vh;gi xn;xu fh;wd
+張馨方	vh;gi xn;xu fh;dg
 張鬍子	vh;gi hu;ih zi;aa
 張魯	vh;gi lu;yo
 張鵬飛	vh;gi pg;np fz;ff
@@ -35506,7 +35506,7 @@ use_preset_vocabulary: false
 強烈的打落	qd;gi lx;hl de;bu da;fd lo;cl
 強爸	qd;gi ba;fb
 強狼人	qd;gi lh;ql rf;pd
-強的不要臉的方程式	qd;gi de;bu bu;ad yk;xn lm;oq de;bu fh;wd ig;hi ui;gy
+強的不要臉的方程式	qd;gi de;bu bu;ad yk;xn lm;oq de;bu fh;dg ig;hi ui;gy
 強盜	qd;gi dk;mc
 強盜鼠	qd;gi dk;mc uu;ju
 強盧卡貝利可羅	qd;gi lu;hm ka;ub bz;ob li;hd ke;dk lo;sv
@@ -35703,7 +35703,7 @@ use_preset_vocabulary: false
 彩虹社學園	cl;pc hs;ig ue;ut xt;zb yr;ky
 彩虹社性癖組	cl;pc hs;ig ue;ut xy;xu pi;bb zu;sq
 彩虹糖	cl;pc hs;ig th;mt
-彩虹綻放的地方	cl;pc hs;ig vj;sd fh;wf de;bu di;ty fh;wd
+彩虹綻放的地方	cl;pc hs;ig vj;sd fh;wf de;bu di;ty fh;dg
 彩虹美華	cl;pc hs;ig mz;dy hw;ca
 彩虹色午後	cl;pc hs;ig se;db wu;ru hb;xw
 彩虹色天空	cl;pc hs;ig se;db tm;ad ks;xg
@@ -35909,13 +35909,13 @@ use_preset_vocabulary: false
 彼得潘綜合症	bi;xp de;xc pj;df zs;sz he;rk vg;bv
 彼得班傑明帕克	bi;xp de;xc bj;dw jx;rj my;oo pa;jb ke;eg
 彼得菲茨傑拉德	bi;xp de;xc fz;cf ci;cc jx;rj la;fl de;xx
-彼方	bi;xp fh;wd
-彼方劍語	bi;xp fh;wd jm;dq yu;yw
-彼方此方	bi;xp fh;wd ci;vb fh;wd
-彼方的阿斯特拉	bi;xp fh;wd de;bu aa;ek si;jq te;ns la;fl
-彼方盡舞櫻之旋律	bi;xp fh;wd jn;mh wu;rf yy;my vi;dd xr;fp lv;xy
-彼方而來的鎮魂歌	bi;xp fh;wd er;aa ll;ad de;bu vf;jv hp;gy ge;qg
-彼方飛舞的櫻花的旋律	bi;xp fh;wd fz;ff wu;rf de;bu yy;my hw;ch de;bu xr;fp lv;xy
+彼方	bi;xp fh;dg
+彼方劍語	bi;xp fh;dg jm;dq yu;yw
+彼方此方	bi;xp fh;dg ci;vb fh;dg
+彼方的阿斯特拉	bi;xp fh;dg de;bu aa;ek si;jq te;ns la;fl
+彼方盡舞櫻之旋律	bi;xp fh;dg jn;mh wu;rf yy;my vi;dd xr;fp lv;xy
+彼方而來的鎮魂歌	bi;xp fh;dg er;aa ll;ad de;bu vf;jv hp;gy ge;qg
+彼方飛舞的櫻花的旋律	bi;xp fh;dg fz;ff wu;rf de;bu yy;my hw;ch de;bu xr;fp lv;xy
 彼時彼女	bi;xp ui;os bi;xp nv;aa
 彼時藍星	bi;xp ui;os lj;cj xy;ou
 彼此不見的歲月	bi;xp ci;vb bu;ad jm;oe de;bu sv;vx yt;pa
@@ -35938,7 +35938,7 @@ use_preset_vocabulary: false
 往生歌	wh;xv ug;na ge;qg
 往異次元的縫隙	wh;xv yi;tg ci;dq yr;aw de;bu fg;sf xi;ex
 往耳中	wh;xv er;aa vs;aa
-往遙遠的彼方去	wh;xv yk;zf yr;zy de;bu bi;xp fh;wd qu;ts
+往遙遠的彼方去	wh;xv yk;zf yr;zy de;bu bi;xp fh;dg qu;ts
 征戰者	vg;xv vj;gd ve;ol
 征服世界	vg;xv fu;oy ui;ca jx;tj
 征服欲	vg;xv fu;oy yu;qg
@@ -36181,7 +36181,7 @@ use_preset_vocabulary: false
 從前有座靈劍山	cs;xv qm;qd yb;ou zo;gz ly;wl jm;dq uj;aa
 從前有座靈劍山歌曲	cs;xv qm;qd yb;ou zo;gz ly;wl jm;dq uj;aa ge;qg qu;aa
 從口中綻放的花的話語	cs;xv kb;aa vs;aa vj;sd fh;wf de;bu hw;ch de;bu hw;yu yu;yw
-從同居開始的宅女友養成方法	cs;xv ts;kk ju;ug kl;mk ui;nt de;bu vl;bq nv;aa yb;yu yh;yl ig;gg fh;wd fa;dq
+從同居開始的宅女友養成方法	cs;xv ts;kk ju;ug kl;mk ui;nt de;bu vl;bq nv;aa yb;yu yh;yl ig;gg fh;dg fa;dq
 從塔樓一躍而下	cs;xv ta;td lb;ml yi;aa yt;zd er;aa xw;ab
 從妖靈到誒愛	cs;xv yk;ny ly;wl dk;dv ei;yy ai;xw
 從容欲	cs;xv rs;bg yu;qg
@@ -36196,7 +36196,7 @@ use_preset_vocabulary: false
 從森林之國而來	cs;xv sf;ml ln;mm vi;dd go;kh er;aa ll;ad
 從極之淵	cs;xv ji;mj vi;dd yr;da
 從極星飄落的少女	cs;xv ji;mj xy;ou pc;fp lo;cl de;bu uk;xp nv;aa
-從此方到彼方	cs;xv ci;vb fh;wd dk;dv bi;xp fh;wd
+從此方到彼方	cs;xv ci;vb fh;dg dk;dv bi;xp fh;dg
 從此樽前唯故里	cs;xv ci;vb zp;mz qm;qd wz;kv gu;wg li;aa
 從漫畫了解	cs;xv mj;dm hw;ya lc;aa jx;jn
 從烏托邦中逃出	cs;xv wu;ph to;fq bh;ef vs;aa tk;zv iu;aa
@@ -36209,7 +36209,7 @@ use_preset_vocabulary: false
 從者全鑑	cs;xv ve;ol qr;rw jm;jj
 從者宇宙	cs;xv ve;ol yu;by vb;by
 從者界	cs;xv ve;ol jx;tj
-從薄暮那方而來	cs;xv bo;cc mu;om na;el fh;wd er;aa ll;ad
+從薄暮那方而來	cs;xv bo;cc mu;om na;el fh;dg er;aa ll;ad
 從衆心理	cs;xv vs;xd xn;dd li;wl
 從衆效應	cs;xv vs;xd xc;wj yy;xv
 從被甩開始的戀愛喜劇	cs;xv bz;yp uy;pg kl;mk ui;nt de;bu lm;xs ai;xw xi;uk ju;dj
@@ -36229,7 +36229,7 @@ use_preset_vocabulary: false
 從零到無限	cs;xv ly;yl dk;dv wu;rh xm;eg
 從騎士	cs;xv qi;mq ui;aa
 御三家	yu;xx sj;aa jw;bu
-御世方那子	yu;xx ui;ca fh;wd na;el zi;aa
+御世方那子	yu;xx ui;ca fh;dg na;el zi;aa
 御主	yu;xx vu;dw
 御久間智	yu;xx jq;pd jm;mo vi;ov
 御伽之國	yu;xx ga;rj vi;dd go;kh
@@ -37141,7 +37141,7 @@ use_preset_vocabulary: false
 志摩壽奈櫻	vi;xu mo;um ub;uc nl;du yy;my
 志摩子	vi;xu mo;um zi;aa
 志摩崎舞子	vi;xu mo;um qi;uq wu;rf zi;aa
-志方晶子	vi;xu fh;wd jy;oo zi;aa
+志方晶子	vi;xu fh;dg jy;oo zi;aa
 志朗	vi;xu lh;ol
 志木場寢亞	vi;xu mu;ad ih;ty qn;by ya;aa
 志村八惠	vi;xu cp;mc ba;pd hv;xh
@@ -37191,7 +37191,7 @@ use_preset_vocabulary: false
 志麻	vi;xu ma;gl
 志麻子	vi;xu ma;gl zi;aa
 志麻賀津紀	vi;xu ma;gl he;bj jn;dy ji;sj
-忘不了的地方	wh;xw bu;ad lc;aa de;bu di;ty fh;wd
+忘不了的地方	wh;xw bu;ad lc;aa de;bu di;ty fh;dg
 忘了吧	wh;xw le;aa ba;kb
 忘卻	wh;xw qt;eg
 忘卻中	wh;xw qt;eg vs;aa
@@ -37436,7 +37436,7 @@ use_preset_vocabulary: false
 思念合而爲一吧	si;xt nm;xj he;rk er;aa wz;vh yi;aa ba;kb
 思念塵埃	si;xt nm;xj if;tl ai;tu
 思念於夏日離去的你	si;xt nm;xj yu;fd xw;wz ri;aa li;vl qu;ts de;bu ni;re
-思念的彼方	si;xt nm;xj de;bu bi;xp fh;wd
+思念的彼方	si;xt nm;xj de;bu bi;xp fh;dg
 思念着你	si;xt nm;xj ve;yo ni;re
 思念轉晴	si;xt nm;xj vr;iv qy;oq
 思念體	si;xt nm;xj ti;gd
@@ -37836,7 +37836,7 @@ use_preset_vocabulary: false
 悲傷正處極光中	bz;xf uh;ry vg;av iu;hi ji;mj gd;ea vs;aa
 悲傷測量機	bz;xf uh;ry ce;dz ld;ol ji;mj
 悲傷的彼岸	bz;xf uh;ry de;bu bi;xp an;ug
-悲傷的方向	bz;xf uh;ry de;bu fh;wd xd;pk
+悲傷的方向	bz;xf uh;ry de;bu fh;dg xd;pk
 悲傷的早晨	bz;xf uh;ry de;bu zk;ou if;oi
 悲傷的星座	bz;xf uh;ry de;bu xy;ou zo;gz
 悲傷的沙漏	bz;xf uh;ry de;bu ua;du lb;dl
@@ -37950,7 +37950,7 @@ use_preset_vocabulary: false
 惠庭慧海	hv;xh ty;gt hv;xh hl;dm
 惠庭椎	hv;xh ty;gt vv;mv
 惠惠	hv;xh hv;xh
-惠方卷	hv;xh fh;wd jr;ef
+惠方卷	hv;xh fh;dg jr;ef
 惠比壽	hv;xh bi;bb ub;uc
 惠比壽司	hv;xh bi;bb ub;uc si;gk
 惠比壽小福	hv;xh bi;bb ub;uc xc;ad fu;uf
@@ -38106,8 +38106,8 @@ use_preset_vocabulary: false
 惡魔的手鏡	ee;xy mo;gm de;bu ub;pa jy;jj
 惡魔的破壞	ee;xy mo;gm de;bu po;up hy;th
 惡魔的聖域	ee;xy mo;gm de;bu ug;wk yu;th
-惡魔的舞蹈方式	ee;xy mo;gm de;bu wu;rf dk;zj fh;wd ui;gy
-惡魔的舞蹈方法	ee;xy mo;gm de;bu wu;rf dk;zj fh;wd fa;dq
+惡魔的舞蹈方式	ee;xy mo;gm de;bu wu;rf dk;zj fh;dg ui;gy
+惡魔的舞蹈方法	ee;xy mo;gm de;bu wu;rf dk;zj fh;dg fa;dq
 惡魔的行進	ee;xy mo;gm de;bu xy;xi jn;zv
 惡魔的謎語	ee;xy mo;gm de;bu mi;ym yu;yw
 惡魔的雄叫	ee;xy mo;gm de;bu xs;vh jc;kj
@@ -38259,7 +38259,7 @@ use_preset_vocabulary: false
 想象森林	xd;xx xd;du sf;ml ln;mm
 想象高潮	xd;xx xd;du gk;wk ik;di
 想起了你	xd;xx qi;zj le;aa ni;re
-想起遠方陋室	xd;xx qi;zj yr;zy fh;wd lb;ea ui;bv
+想起遠方陋室	xd;xx qi;zj yr;zy fh;dg lb;ea ui;bv
 想進入你的世界	xd;xx jn;zv ru;pd ni;re de;bu ui;ca jx;tj
 惹人成癮	re;xr rf;pd ig;gg yn;bx
 愁雲使者	ib;xq yp;yy ui;rl ve;ol
@@ -38353,7 +38353,7 @@ use_preset_vocabulary: false
 愛克雪拉諾亞奧勒	ai;xw ke;eg xt;yx la;fl no;yr ya;aa ao;db le;lg
 愛內周太	ai;xw nz;kr vb;kt tl;dd
 愛到深處自然黑	ai;xw dk;dv uf;dm iu;hi zi;pa rj;hq hz;ha
-愛即良方	ai;xw ji;eg ld;dg fh;wd
+愛即良方	ai;xw ji;eg ld;dg fh;dg
 愛原亞里沙	ai;xw yr;ix ya;aa li;aa ua;du
 愛原圭織	ai;xw yr;ix gv;tt vi;sg
 愛及屋烏	ai;xw ji;nd wu;uv wu;ph
@@ -38826,8 +38826,8 @@ use_preset_vocabulary: false
 感謝型歌姬亞瑟	gj;xx xx;yu xy;tx ge;qg ji;ni ya;aa se;wb
 感謝型盜賊亞瑟	gj;xx xx;yu xy;tx dk;mc zz;br ya;aa se;wb
 感謝的經驗值	gj;xx xx;yu de;bu jy;sg yj;mq vi;rv
-感質方舟	gj;xx vi;bj fh;wd vb;pd
-愧疚遊戲的製作方法	kv;xg jq;bj yb;zy xi;gd de;bu vi;yv zo;rv fh;wd fa;dq
+感質方舟	gj;xx vi;bj fh;dg vb;pd
+愧疚遊戲的製作方法	kv;xg jq;bj yb;zy xi;gd de;bu vi;yv zo;rv fh;dg fa;dq
 愷撒	kl;xq sa;fs
 愷撒加圖索	kl;xq sa;fs jw;lk tu;kh so;sb
 愷撒大帝	kl;xq sa;fs da;ad di;jb
@@ -39098,7 +39098,7 @@ use_preset_vocabulary: false
 懾砂	ue;xn ua;uu
 懿嵐	yi;yx lj;uf
 戀一夜夢一夜	lm;xs yi;aa ye;wd mg;cx yi;aa ye;wd
-戀上你的戀愛配方	lm;xs uh;aa ni;re de;bu lm;xs ai;xw pz;yj fh;wd
+戀上你的戀愛配方	lm;xs uh;aa ni;re de;bu lm;xs ai;xw pz;yj fh;dg
 戀上換裝娃娃	lm;xs uh;aa hr;fh vd;yv wa;ng wa;ng
 戀上新月	lm;xs uh;aa xn;jq yt;pa
 戀上活死人	lm;xs uh;aa ho;du si;db rf;pd
@@ -39187,7 +39187,7 @@ use_preset_vocabulary: false
 戀愛小說	lm;xs ai;xw xc;ad uo;yd
 戀愛少女成爲一隻小貓咪	lm;xs ai;xw uk;xp nv;aa ig;gg wz;vh yi;aa vi;vy xc;ad mk;vm mi;km
 戀愛少女的笨拙舞臺	lm;xs ai;xw uk;xp nv;aa de;bu bf;vb vo;fi wu;rf tl;uv
-戀愛少女的養成方法	lm;xs ai;xw uk;xp nv;aa de;bu yh;yl ig;gg fh;wd fa;dq
+戀愛少女的養成方法	lm;xs ai;xw uk;xp nv;aa de;bu yh;yl ig;gg fh;dg fa;dq
 戀愛少女與思念的奇蹟	lm;xs ai;xw uk;xp nv;aa yu;ba si;xt nm;xj de;bu qi;dk ji;zz
 戀愛就是爆炸	lm;xs ai;xw jq;yj ui;op bk;hb va;hv
 戀愛巡航	lm;xs ai;xw xp;zi hh;vk
@@ -39285,7 +39285,7 @@ use_preset_vocabulary: false
 戀愛預演	lm;xs ai;xw yu;yy yj;dy
 戀愛食譜五星級	lm;xs ai;xw ui;rl pu;yp wu;aa xy;ou ji;sj
 戀愛鬧鈴	lm;xs ai;xw nk;du ly;jl
-戀慕之心的交織方式	lm;xs mu;xm vi;dd xn;dd de;bu jc;li vi;sg fh;wd ui;gy
+戀慕之心的交織方式	lm;xs mu;xm vi;dd xn;dd de;bu jc;li vi;sg fh;dg ui;gy
 戀慕之心的假面舞會	lm;xs mu;xm vi;dd xn;dd de;bu jw;rj mm;aa wu;rf hv;ro
 戀慕之心的化妝舞會	lm;xs mu;xm vi;dd xn;dd de;bu hw;rb vd;np wu;rf hv;ro
 戀慕的全域	lm;xs mu;xm de;bu qr;rw yu;th
@@ -39309,7 +39309,7 @@ use_preset_vocabulary: false
 戀活	lm;xs ho;du
 戀物語	lm;xs wu;nw yu;yw
 戀獄月狂病	lm;xs yu;qq yt;pa kd;qw by;bb
-戀率方程式	lm;xs lv;wu fh;wd ig;hi ui;gy
+戀率方程式	lm;xs lv;wu fh;dg ig;hi ui;gy
 戀的壽命	lm;xs de;bu ub;uc my;re
 戀空予報	lm;xs ks;xg yu;sa bk;ex
 戀空預報	lm;xs ks;xg yu;yy bk;ex
@@ -39513,7 +39513,7 @@ use_preset_vocabulary: false
 成都娜	ig;gg du;ev na;nn
 成都市	ig;gg du;ev ui;wj
 成都獵人隊	ig;gg du;ev lx;ql rf;pd dv;eu
-成都艾爾平方文化傳播有限公司	ig;gg du;ev ai;ci er;ay py;aa fh;wd wf;wi hw;rb ir;rv bo;ff yb;ou xm;eg gs;sb si;gk
+成都艾爾平方文化傳播有限公司	ig;gg du;ev ai;ci er;ay py;aa fh;dg wf;wi hw;rb ir;rv bo;ff yb;ou xm;eg gs;sb si;gk
 成長的美德	ig;gg vh;ad de;bu mz;dy de;xx
 成長的路口	ig;gg vh;ad de;bu lu;zg kb;aa
 成長的軍師	ig;gg vh;ad de;bu jp;bi ui;vb
@@ -39795,7 +39795,7 @@ use_preset_vocabulary: false
 我女友與青梅竹馬的慘烈修羅場	wo;pd nv;aa yb;yu yu;ba qy;of mz;mm vu;gg ma;ah de;bu cj;xc lx;hl xq;rp lo;sv ih;ty
 我好了	wo;pd hk;nz le;aa
 我好想問你	wo;pd hk;nz xd;xx wf;mk ni;re
-我好方	wo;pd hk;nz fh;wd
+我好方	wo;pd hk;nz fh;dg
 我好興奮呀	wo;pd hk;nz xy;ba ff;dt ya;ky
 我好興奮啊	wo;pd hk;nz xy;ba ff;dt aa;ka
 我好菜啊	wo;pd hk;nz cl;cc aa;ka
@@ -39864,7 +39864,7 @@ use_preset_vocabulary: false
 我已經看到結局了	wo;pd yi;vg jy;sg kj;ou dk;dv jx;sj ju;uk le;aa
 我已經看見了結局	wo;pd yi;vg jy;sg kj;ou jm;oe lc;aa jx;sj ju;uk
 我已經等了很久了	wo;pd yi;vg jy;sg dg;vs le;aa hf;xg jq;pd le;aa
-我希望能保持這種思考方式	wo;pd xi;ib wh;wo ng;sb bk;rd ii;fs ve;zy vs;hv si;xt kk;lk fh;wd ui;gy
+我希望能保持這種思考方式	wo;pd xi;ib wh;wo ng;sb bk;rd ii;fs ve;zy vs;hv si;xt kk;lk fh;dg ui;gy
 我師兄實在太穩健了	wo;pd ui;vb xs;ke ui;bg zl;ut tl;dd wf;hj jm;rj le;aa
 我帶你們打	wo;pd dl;jb ni;re mf;rm da;fd
 我幣沒了	wo;pd bi;jb mz;du le;aa
@@ -39923,7 +39923,7 @@ use_preset_vocabulary: false
 我愛你肯德基爺爺	wo;pd ai;xw ni;re kf;ov de;xx ji;tq ye;fy ye;fy
 我愛平底鍋	wo;pd ai;xw py;aa di;gd go;jg
 我愛灰太狼	wo;pd ai;xw hv;hu tl;dd lh;ql
-我愛着機器人那一方的你	wo;pd ai;xw ve;yo ji;mj qi;kk rf;pd na;el yi;aa fh;wd de;bu ni;re
+我愛着機器人那一方的你	wo;pd ai;xw ve;yo ji;mj qi;kk rf;pd na;el yi;aa fh;dg de;bu ni;re
 我愛羅	wo;pd ai;xw lo;sv
 我愛美樂蒂	wo;pd ai;xw mz;dy le;my di;cd
 我感覺不太對勁	wo;pd gj;xx jt;jb bu;ad tl;dd dv;ct jn;lg
@@ -39946,7 +39946,7 @@ use_preset_vocabulary: false
 我我我防禦	wo;pd wo;pd wo;pd fh;ef yu;ue
 我我我電擊	wo;pd wo;pd wo;pd dm;yd ji;fu
 我所不願看到的事情	wo;pd so;hj bu;ad yr;yy kj;ou dk;dv de;bu ui;aa qy;xq
-我所在的地方	wo;pd so;hj zl;ut de;bu di;ty fh;wd
+我所在的地方	wo;pd so;hj zl;ut de;bu di;ty fh;dg
 我所希冀的未來	wo;pd so;hj xi;ib ji;bg de;bu wz;ex ll;ad
 我所擁有的	wo;pd so;hj ys;fv yb;ou de;bu
 我所能做到的事	wo;pd so;hj ng;sb zo;rg dk;dv de;bu ui;aa
@@ -39964,7 +39964,7 @@ use_preset_vocabulary: false
 我整個人都	wo;pd vg;vi ge;rg rf;pd db;ev
 我整個人都快崩潰了	wo;pd vg;vi ge;rg rf;pd db;ev ky;xd bg;up kv;dg le;aa
 我斑願稱你爲最強	wo;pd bj;ww yr;yy ig;hr ni;re wz;vh zv;oq qd;gi
-我方了	wo;pd fh;wd le;aa
+我方了	wo;pd fh;dg le;aa
 我於此刻戀上你	wo;pd yu;fd ci;vb ke;dh lm;xs uh;aa ni;re
 我日你仙人	wo;pd ri;aa ni;re xm;ru rf;pd
 我日你先人	wo;pd ri;aa ni;re xm;ne rf;pd
@@ -40414,7 +40414,7 @@ use_preset_vocabulary: false
 我開始做魔法使了	wo;pd kl;mk ui;nt zo;rg mo;gm fa;dq ui;rl le;aa
 我開始慌了	wo;pd kl;mk ui;nt hd;xh le;aa
 我開始扮演同班同學的男朋友	wo;pd kl;mk ui;nt bj;ff yj;dy ts;kk bj;dw ts;kk xt;zb de;bu nj;tl pg;oo yb;yu
-我開始方了	wo;pd kl;mk ui;nt fh;wd le;aa
+我開始方了	wo;pd kl;mk ui;nt fh;dg le;aa
 我開除了黑心公司	wo;pd kl;mk iu;ey le;aa hz;ha xn;dd gs;sb si;gk
 我闡釋你的夢	wo;pd ij;md ui;px ni;re de;bu mg;cx
 我隔着機器人愛着你	wo;pd ge;eg ve;yo ji;mj qi;kk rf;pd ai;xw ve;yo ni;re
@@ -40671,7 +40671,7 @@ use_preset_vocabulary: false
 戰鬥妖精雪風	vj;gd db;wa yk;ny jy;mq xt;yx fg;ji
 戰鬥少女高校	vj;gd db;wa uk;xp nv;aa gk;wk xc;mj
 戰鬥扳手	vj;gd db;wa bj;ff ub;pa
-戰鬥方法	vj;gd db;wa fh;wd fa;dq
+戰鬥方法	vj;gd db;wa fh;dg fa;dq
 戰鬥暴龍獸	vj;gd db;wa bk;ou ls;lg ub;qu
 戰鬥橄欖球員	vj;gd db;wa gj;mg lj;mj qq;wq yr;kb
 戰鬥機	vj;gd db;wa ji;mj
@@ -41240,7 +41240,7 @@ use_preset_vocabulary: false
 把愛奪回來	ba;fb ai;xw do;dc hv;kk ll;ad
 把愛搶回來	ba;fb ai;xw qd;fc hv;kk ll;ad
 把持不住	ba;fb ii;fs bu;ad vu;rv
-把方方的地球變圓	ba;fb fh;wd fh;wd de;bu di;ty qq;wq bm;ws yr;ky
+把方方的地球變圓	ba;fb fh;dg fh;dg de;bu di;ty qq;wq bm;ws yr;ky
 把暑假奪回來	ba;fb uu;ov jw;rj do;dc hv;kk ll;ad
 把本命關進手機裏	ba;fb bf;aa my;re gr;ma jn;zv ub;pa ji;mj li;wy
 把班上的孤單辣妹帶回家改造成清純美女的故事	ba;fb bj;dw uh;aa de;bu gu;zg dj;kd la;xu mz;nw dl;jb hv;kk jw;bu gl;wj zk;zg ig;gg qy;dq ip;st mz;dy nv;aa de;bu gu;wg ui;aa
@@ -41709,7 +41709,7 @@ use_preset_vocabulary: false
 招來者	vk;fv ll;ad ve;ol
 招兵買馬	vk;fv by;qb ml;bs ma;ah
 招募	vk;fv mu;lm
-招待你去個好地方	vk;fv dl;xs ni;re qu;ts ge;rg hk;nz di;ty fh;wd
+招待你去個好地方	vk;fv dl;xs ni;re qu;ts ge;rg hk;nz di;ty fh;dg
 招手的墓場	vk;fv ub;pa de;bu mu;tm ih;ty
 招財女神	vk;fv cl;bc nv;aa uf;uu
 招財貓	vk;fv cl;bc mk;vm
@@ -41825,7 +41825,7 @@ use_preset_vocabulary: false
 拿撒勒努斯	na;uh sa;fs le;lg nu;ln si;jq
 拿瓦鎧甲	na;uh wa;ad kl;jq jw;aa
 拿白	na;uh bl;pa
-拿着發條的你要去往何方	na;uh ve;yo fa;du tc;rt de;bu ni;re yk;xn qu;ts wh;xv he;rk fh;wd
+拿着發條的你要去往何方	na;uh ve;yo fa;du tc;rt de;bu ni;re yk;xn qu;ts wh;xv he;rk fh;dg
 拿破侖波拿巴	na;uh po;up lp;rc bo;dp na;uh ba;ag
 拿破崙	na;uh po;up lp;ul
 拿破崙少女	na;uh po;up lp;ul uk;xp nv;aa
@@ -42929,7 +42929,7 @@ use_preset_vocabulary: false
 救生員柚子	jq;wq ug;na yr;kb yb;my zi;aa
 救祓少女伊雷娜	jq;wq fu;ub uk;xp nv;aa yi;ry lz;yt na;nn
 救祓少女們的聖母頌歌	jq;wq fu;ub uk;xp nv;aa mf;rm de;bu ug;wk mu;vd ss;yg ge;qg
-救祓少女共赴何方	jq;wq fu;ub uk;xp nv;aa gs;cb fu;zb he;rk fh;wd
+救祓少女共赴何方	jq;wq fu;ub uk;xp nv;aa gs;cb fu;zb he;rk fh;dg
 救祓少女卡斯皮特爾	jq;wq fu;ub uk;xp nv;aa ka;ub si;jq pi;ad te;ns er;ay
 救祓少女卡組	jq;wq fu;ub uk;xp nv;aa ka;ub zu;sq
 救祓少女吉卜利娜	jq;wq fu;ub uk;xp nv;aa ji;ku bu;ad li;hd na;nn
@@ -43079,7 +43079,7 @@ use_preset_vocabulary: false
 敵我同源	di;wd wo;pd ts;kk yr;dy
 敵戰列巡洋艦	di;wd vj;gd lx;dd xp;zi yh;dy jm;vj
 敵戰列艦	di;wd vj;gd lx;dd jm;vj
-敵方數據	di;wd fh;wd uu;wl ju;fj
+敵方數據	di;wd fh;dg uu;wl ju;fj
 敵水面攻擊裝備	di;wd uv;ad mm;aa gs;wg ji;fu vd;yv bz;ry
 敵潛艇	di;wd qm;do ty;vt
 敵羞吾去脫他衣	di;wd xq;yi wu;kw qu;ts to;od ta;ry yi;dd
@@ -43475,7 +43475,7 @@ use_preset_vocabulary: false
 斯皮什城堡	si;jq pi;ad ui;ru ig;ti bk;tb
 斯皮德	si;jq pi;ad de;xx
 斯皮魯	si;jq pi;ad lu;yo
-斯皮魯和方大炯歷險記	si;jq pi;ad lu;yo he;hk fh;wd da;ad js;hk li;iv xm;eq ji;yj
+斯皮魯和方大炯歷險記	si;jq pi;ad lu;yo he;hk fh;dg da;ad js;hk li;iv xm;eq ji;yj
 斯皮魯歷險記	si;jq pi;ad lu;yo li;iv xm;eq ji;yj
 斯福爾扎城堡	si;jq fu;uf er;ay va;fg ig;ti bk;tb
 斯科普	si;jq ke;hd pu;ob
@@ -43602,7 +43602,7 @@ use_preset_vocabulary: false
 新妻八惠	xn;jq qi;na ba;pd hv;xh
 新妻日和	xn;jq qi;na ri;aa he;hk
 新娘	xn;jq nd;nl
-新娘太好找了我很方	xn;jq nd;nl tl;dd hk;nz vk;fg le;aa wo;pd hf;xg fh;wd
+新娘太好找了我很方	xn;jq nd;nl tl;dd hk;nz vk;fg le;aa wo;pd hf;xg fh;dg
 新娘禮服	xn;jq nd;nl li;ud fu;oy
 新娘美夢	xn;jq nd;nl mz;dy mg;cx
 新娘花	xn;jq nd;nl hw;ch
@@ -43847,7 +43847,7 @@ use_preset_vocabulary: false
 新藤千尋	xn;jq tg;ct qm;pa xp;ck
 新藤景	xn;jq tg;ct jy;oj
 新藤浩二	xn;jq tg;ct hk;dg er;aa
-新藤須方	xn;jq tg;ct xu;py fh;wd
+新藤須方	xn;jq tg;ct xu;py fh;dg
 新藤麗子	xn;jq tg;ct li;ll zi;aa
 新蘿樂娜的鍊金工房	xn;jq lo;cl le;my na;nn de;bu lm;jj jn;ra gs;aa fh;hf
 新蟲	xn;jq is;ii
@@ -43913,74 +43913,74 @@ use_preset_vocabulary: false
 斷首魚	dr;ja ub;qz yu;dh
 斷髮	dr;ja fa;ib
 斷魂椒	dr;ja hp;gy jc;mu
-方便麪	fh;wd bm;rg mm;mm
-方便麪娘	fh;wd bm;rg mm;mm nd;nl
-方包	fh;wd bk;gs
-方向	fh;wd xd;pk
-方向音癡	fh;wd xd;pk yn;lo ii;by
-方唯音	fh;wd wz;kv yn;lo
-方喰玉置	fh;wd cj;ku yu;wd vi;sv
-方圜千秋	fh;wd hr;kh qm;pa qq;hh
-方塊	fh;wd ky;tg
-方塊三傻	fh;wd ky;tg sj;aa ua;rw
-方塊世界	fh;wd ky;tg ui;ca jx;tj
-方塊偵探社	fh;wd ky;tg vf;rv tj;fm ue;ut
-方塊動漫	fh;wd ky;tg ds;lv mj;dm
-方塊大陸	fh;wd ky;tg da;ad lu;et
-方塊學園	fh;wd ky;tg xt;zb yr;ky
-方塊學院	fh;wd ky;tg xt;zb yr;ew
-方大炯	fh;wd da;ad js;hk
-方天畫戟	fh;wd tm;ad hw;ya ji;gu
-方娥孫	fh;wd ee;nw sp;zx
-方子游	fh;wd zi;aa yb;dz
-方宸	fh;wd if;bi
-方形瞳孔	fh;wd xy;pk ts;ot ks;zg
-方托馬斯	fh;wd to;fq ma;ah si;jq
-方敏	fh;wd mn;wm
-方文山	fh;wd wf;wi uj;aa
-方方盒	fh;wd fh;wd he;mh
-方明華	fh;wd my;oo hw;ca
-方校長	fh;wd xc;mj vh;ad
-方根書簡	fh;wd gf;mg uu;oy jm;vj
-方案艦	fh;wd an;ma jm;vj
-方桌騎士	fh;wd vo;mo qi;mq ui;aa
-方濟各	fh;wd ji;dq ge;wk
-方特動漫	fh;wd te;ns ds;lv mj;dm
-方特樂園	fh;wd te;ns le;my yr;ky
-方界合神	fh;wd jx;tj he;rk uf;uu
-方界曼荼羅	fh;wd jx;tj mj;oy tu;cy lo;sv
-方界業	fh;wd jx;tj ye;yl
-方界波動	fh;wd jx;tj bo;dp ds;lv
-方界輪迴	fh;wd jx;tj lp;il hv;zh
-方皮提的一夜後宮	fh;wd pi;ad ti;fu de;bu yi;aa ye;wd hb;xw gs;bl
-方瞳	fh;wd ts;ot
-方程式同調士	fh;wd ig;hi ui;gy ts;kk dc;yv ui;aa
-方程式無法求解	fh;wd ig;hi ui;gy wu;rh fa;dq qq;ad jx;jn
-方程式運動員	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb
-方程式運動員下壓力	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb xw;ab ya;ty li;gp
-方程式運動員勝利團隊	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb ug;lf li;hd tr;kv dv;eu
-方程式運動員拉鋸戰	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb la;fl ju;jj vj;gd
-方程式運動員街道大獎賽	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb jx;xg dk;zu da;ad jd;qj sl;bb
-方程式運動員試跑	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb ui;yu pk;zb
-方程式運動員賽道大獎賽	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb sl;bb dk;zu da;ad jd;qj sl;bb
-方程式運動員過熱	fh;wd ig;hi ui;gy yp;zj ds;lv yr;kb go;zg re;hv
-方糖社	fh;wd th;mt ue;ut
-方臘	fh;wd la;ol
-方舟指令	fh;wd vb;pd vi;fv ly;rs
-方舟方塊世界	fh;wd vb;pd fh;wd ky;tg ui;ca jx;tj
-方舟的選別	fh;wd vb;pd de;bu xr;zx bx;dd
-方舟號	fh;wd vb;pd hk;hh
-方芳	fh;wd fh;cf
-方蒼玉	fh;wd ch;cc yu;wd
-方藝	fh;wd yi;cy
-方蘭生	fh;wd lj;cj ug;na
-方言	fh;wd yj;wk
-方銳	fh;wd rv;jd
-方鑽	fh;wd zr;jz
-方雁聲	fh;wd yj;iv ug;eq
-方雨亭	fh;wd yu;ad ty;wd
-方雯姍	fh;wd wf;yw uj;nc
-方麗鳳	fh;wd li;ll fg;na
+方便麪	fh;dg bm;rg mm;mm
+方便麪娘	fh;dg bm;rg mm;mm nd;nl
+方包	fh;dg bk;gs
+方向	fh;dg xd;pk
+方向音癡	fh;dg xd;pk yn;lo ii;by
+方唯音	fh;dg wz;kv yn;lo
+方喰玉置	fh;dg cj;ku yu;wd vi;sv
+方圜千秋	fh;dg hr;kh qm;pa qq;hh
+方塊	fh;dg ky;tg
+方塊三傻	fh;dg ky;tg sj;aa ua;rw
+方塊世界	fh;dg ky;tg ui;ca jx;tj
+方塊偵探社	fh;dg ky;tg vf;rv tj;fm ue;ut
+方塊動漫	fh;dg ky;tg ds;lv mj;dm
+方塊大陸	fh;dg ky;tg da;ad lu;et
+方塊學園	fh;dg ky;tg xt;zb yr;ky
+方塊學院	fh;dg ky;tg xt;zb yr;ew
+方大炯	fh;dg da;ad js;hk
+方天畫戟	fh;dg tm;ad hw;ya ji;gu
+方娥孫	fh;dg ee;nw sp;zx
+方子游	fh;dg zi;aa yb;dz
+方宸	fh;dg if;bi
+方形瞳孔	fh;dg xy;pk ts;ot ks;zg
+方托馬斯	fh;dg to;fq ma;ah si;jq
+方敏	fh;dg mn;wm
+方文山	fh;dg wf;wi uj;aa
+方方盒	fh;dg fh;dg he;mh
+方明華	fh;dg my;oo hw;ca
+方校長	fh;dg xc;mj vh;ad
+方根書簡	fh;dg gf;mg uu;oy jm;vj
+方案艦	fh;dg an;ma jm;vj
+方桌騎士	fh;dg vo;mo qi;mq ui;aa
+方濟各	fh;dg ji;dq ge;wk
+方特動漫	fh;dg te;ns ds;lv mj;dm
+方特樂園	fh;dg te;ns le;my yr;ky
+方界合神	fh;dg jx;tj he;rk uf;uu
+方界曼荼羅	fh;dg jx;tj mj;oy tu;cy lo;sv
+方界業	fh;dg jx;tj ye;yl
+方界波動	fh;dg jx;tj bo;dp ds;lv
+方界輪迴	fh;dg jx;tj lp;il hv;zh
+方皮提的一夜後宮	fh;dg pi;ad ti;fu de;bu yi;aa ye;wd hb;xw gs;bl
+方瞳	fh;dg ts;ot
+方程式同調士	fh;dg ig;hi ui;gy ts;kk dc;yv ui;aa
+方程式無法求解	fh;dg ig;hi ui;gy wu;rh fa;dq qq;ad jx;jn
+方程式運動員	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb
+方程式運動員下壓力	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb xw;ab ya;ty li;gp
+方程式運動員勝利團隊	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb ug;lf li;hd tr;kv dv;eu
+方程式運動員拉鋸戰	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb la;fl ju;jj vj;gd
+方程式運動員街道大獎賽	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb jx;xg dk;zu da;ad jd;qj sl;bb
+方程式運動員試跑	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb ui;yu pk;zb
+方程式運動員賽道大獎賽	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb sl;bb dk;zu da;ad jd;qj sl;bb
+方程式運動員過熱	fh;dg ig;hi ui;gy yp;zj ds;lv yr;kb go;zg re;hv
+方糖社	fh;dg th;mt ue;ut
+方臘	fh;dg la;ol
+方舟指令	fh;dg vb;pd vi;fv ly;rs
+方舟方塊世界	fh;dg vb;pd fh;dg ky;tg ui;ca jx;tj
+方舟的選別	fh;dg vb;pd de;bu xr;zx bx;dd
+方舟號	fh;dg vb;pd hk;hh
+方芳	fh;dg fh;cf
+方蒼玉	fh;dg ch;cc yu;wd
+方藝	fh;dg yi;cy
+方蘭生	fh;dg lj;cj ug;na
+方言	fh;dg yj;wk
+方銳	fh;dg rv;jd
+方鑽	fh;dg zr;jz
+方雁聲	fh;dg yj;iv ug;eq
+方雨亭	fh;dg yu;ad ty;wd
+方雯姍	fh;dg wf;yw uj;nc
+方麗鳳	fh;dg li;ll fg;na
 於今日奔跑的少女	yu;fd jn;ra ri;aa bf;dc pk;zb de;bu uk;xp nv;aa
 於你所想	yu;fd ni;re so;hj xd;xx
 於凱隆	yu;fd kl;jq ls;eu
@@ -44007,7 +44007,7 @@ use_preset_vocabulary: false
 於生辰展翅高飛	yu;fd ug;na if;iy vj;uy ii;yv gk;wk fz;ff
 於盡頭	yu;fd jn;mh tb;yd
 於菊蟲	yu;fd ju;cj is;ii
-於虹之彼方	yu;fd hs;ig vi;dd bi;xp fh;wd
+於虹之彼方	yu;fd hs;ig vi;dd bi;xp fh;dg
 於豐碩	yu;fd fg;df uo;uy
 於遙遠時空飛翔	yu;fd yk;zf yr;zy ui;os ks;xg fz;ff xd;yy
 於銀河鐵道之夜	yu;fd yn;jg he;dk tx;jg dk;zu vi;dd ye;wd
@@ -44068,7 +44068,7 @@ use_preset_vocabulary: false
 旅行青蛙	lv;fp xy;xi qy;of wa;ig
 旅途	lv;fp tu;zy
 旅途中的稻草人	lv;fp tu;zy vs;aa de;bu dk;hj ck;cz rf;pd
-旅途前方	lv;fp tu;zy qm;qd fh;wd
+旅途前方	lv;fp tu;zy qm;qd fh;dg
 旅途危機	lv;fp tu;zy wz;de ji;mj
 旅途的故事	lv;fp tu;zy de;bu gu;wg ui;aa
 旅途的終點	lv;fp tu;zy de;bu vs;sd dm;hv
@@ -44227,7 +44227,7 @@ use_preset_vocabulary: false
 日向大輔	ri;aa xd;pk da;ad fu;if
 日向寧次	ri;aa xd;pk ny;bd ci;dq
 日向小次郎	ri;aa xd;pk xc;ad ci;dq lh;el
-日向彼方	ri;aa xd;pk bi;xp fh;wd
+日向彼方	ri;aa xd;pk bi;xp fh;dg
 日向日足	ri;aa xd;pk ri;aa zu;kv
 日向晶也	ri;aa xd;pk jy;oo ye;gg
 日向朝陽	ri;aa xd;pk vk;ou yh;ey
@@ -44278,7 +44278,7 @@ use_preset_vocabulary: false
 日常報警	ri;aa ih;jk bk;ex jy;yj
 日常幻想指南	ri;aa ih;jk hr;yg xd;xx vi;fv nj;ua
 日常截圖	ri;aa ih;jk jx;gv tu;kh
-日常方舟	ri;aa ih;jk fh;wd vb;pd
+日常方舟	ri;aa ih;jk fh;dg vb;pd
 日常番	ri;aa ih;jk fj;tm
 日常的城鎮	ri;aa ih;jk de;bu ig;ti vf;jv
 日常的茵蒂克絲	ri;aa ih;jk de;bu yn;cy di;cd ke;eg si;ss
@@ -44741,11 +44741,11 @@ use_preset_vocabulary: false
 明日向咖啡店	my;oo ri;aa xd;pk ka;kj fz;kf dm;gv
 明日小路	my;oo ri;aa xc;ad lu;zg
 明日悠和	my;oo ri;aa yb;xw he;hk
-明日方舟	my;oo ri;aa fh;wd vb;pd
-明日方舟仙術杯	my;oo ri;aa fh;wd vb;pd xm;ru uu;xu bz;mb
-明日方舟幹員	my;oo ri;aa fh;wd vb;pd gj;ug yr;kb
-明日方舟終末地	my;oo ri;aa fh;wd vb;pd vs;sd mo;ad di;ty
-明日方舟遊戲王	my;oo ri;aa fh;wd vb;pd yb;zy xi;gd wh;aa
+明日方舟	my;oo ri;aa fh;dg vb;pd
+明日方舟仙術杯	my;oo ri;aa fh;dg vb;pd xm;ru uu;xu bz;mb
+明日方舟幹員	my;oo ri;aa fh;dg vb;pd gj;ug yr;kb
+明日方舟終末地	my;oo ri;aa fh;dg vb;pd vs;sd mo;ad di;ty
+明日方舟遊戲王	my;oo ri;aa fh;dg vb;pd yb;zy xi;gd wh;aa
 明日有希	my;oo ri;aa yb;ou xi;ib
 明日的世界	my;oo ri;aa de;bu ui;ca jx;tj
 明日的世界星光閃耀	my;oo ri;aa de;bu ui;ca jx;tj xy;ou gd;ea uj;mr yk;gd
@@ -44764,7 +44764,7 @@ use_preset_vocabulary: false
 明日花緒	my;oo ri;aa hw;ch xu;sv
 明日葉院蘭	my;oo ri;aa ye;cm yr;ew lj;cj
 明日見奏大	my;oo ri;aa jm;oe zb;tf da;ad
-明日見彼方	my;oo ri;aa jm;oe bi;xp fh;wd
+明日見彼方	my;oo ri;aa jm;oe bi;xp fh;dg
 明日遙想	my;oo ri;aa yk;zf xd;xx
 明日邊緣	my;oo ri;aa bm;zf yr;st
 明日鄉	my;oo ri;aa xd;el
@@ -45243,7 +45243,7 @@ use_preset_vocabulary: false
 星河	xy;ou he;dk
 星河光由	xy;ou he;dk gd;ea yb;aa
 星河希卡由	xy;ou he;dk xi;ib ka;ub yb;aa
-星河彼方	xy;ou he;dk bi;xp fh;wd
+星河彼方	xy;ou he;dk bi;xp fh;dg
 星河派	xy;ou he;dk pl;dp
 星河碎片	xy;ou he;dk sv;uz pm;pa
 星河聖羅	xy;ou he;dk ug;wk lo;sv
@@ -46620,7 +46620,7 @@ use_preset_vocabulary: false
 暗黑手甲	an;oy hz;ha ub;pa jw;aa
 暗黑拿破崙	an;oy hz;ha na;uh po;up lp;ul
 暗黑料理	an;oy hz;ha lc;md li;wl
-暗黑方界邪神	an;oy hz;ha fh;wd jx;tj xx;ey uf;uu
+暗黑方界邪神	an;oy hz;ha fh;dg jx;tj xx;ey uf;uu
 暗黑星黑芽	an;oy hz;ha xy;ou hz;ha ya;cy
 暗黑植物	an;oy hz;ha vi;mv wu;nw
 暗黑機關	an;oy hz;ha ji;mj gr;ma
@@ -46881,7 +46881,7 @@ use_preset_vocabulary: false
 曜日	yk;od ri;aa
 曜日任務	yk;od ri;aa rf;rr wu;mw
 曠野之息	kd;og ye;ly vi;dd xi;xz
-曦出東方	xi;ox iu;aa ds;ad fh;wd
+曦出東方	xi;ox iu;aa ds;ad fh;dg
 曦和律	xi;ox he;hk lv;xy
 曦夜	xi;ox ye;wd
 曦曜	xi;ox yk;od
@@ -47064,7 +47064,7 @@ use_preset_vocabulary: false
 曾想拯救的是	cg;ob xd;xx vg;fi jq;wq de;bu ui;op
 曾我部惠	zg;ob wo;pd bu;ek hv;xh
 曾我部英理	zg;ob wo;pd bu;ek yy;cy li;wl
-曾方羿	zg;ob fh;wd yi;cy
+曾方羿	zg;ob fh;dg yi;cy
 曾是那樣的夜晚	cg;ob ui;op na;el yh;my de;bu ye;wd wj;om
 曾有你的森林	cg;ob yb;ou ni;re de;bu sf;ml ln;mm
 曾有大雪飄落	cg;ob yb;ou da;ad xt;yx pc;fp lo;cl
@@ -47454,7 +47454,7 @@ use_preset_vocabulary: false
 月光騎士	yt;pa gd;ea qi;mq ui;aa
 月兒謠	yt;pa er;ej yk;yf
 月兔	yt;pa tu;dd
-月兔的銀色方舟	yt;pa tu;dd de;bu yn;jg se;db fh;wd vb;pd
+月兔的銀色方舟	yt;pa tu;dd de;bu yn;jg se;db fh;dg vb;pd
 月兔耳	yt;pa tu;dd er;aa
 月兔與女神大人	yt;pa tu;dd yu;ba nv;aa uf;uu da;ad rf;pd
 月兔蕾雅	yt;pa tu;dd lz;cl ya;vy
@@ -47863,7 +47863,7 @@ use_preset_vocabulary: false
 有的人	yb;ou de;bu rf;pd
 有着你微笑的黃昏	yb;ou ve;yo ni;re wz;xw xc;vy de;bu hd;cb hp;ou
 有着你顏色的花水木	yb;ou ve;yo ni;re yj;yy se;db de;bu hw;ch uv;ad mu;ad
-有着可以回去的地方這件事	yb;ou ve;yo ke;dk yi;rd hv;kk qu;ts de;bu di;ty fh;wd ve;zy jm;rn ui;aa
+有着可以回去的地方這件事	yb;ou ve;yo ke;dk yi;rd hv;kk qu;ts de;bu di;ty fh;dg ve;zy jm;rn ui;aa
 有着各種各樣的人生	yb;ou ve;yo ge;wk vs;hv ge;wk yh;my de;bu rf;pd ug;na
 有碼公主	yb;ou ma;um gs;sb vu;dw
 有種流浪叫天依	yb;ou vs;hv lq;di lh;dl jc;kj tm;ad yi;ry
@@ -48108,7 +48108,7 @@ use_preset_vocabulary: false
 朝着光芒	ik;ou ve;yo gd;ea mh;cw
 朝約薇兒丹蒂	ik;ou yt;su wz;cw er;ej dj;pd di;cd
 朝聞道	vk;ou wf;em dk;zu
-朝聲音傳來的方向	ik;ou ug;eq yn;lo ir;rv ll;ad de;bu fh;wd xd;pk
+朝聲音傳來的方向	ik;ou ug;eq yn;lo ir;rv ll;ad de;bu fh;dg xd;pk
 朝花夕誓	vk;ou hw;ch xi;pd ui;yv
 朝菜優奈	vk;ou cl;cc yb;rw nl;du
 朝辭白帝城	vk;ou ci;xy bl;pa di;jb ig;ti
@@ -48191,7 +48191,7 @@ use_preset_vocabulary: false
 木乃伊巨人	mu;ad nl;pg yi;ry ju;kk rf;pd
 木乃伊殭屍	mu;ad nl;pg yi;ry jd;dj ui;us
 木乃伊的呼聲	mu;ad nl;pg yi;ry de;bu hu;kh ug;eq
-木乃伊的飼養方法	mu;ad nl;pg yi;ry de;bu si;us yh;yl fh;wd fa;dq
+木乃伊的飼養方法	mu;ad nl;pg yi;ry de;bu si;us yh;yl fh;dg fa;dq
 木乃伊記憶	mu;ad nl;pg yi;ry ji;yj yi;xy
 木乃實芳助	mu;ad nl;pg ui;bg fh;cf vu;lq
 木乃美芳助	mu;ad nl;pg mz;dy fh;cf vu;lq
@@ -48564,7 +48564,7 @@ use_preset_vocabulary: false
 未知夜	wz;ex vi;ku ye;wd
 未知的世界地圖	wz;ex vi;ku de;bu ui;ca jx;tj di;ty tu;kh
 未知的城市	wz;ex vi;ku de;bu ig;ti ui;wj
-未知的彼方	wz;ex vi;ku de;bu bi;xp fh;wd
+未知的彼方	wz;ex vi;ku de;bu bi;xp fh;dg
 未知的真相	wz;ex vi;ku de;bu vf;uj xd;mo
 未知能量	wz;ex vi;ku ng;sb ld;ol
 未知號碼	wz;ex vi;ku hk;hh ma;um
@@ -49115,7 +49115,7 @@ use_preset_vocabulary: false
 李汭燦	li;mz rv;dn cj;hc
 李沈倩	li;mz uf;dg qm;rq
 李沐霏	li;mz mu;dm fz;yf
-李泰和方小甜的平行世界	li;mz tl;uf he;hk fh;wd xc;ad tm;ug de;bu py;aa xy;xi ui;ca jx;tj
+李泰和方小甜的平行世界	li;mz tl;uf he;hk fh;dg xc;ad tm;ug de;bu py;aa xy;xi ui;ca jx;tj
 李洋	li;mz yh;dy
 李洛伊詹金斯	li;mz lo;dg yi;ry vj;yb jn;ra si;jq
 李洛克	li;mz lo;dg ke;eg
@@ -49538,7 +49538,7 @@ use_preset_vocabulary: false
 東北堇菜	ds;ad bz;ag jn;ca cl;cc
 東北官話	ds;ad bz;ag gr;bg hw;yu
 東北往事	ds;ad bz;ag wh;xv ui;aa
-東北方面	ds;ad bz;ag fh;wd mm;aa
+東北方面	ds;ad bz;ag fh;dg mm;aa
 東北紅血球	ds;ad bz;ag hs;sg xt;pa qq;wq
 東北虎	ds;ad bz;ag hu;hj
 東北話	ds;ad bz;ag hw;yu
@@ -49599,202 +49599,202 @@ use_preset_vocabulary: false
 東悅晴	ds;ad yt;xx qy;oq
 東惜雪	ds;ad xi;xx xt;yx
 東愛璃	ds;ad ai;xw li;wl
-東方	ds;ad fh;wd
-東方七色花	ds;ad fh;wd qi;ag se;db hw;ch
-東方三月精	ds;ad fh;wd sj;aa yt;pa jy;mq
-東方不敗	ds;ad fh;wd bu;ad bl;wb
-東方之森	ds;ad fh;wd vi;dd sf;ml
-東方仗助	ds;ad fh;wd vh;rv vu;lq
-東方保衛圖書館	ds;ad fh;wd bk;rd wz;xw tu;kh uu;oy gr;ug
-東方僞神靈廟	ds;ad fh;wd wz;rw uf;uu ly;wl mc;gi
-東方光條閣	ds;ad fh;wd gd;ea tc;rt ge;mg
-東方入眠抄	ds;ad fh;wd ru;pd mm;om ik;fu
-東方八犬異聞	ds;ad fh;wd ba;pd qr;dd yi;tg wf;em
-東方則助	ds;ad fh;wd ze;db vu;lq
-東方剛欲異聞	ds;ad fh;wd gh;dg yu;qg yi;tg wf;em
-東方劍	ds;ad fh;wd jm;dq
-東方加農炮彈	ds;ad fh;wd jw;lk ns;qi pk;hb dj;gd
-東方北陸祭	ds;ad fh;wd bz;ag lu;et ji;uy
-東方千夜帖	ds;ad fh;wd qm;pa ye;wd tx;jv
-東方千幻抄	ds;ad fh;wd qm;pa hr;yg ik;fu
-東方合同動畫企劃	ds;ad fh;wd he;rk ts;kk ds;lv hw;ya qi;rv hw;dh
-東方合同動畫企畫	ds;ad fh;wd he;rk ts;kk ds;lv hw;ya qi;rv hw;ya
-東方同人堂	ds;ad fh;wd ts;kk rf;pd th;tk
-東方名異錄	ds;ad fh;wd my;xk yi;tg lu;jl
-東方名華祭	ds;ad fh;wd my;xk hw;ca ji;uy
-東方咒術泡泡	ds;ad fh;wd vb;kj uu;xu pk;db pk;db
-東方地靈殿	ds;ad fh;wd di;ty ly;wl dm;ug
-東方夏夜祭	ds;ad fh;wd xw;wz ye;wd ji;uy
-東方夏淫夢	ds;ad fh;wd xw;wz yn;dr mg;cx
-東方外來韋編	ds;ad fh;wd wl;xb ll;ad wz;aa bm;sb
-東方外來韋編網絡版	ds;ad fh;wd wl;xb ll;ad wz;aa bm;sb wh;sw lo;sg bj;pf
-東方多宴祭	ds;ad fh;wd do;xx yj;bn ji;uy
-東方夜神月	ds;ad fh;wd ye;wd uf;uu yt;pa
-東方夜神雪	ds;ad fh;wd ye;wd uf;uu xt;yx
-東方夜雀食堂	ds;ad fh;wd ye;wd qt;vx ui;rl th;tk
-東方夢工廠	ds;ad fh;wd mg;cx gs;aa ih;gi
-東方夢想曲	ds;ad fh;wd mg;cx xd;xx qu;aa
-東方夢日記	ds;ad fh;wd mg;cx ri;aa ji;yj
-東方夢時空	ds;ad fh;wd mg;cx ui;os ks;xg
-東方夢月抄	ds;ad fh;wd mg;cx yt;pa ik;fu
-東方夢終劇	ds;ad fh;wd mg;cx vs;sd ju;dj
-東方夢舊市	ds;ad fh;wd mg;cx jq;cj ui;wj
-東方大彌	ds;ad fh;wd da;ad mi;ge
-東方大戰爭	ds;ad fh;wd da;ad vj;gd vg;va
-東方大炮彈	ds;ad fh;wd da;ad pk;hb dj;gd
-東方天乙統女	ds;ad fh;wd tm;ad yi;aa ts;si nv;aa
-東方天星璋	ds;ad fh;wd tm;ad xy;ou vh;wv
-東方天空璋	ds;ad fh;wd tm;ad ks;xg vh;wv
-東方妖妖夢	ds;ad fh;wd yk;ny yk;ny mg;cx
-東方定助	ds;ad fh;wd dy;bp vu;lq
-東方定期幻想界	ds;ad fh;wd dy;bp qi;oq hr;yg xd;xx jx;tj
-東方家族	ds;ad fh;wd jw;bu zu;fu
-東方密葉	ds;ad fh;wd mi;ub ye;cm
-東方實在相	ds;ad fh;wd ui;bg zl;ut xd;mo
-東方封魔錄	ds;ad fh;wd fg;cg mo;gm lu;jl
-東方將白	ds;ad fh;wd jd;pc bl;pa
-東方導命樹	ds;ad fh;wd dk;cd my;re uu;mc
-東方導命樹製作組	ds;ad fh;wd dk;cd my;re uu;mc vi;yv zo;rv zu;sq
-東方少年	ds;ad fh;wd uk;xp nm;ra
-東方少年之擊鬥戰車	ds;ad fh;wd uk;xp nm;ra vi;dd ji;fu db;wa vj;gd ie;aa
-東方常助	ds;ad fh;wd ih;jk vu;lq
-東方常敏	ds;ad fh;wd ih;jk mn;wm
-東方常秀	ds;ad fh;wd ih;jk xq;hn
-東方幕華祭	ds;ad fh;wd mu;jm hw;ca ji;uy
-東方年代記	ds;ad fh;wd nm;ra dl;ry ji;yj
-東方幻仙鄉	ds;ad fh;wd hr;yg xm;ru xd;el
-東方幻夢箋	ds;ad fh;wd hr;yg mg;cx jm;vj
-東方幻想界	ds;ad fh;wd hr;yg xd;xx jx;tj
-東方幻想鄉	ds;ad fh;wd hr;yg xd;xx xd;el
-東方幻想麻將	ds;ad fh;wd hr;yg xd;xx ma;gl jd;pc
-東方幻想麻雀	ds;ad fh;wd hr;yg xd;xx ma;gl qt;vx
-東方幻想麻雀原聲集	ds;ad fh;wd hr;yg xd;xx ma;gl qt;vx yr;ix ug;eq ji;vm
-東方幻想麻雀繪葉書帖	ds;ad fh;wd hr;yg xd;xx ma;gl qt;vx hv;sh ye;cm uu;oy tx;jv
-東方幻靈錄	ds;ad fh;wd hr;yg ly;wl lu;jl
-東方幼靈夢	ds;ad fh;wd yb;ly ly;wl mg;cx
-東方幽幻簿	ds;ad fh;wd yb;uy hr;yg bu;vc
-東方延緒	ds;ad fh;wd yj;zv xu;sv
-東方彈幕神樂	ds;ad fh;wd dj;gd mu;jm uf;uu le;my
-東方心綺樓	ds;ad fh;wd xn;dd qi;sq lb;ml
-東方怪綺談	ds;ad fh;wd gy;xu qi;sq tj;yy
-東方愛	ds;ad fh;wd ai;xw
-東方憑依花	ds;ad fh;wd py;xf yi;ry hw;ch
-東方憑依華	ds;ad fh;wd py;xf yi;ry hw;ca
-東方憲助	ds;ad fh;wd xm;bx vu;lq
-東方戀覺想	ds;ad fh;wd lm;xs jt;jb xd;xx
-東方文果真報	ds;ad fh;wd wf;wi go;tm vf;uj bk;ex
-東方文花帖	ds;ad fh;wd wf;wi hw;ch tx;jv
-東方星期六	ds;ad fh;wd xy;ou qi;oq lq;wb
-東方星蓮船	ds;ad fh;wd xy;ou lm;cl ir;vk
-東方春櫻宴	ds;ad fh;wd ip;of yy;my yj;bn
-東方晴天	ds;ad fh;wd qy;oq tm;ad
-東方智靈奇傳	ds;ad fh;wd vi;ov ly;wl qi;dk ir;rv
-東方曉	ds;ad fh;wd xc;oy
-東方曜	ds;ad fh;wd yk;od
-東方月初	ds;ad fh;wd yt;pa iu;yd
-東方月靈傳	ds;ad fh;wd yt;pa ly;wl ir;rv
-東方月靈戰	ds;ad fh;wd yt;pa ly;wl vj;gd
-東方朋子	ds;ad fh;wd pg;oo zi;aa
-東方未晞	ds;ad fh;wd wz;ex xi;ox
-東方朱元璋	ds;ad fh;wd vu;pw yr;aw vh;wv
-東方柏	ds;ad fh;wd bl;mb
-東方桃源宮	ds;ad fh;wd tk;mv yr;dy gs;bl
-東方桃源宮製作組	ds;ad fh;wd tk;mv yr;dy gs;bl vi;yv zo;rv zu;sq
-東方桅子	ds;ad fh;wd wz;mw zi;aa
-東方梔子	ds;ad fh;wd vi;mb zi;aa
-東方樂祭	ds;ad fh;wd le;my ji;uy
-東方樂祭準備會	ds;ad fh;wd le;my ji;uy vp;uh bz;ry hv;ro
-東方歸言錄	ds;ad fh;wd gv;vj yj;wk lu;jl
-東方殺	ds;ad fh;wd ua;uu
-東方永夜抄	ds;ad fh;wd ys;dd ye;wd ik;fu
-東方求敗	ds;ad fh;wd qq;ad bl;wb
-東方求聞	ds;ad fh;wd qq;ad wf;em
-東方求聞口授	ds;ad fh;wd qq;ad wf;em kb;aa ub;fu
-東方求聞史紀	ds;ad fh;wd qq;ad wf;em ui;ki ji;sj
-東方求聞史記	ds;ad fh;wd qq;ad wf;em ui;ki ji;yj
-東方活動寫真館	ds;ad fh;wd ho;du ds;lv xx;bh vf;uj gr;ug
-東方海惠堂	ds;ad fh;wd hl;dm hv;xh th;tk
-東方深祕錄	ds;ad fh;wd uf;dm mi;ub lu;jl
-東方清泉饗	ds;ad fh;wd qy;dq qr;ub xd;ux
-東方漫畫	ds;ad fh;wd mj;dm hw;ya
-東方炮彈圖	ds;ad fh;wd pk;hb dj;gd tu;kh
-東方焚戈錄	ds;ad fh;wd ff;hl ge;ad lu;jl
-東方熱血漢	ds;ad fh;wd re;hv xt;pa hj;dh
-東方獸王園	ds;ad fh;wd ub;qu wh;aa yr;ky
-東方理那	ds;ad fh;wd li;wl na;el
-東方琴鼓歌	ds;ad fh;wd qn;wj gu;vd ge;qg
-東方異形鄉	ds;ad fh;wd yi;tg xy;pk xd;el
-東方白塵記	ds;ad fh;wd bl;pa if;tl ji;yj
-東方真珠島	ds;ad fh;wd vf;uj vu;wv dk;nu
-東方祈華夢	ds;ad fh;wd qi;uj hw;ca mg;cx
-東方神娃	ds;ad fh;wd uf;uu wa;ng
-東方神居祭	ds;ad fh;wd uf;uu ju;ug ji;uy
-東方神靈廟	ds;ad fh;wd uf;uu ly;wl mc;gi
-東方箱庭解謎	ds;ad fh;wd xd;vx ty;gt jx;jn mi;ym
-東方節日	ds;ad fh;wd jx;vj ri;aa
-東方節日一覽	ds;ad fh;wd jx;vj ri;aa yi;aa lj;jl
-東方紅一號	ds;ad fh;wd hs;sg yi;aa hk;hh
-東方紅樓夢	ds;ad fh;wd hs;sg lb;ml mg;cx
-東方紅魔鄉	ds;ad fh;wd hs;sg mo;gm xd;el
-東方紫香花	ds;ad fh;wd zi;sc xd;ho hw;ch
-東方紺珠傳	ds;ad fh;wd gj;sg vu;wv ir;rv
-東方絢文祿	ds;ad fh;wd xr;sx wf;wi lu;ul
-東方絢櫻祭	ds;ad fh;wd xr;sx yy;my ji;uy
-東方絢櫻祭同好會	ds;ad fh;wd xr;sx yy;my ji;uy ts;kk hk;nz hv;ro
-東方絢櫻祭籌備委員會	ds;ad fh;wd xr;sx yy;my ji;uy ib;vu bz;ry wz;hn yr;kb hv;ro
-東方綠壩異空錄	ds;ad fh;wd lv;sl ba;tb yi;tg ks;xg lu;jl
-東方緋想天	ds;ad fh;wd fz;sf xd;xx tm;ad
-東方舊作	ds;ad fh;wd jq;cj zo;rv
-東方良平	ds;ad fh;wd ld;dg py;aa
-東方花映塚	ds;ad fh;wd hw;ch yy;oy vs;tv
-東方花蝴蝶	ds;ad fh;wd hw;ch hu;ih dx;im
-東方花都	ds;ad fh;wd hw;ch du;ev
-東方芸	ds;ad fh;wd yp;cy
-東方英雄	ds;ad fh;wd yy;cy xs;vh
-東方茨歌仙	ds;ad fh;wd ci;cc ge;qg xm;ru
-東方華	ds;ad fh;wd hw;ca
-東方華燈宴	ds;ad fh;wd hw;ca dg;hd yj;bn
-東方萃夢想	ds;ad fh;wd cv;cz mg;cx xd;xx
-東方蒼神緣起	ds;ad fh;wd ch;cc uf;uu yr;st qi;zj
-東方虹龍洞	ds;ad fh;wd hs;ig ls;lg ds;dt
-東方螺茶會	ds;ad fh;wd lo;il ia;cm hv;ro
-東方蠻法天	ds;ad fh;wd mj;is fa;dq tm;ad
-東方角色日	ds;ad fh;wd jt;dy se;db ri;aa
-東方計劃	ds;ad fh;wd ji;yu hw;dh
-東方警察	ds;ad fh;wd jy;yj ia;bj
-東方警察事件	ds;ad fh;wd jy;yj ia;bj ui;aa jm;rn
-東方豹人傳	ds;ad fh;wd bk;vu rf;pd ir;rv
-東方輝針城	ds;ad fh;wd hv;gj vf;ju ig;ti
-東方迎秋宴	ds;ad fh;wd yy;ze qq;hh yj;bn
-東方邪星章	ds;ad fh;wd xx;ey xy;ou vh;lz
-東方邪星章製作組	ds;ad fh;wd xx;ey xy;ou vh;lz vi;yv zo;rv zu;sq
-東方醉蝶華	ds;ad fh;wd zv;yz dx;im hw;ca
-東方鈴奈庵	ds;ad fh;wd ly;jl nl;du an;gd
-東方鍵盤遊戲	ds;ad fh;wd jm;jj pj;mb yb;zy xi;gd
-東方鏡	ds;ad fh;wd jy;jj
-東方阿漕祭	ds;ad fh;wd aa;ek ck;dc ji;uy
-東方雪蓮華	ds;ad fh;wd xt;yx lm;cl hw;ca
-東方靈異傳	ds;ad fh;wd ly;wl yi;tg ir;rv
-東方靈靈夢	ds;ad fh;wd ly;wl ly;wl mg;cx
-東方非想天則	ds;ad fh;wd fz;aa xd;xx tm;ad ze;db
-東方音道流	ds;ad fh;wd yn;lo dk;zu lq;di
-東方頭破七分	ds;ad fh;wd tb;yd po;up qi;ag ff;bd
-東方風神錄	ds;ad fh;wd fg;ji uf;uu lu;jl
-東方餡掛炒飯	ds;ad fh;wd xm;uj gw;fg ik;hu fj;uf
-東方餡桂炒飯	ds;ad fh;wd xm;uj gv;mg ik;hu fj;uf
-東方香霖堂	ds;ad fh;wd xd;ho ln;yl th;tk
-東方鬼形獸	ds;ad fh;wd gv;pd xy;pk ub;qu
-東方鬼葬劍	ds;ad fh;wd gv;pd zh;cc jm;dq
-東方魔寶城	ds;ad fh;wd mo;gm bk;bb ig;ti
-東方魔寶城原聲集	ds;ad fh;wd mo;gm bk;bb ig;ti yr;ix ug;eq ji;vm
-東方魔導錄	ds;ad fh;wd mo;gm dk;cd lu;jl
-東方鳩	ds;ad fh;wd jq;nj
-東方黃梁夢	ds;ad fh;wd hd;cb ld;md mg;cx
-東方黃粱夢	ds;ad fh;wd hd;cb ld;md mg;cx
-東方黃金聖鬥士	ds;ad fh;wd hd;cb jn;ra ug;wk db;wa ui;aa
-東方點擊戰	ds;ad fh;wd dm;hv ji;fu vj;gd
-東方龍	ds;ad fh;wd ls;lg
-東方龍隱談	ds;ad fh;wd ls;lg yn;ej tj;yy
+東方	ds;ad fh;dg
+東方七色花	ds;ad fh;dg qi;ag se;db hw;ch
+東方三月精	ds;ad fh;dg sj;aa yt;pa jy;mq
+東方不敗	ds;ad fh;dg bu;ad bl;wb
+東方之森	ds;ad fh;dg vi;dd sf;ml
+東方仗助	ds;ad fh;dg vh;rv vu;lq
+東方保衛圖書館	ds;ad fh;dg bk;rd wz;xw tu;kh uu;oy gr;ug
+東方僞神靈廟	ds;ad fh;dg wz;rw uf;uu ly;wl mc;gi
+東方光條閣	ds;ad fh;dg gd;ea tc;rt ge;mg
+東方入眠抄	ds;ad fh;dg ru;pd mm;om ik;fu
+東方八犬異聞	ds;ad fh;dg ba;pd qr;dd yi;tg wf;em
+東方則助	ds;ad fh;dg ze;db vu;lq
+東方剛欲異聞	ds;ad fh;dg gh;dg yu;qg yi;tg wf;em
+東方劍	ds;ad fh;dg jm;dq
+東方加農炮彈	ds;ad fh;dg jw;lk ns;qi pk;hb dj;gd
+東方北陸祭	ds;ad fh;dg bz;ag lu;et ji;uy
+東方千夜帖	ds;ad fh;dg qm;pa ye;wd tx;jv
+東方千幻抄	ds;ad fh;dg qm;pa hr;yg ik;fu
+東方合同動畫企劃	ds;ad fh;dg he;rk ts;kk ds;lv hw;ya qi;rv hw;dh
+東方合同動畫企畫	ds;ad fh;dg he;rk ts;kk ds;lv hw;ya qi;rv hw;ya
+東方同人堂	ds;ad fh;dg ts;kk rf;pd th;tk
+東方名異錄	ds;ad fh;dg my;xk yi;tg lu;jl
+東方名華祭	ds;ad fh;dg my;xk hw;ca ji;uy
+東方咒術泡泡	ds;ad fh;dg vb;kj uu;xu pk;db pk;db
+東方地靈殿	ds;ad fh;dg di;ty ly;wl dm;ug
+東方夏夜祭	ds;ad fh;dg xw;wz ye;wd ji;uy
+東方夏淫夢	ds;ad fh;dg xw;wz yn;dr mg;cx
+東方外來韋編	ds;ad fh;dg wl;xb ll;ad wz;aa bm;sb
+東方外來韋編網絡版	ds;ad fh;dg wl;xb ll;ad wz;aa bm;sb wh;sw lo;sg bj;pf
+東方多宴祭	ds;ad fh;dg do;xx yj;bn ji;uy
+東方夜神月	ds;ad fh;dg ye;wd uf;uu yt;pa
+東方夜神雪	ds;ad fh;dg ye;wd uf;uu xt;yx
+東方夜雀食堂	ds;ad fh;dg ye;wd qt;vx ui;rl th;tk
+東方夢工廠	ds;ad fh;dg mg;cx gs;aa ih;gi
+東方夢想曲	ds;ad fh;dg mg;cx xd;xx qu;aa
+東方夢日記	ds;ad fh;dg mg;cx ri;aa ji;yj
+東方夢時空	ds;ad fh;dg mg;cx ui;os ks;xg
+東方夢月抄	ds;ad fh;dg mg;cx yt;pa ik;fu
+東方夢終劇	ds;ad fh;dg mg;cx vs;sd ju;dj
+東方夢舊市	ds;ad fh;dg mg;cx jq;cj ui;wj
+東方大彌	ds;ad fh;dg da;ad mi;ge
+東方大戰爭	ds;ad fh;dg da;ad vj;gd vg;va
+東方大炮彈	ds;ad fh;dg da;ad pk;hb dj;gd
+東方天乙統女	ds;ad fh;dg tm;ad yi;aa ts;si nv;aa
+東方天星璋	ds;ad fh;dg tm;ad xy;ou vh;wv
+東方天空璋	ds;ad fh;dg tm;ad ks;xg vh;wv
+東方妖妖夢	ds;ad fh;dg yk;ny yk;ny mg;cx
+東方定助	ds;ad fh;dg dy;bp vu;lq
+東方定期幻想界	ds;ad fh;dg dy;bp qi;oq hr;yg xd;xx jx;tj
+東方家族	ds;ad fh;dg jw;bu zu;fu
+東方密葉	ds;ad fh;dg mi;ub ye;cm
+東方實在相	ds;ad fh;dg ui;bg zl;ut xd;mo
+東方封魔錄	ds;ad fh;dg fg;cg mo;gm lu;jl
+東方將白	ds;ad fh;dg jd;pc bl;pa
+東方導命樹	ds;ad fh;dg dk;cd my;re uu;mc
+東方導命樹製作組	ds;ad fh;dg dk;cd my;re uu;mc vi;yv zo;rv zu;sq
+東方少年	ds;ad fh;dg uk;xp nm;ra
+東方少年之擊鬥戰車	ds;ad fh;dg uk;xp nm;ra vi;dd ji;fu db;wa vj;gd ie;aa
+東方常助	ds;ad fh;dg ih;jk vu;lq
+東方常敏	ds;ad fh;dg ih;jk mn;wm
+東方常秀	ds;ad fh;dg ih;jk xq;hn
+東方幕華祭	ds;ad fh;dg mu;jm hw;ca ji;uy
+東方年代記	ds;ad fh;dg nm;ra dl;ry ji;yj
+東方幻仙鄉	ds;ad fh;dg hr;yg xm;ru xd;el
+東方幻夢箋	ds;ad fh;dg hr;yg mg;cx jm;vj
+東方幻想界	ds;ad fh;dg hr;yg xd;xx jx;tj
+東方幻想鄉	ds;ad fh;dg hr;yg xd;xx xd;el
+東方幻想麻將	ds;ad fh;dg hr;yg xd;xx ma;gl jd;pc
+東方幻想麻雀	ds;ad fh;dg hr;yg xd;xx ma;gl qt;vx
+東方幻想麻雀原聲集	ds;ad fh;dg hr;yg xd;xx ma;gl qt;vx yr;ix ug;eq ji;vm
+東方幻想麻雀繪葉書帖	ds;ad fh;dg hr;yg xd;xx ma;gl qt;vx hv;sh ye;cm uu;oy tx;jv
+東方幻靈錄	ds;ad fh;dg hr;yg ly;wl lu;jl
+東方幼靈夢	ds;ad fh;dg yb;ly ly;wl mg;cx
+東方幽幻簿	ds;ad fh;dg yb;uy hr;yg bu;vc
+東方延緒	ds;ad fh;dg yj;zv xu;sv
+東方彈幕神樂	ds;ad fh;dg dj;gd mu;jm uf;uu le;my
+東方心綺樓	ds;ad fh;dg xn;dd qi;sq lb;ml
+東方怪綺談	ds;ad fh;dg gy;xu qi;sq tj;yy
+東方愛	ds;ad fh;dg ai;xw
+東方憑依花	ds;ad fh;dg py;xf yi;ry hw;ch
+東方憑依華	ds;ad fh;dg py;xf yi;ry hw;ca
+東方憲助	ds;ad fh;dg xm;bx vu;lq
+東方戀覺想	ds;ad fh;dg lm;xs jt;jb xd;xx
+東方文果真報	ds;ad fh;dg wf;wi go;tm vf;uj bk;ex
+東方文花帖	ds;ad fh;dg wf;wi hw;ch tx;jv
+東方星期六	ds;ad fh;dg xy;ou qi;oq lq;wb
+東方星蓮船	ds;ad fh;dg xy;ou lm;cl ir;vk
+東方春櫻宴	ds;ad fh;dg ip;of yy;my yj;bn
+東方晴天	ds;ad fh;dg qy;oq tm;ad
+東方智靈奇傳	ds;ad fh;dg vi;ov ly;wl qi;dk ir;rv
+東方曉	ds;ad fh;dg xc;oy
+東方曜	ds;ad fh;dg yk;od
+東方月初	ds;ad fh;dg yt;pa iu;yd
+東方月靈傳	ds;ad fh;dg yt;pa ly;wl ir;rv
+東方月靈戰	ds;ad fh;dg yt;pa ly;wl vj;gd
+東方朋子	ds;ad fh;dg pg;oo zi;aa
+東方未晞	ds;ad fh;dg wz;ex xi;ox
+東方朱元璋	ds;ad fh;dg vu;pw yr;aw vh;wv
+東方柏	ds;ad fh;dg bl;mb
+東方桃源宮	ds;ad fh;dg tk;mv yr;dy gs;bl
+東方桃源宮製作組	ds;ad fh;dg tk;mv yr;dy gs;bl vi;yv zo;rv zu;sq
+東方桅子	ds;ad fh;dg wz;mw zi;aa
+東方梔子	ds;ad fh;dg vi;mb zi;aa
+東方樂祭	ds;ad fh;dg le;my ji;uy
+東方樂祭準備會	ds;ad fh;dg le;my ji;uy vp;uh bz;ry hv;ro
+東方歸言錄	ds;ad fh;dg gv;vj yj;wk lu;jl
+東方殺	ds;ad fh;dg ua;uu
+東方永夜抄	ds;ad fh;dg ys;dd ye;wd ik;fu
+東方求敗	ds;ad fh;dg qq;ad bl;wb
+東方求聞	ds;ad fh;dg qq;ad wf;em
+東方求聞口授	ds;ad fh;dg qq;ad wf;em kb;aa ub;fu
+東方求聞史紀	ds;ad fh;dg qq;ad wf;em ui;ki ji;sj
+東方求聞史記	ds;ad fh;dg qq;ad wf;em ui;ki ji;yj
+東方活動寫真館	ds;ad fh;dg ho;du ds;lv xx;bh vf;uj gr;ug
+東方海惠堂	ds;ad fh;dg hl;dm hv;xh th;tk
+東方深祕錄	ds;ad fh;dg uf;dm mi;ub lu;jl
+東方清泉饗	ds;ad fh;dg qy;dq qr;ub xd;ux
+東方漫畫	ds;ad fh;dg mj;dm hw;ya
+東方炮彈圖	ds;ad fh;dg pk;hb dj;gd tu;kh
+東方焚戈錄	ds;ad fh;dg ff;hl ge;ad lu;jl
+東方熱血漢	ds;ad fh;dg re;hv xt;pa hj;dh
+東方獸王園	ds;ad fh;dg ub;qu wh;aa yr;ky
+東方理那	ds;ad fh;dg li;wl na;el
+東方琴鼓歌	ds;ad fh;dg qn;wj gu;vd ge;qg
+東方異形鄉	ds;ad fh;dg yi;tg xy;pk xd;el
+東方白塵記	ds;ad fh;dg bl;pa if;tl ji;yj
+東方真珠島	ds;ad fh;dg vf;uj vu;wv dk;nu
+東方祈華夢	ds;ad fh;dg qi;uj hw;ca mg;cx
+東方神娃	ds;ad fh;dg uf;uu wa;ng
+東方神居祭	ds;ad fh;dg uf;uu ju;ug ji;uy
+東方神靈廟	ds;ad fh;dg uf;uu ly;wl mc;gi
+東方箱庭解謎	ds;ad fh;dg xd;vx ty;gt jx;jn mi;ym
+東方節日	ds;ad fh;dg jx;vj ri;aa
+東方節日一覽	ds;ad fh;dg jx;vj ri;aa yi;aa lj;jl
+東方紅一號	ds;ad fh;dg hs;sg yi;aa hk;hh
+東方紅樓夢	ds;ad fh;dg hs;sg lb;ml mg;cx
+東方紅魔鄉	ds;ad fh;dg hs;sg mo;gm xd;el
+東方紫香花	ds;ad fh;dg zi;sc xd;ho hw;ch
+東方紺珠傳	ds;ad fh;dg gj;sg vu;wv ir;rv
+東方絢文祿	ds;ad fh;dg xr;sx wf;wi lu;ul
+東方絢櫻祭	ds;ad fh;dg xr;sx yy;my ji;uy
+東方絢櫻祭同好會	ds;ad fh;dg xr;sx yy;my ji;uy ts;kk hk;nz hv;ro
+東方絢櫻祭籌備委員會	ds;ad fh;dg xr;sx yy;my ji;uy ib;vu bz;ry wz;hn yr;kb hv;ro
+東方綠壩異空錄	ds;ad fh;dg lv;sl ba;tb yi;tg ks;xg lu;jl
+東方緋想天	ds;ad fh;dg fz;sf xd;xx tm;ad
+東方舊作	ds;ad fh;dg jq;cj zo;rv
+東方良平	ds;ad fh;dg ld;dg py;aa
+東方花映塚	ds;ad fh;dg hw;ch yy;oy vs;tv
+東方花蝴蝶	ds;ad fh;dg hw;ch hu;ih dx;im
+東方花都	ds;ad fh;dg hw;ch du;ev
+東方芸	ds;ad fh;dg yp;cy
+東方英雄	ds;ad fh;dg yy;cy xs;vh
+東方茨歌仙	ds;ad fh;dg ci;cc ge;qg xm;ru
+東方華	ds;ad fh;dg hw;ca
+東方華燈宴	ds;ad fh;dg hw;ca dg;hd yj;bn
+東方萃夢想	ds;ad fh;dg cv;cz mg;cx xd;xx
+東方蒼神緣起	ds;ad fh;dg ch;cc uf;uu yr;st qi;zj
+東方虹龍洞	ds;ad fh;dg hs;ig ls;lg ds;dt
+東方螺茶會	ds;ad fh;dg lo;il ia;cm hv;ro
+東方蠻法天	ds;ad fh;dg mj;is fa;dq tm;ad
+東方角色日	ds;ad fh;dg jt;dy se;db ri;aa
+東方計劃	ds;ad fh;dg ji;yu hw;dh
+東方警察	ds;ad fh;dg jy;yj ia;bj
+東方警察事件	ds;ad fh;dg jy;yj ia;bj ui;aa jm;rn
+東方豹人傳	ds;ad fh;dg bk;vu rf;pd ir;rv
+東方輝針城	ds;ad fh;dg hv;gj vf;ju ig;ti
+東方迎秋宴	ds;ad fh;dg yy;ze qq;hh yj;bn
+東方邪星章	ds;ad fh;dg xx;ey xy;ou vh;lz
+東方邪星章製作組	ds;ad fh;dg xx;ey xy;ou vh;lz vi;yv zo;rv zu;sq
+東方醉蝶華	ds;ad fh;dg zv;yz dx;im hw;ca
+東方鈴奈庵	ds;ad fh;dg ly;jl nl;du an;gd
+東方鍵盤遊戲	ds;ad fh;dg jm;jj pj;mb yb;zy xi;gd
+東方鏡	ds;ad fh;dg jy;jj
+東方阿漕祭	ds;ad fh;dg aa;ek ck;dc ji;uy
+東方雪蓮華	ds;ad fh;dg xt;yx lm;cl hw;ca
+東方靈異傳	ds;ad fh;dg ly;wl yi;tg ir;rv
+東方靈靈夢	ds;ad fh;dg ly;wl ly;wl mg;cx
+東方非想天則	ds;ad fh;dg fz;aa xd;xx tm;ad ze;db
+東方音道流	ds;ad fh;dg yn;lo dk;zu lq;di
+東方頭破七分	ds;ad fh;dg tb;yd po;up qi;ag ff;bd
+東方風神錄	ds;ad fh;dg fg;ji uf;uu lu;jl
+東方餡掛炒飯	ds;ad fh;dg xm;uj gw;fg ik;hu fj;uf
+東方餡桂炒飯	ds;ad fh;dg xm;uj gv;mg ik;hu fj;uf
+東方香霖堂	ds;ad fh;dg xd;ho ln;yl th;tk
+東方鬼形獸	ds;ad fh;dg gv;pd xy;pk ub;qu
+東方鬼葬劍	ds;ad fh;dg gv;pd zh;cc jm;dq
+東方魔寶城	ds;ad fh;dg mo;gm bk;bb ig;ti
+東方魔寶城原聲集	ds;ad fh;dg mo;gm bk;bb ig;ti yr;ix ug;eq ji;vm
+東方魔導錄	ds;ad fh;dg mo;gm dk;cd lu;jl
+東方鳩	ds;ad fh;dg jq;nj
+東方黃梁夢	ds;ad fh;dg hd;cb ld;md mg;cx
+東方黃粱夢	ds;ad fh;dg hd;cb ld;md mg;cx
+東方黃金聖鬥士	ds;ad fh;dg hd;cb jn;ra ug;wk db;wa ui;aa
+東方點擊戰	ds;ad fh;dg dm;hv ji;fu vj;gd
+東方龍	ds;ad fh;dg ls;lg
+東方龍隱談	ds;ad fh;dg ls;lg yn;ej tj;yy
 東施喵	ds;ad ui;fy mc;km
 東日向	ds;ad ri;aa xd;pk
 東日本大地震	ds;ad ri;aa bf;aa da;ad di;ty vf;yi
@@ -49898,7 +49898,7 @@ use_preset_vocabulary: false
 東雲悟	ds;ad yp;yy wu;xw
 東雲惠	ds;ad yp;yy hv;xh
 東雲校長	ds;ad yp;yy xc;mj vh;ad
-東雲楚方	ds;ad yp;yy iu;mp fh;wd
+東雲楚方	ds;ad yp;yy iu;mp fh;dg
 東雲皋月	ds;ad yp;yy gk;bu yt;pa
 東雲紡	ds;ad yp;yy fh;sf
 東雲繪名	ds;ad yp;yy hv;sh my;xk
@@ -50013,7 +50013,7 @@ use_preset_vocabulary: false
 松平片栗虎	ss;mg py;aa pm;pa li;mx hu;hj
 松平瞳子	ss;mg py;aa ts;ot zi;aa
 松文館事件	ss;mg wf;wi gr;ug ui;aa jm;rn
-松方正義	ss;mg fh;wd vg;av yi;yw
+松方正義	ss;mg fh;dg vg;av yi;yw
 松智洋	ss;mg vi;ov yh;dy
 松木達哉	ss;mg mu;ad da;zy zl;kg
 松本	ss;mg bf;aa
@@ -50498,7 +50498,7 @@ use_preset_vocabulary: false
 某個東西	mb;mg ge;rg ds;ad xi;aa
 某個計劃現在也祕密進行着	mb;mg ge;rg ji;yu hw;dh xm;wj zl;ut ye;gg mi;ub mi;ub jn;zv xy;xi ve;yo
 某個迷宮	mb;mg ge;rg mi;zm gs;bl
-某偶像的一方通行大人	mb;mg ou;ry xd;rx de;bu yi;aa fh;wd ts;zy xy;xi da;ad rf;pd
+某偶像的一方通行大人	mb;mg ou;ry xd;rx de;bu yi;aa fh;dg ts;zy xy;xi da;ad rf;pd
 某先生	mb;mg xm;ne ug;na
 某冬幕的天譴之物	mb;mg ds;wd mu;jm de;bu tm;ad qm;yq vi;dd wu;nw
 某名娼婦之戀	mb;mg my;xk ih;ni fu;nj vi;dd lm;xs
@@ -50517,7 +50517,7 @@ use_preset_vocabulary: false
 某次出逃	mb;mg ci;dq iu;aa tk;zv
 某獨白	mb;mg du;qu bl;pa
 某研究	mb;mg yj;uk jq;xj
-某科學的一方通行	mb;mg ke;hd xt;zb de;bu yi;aa fh;wd ts;zy xy;xi
+某科學的一方通行	mb;mg ke;hd xt;zb de;bu yi;aa fh;dg ts;zy xy;xi
 某科學的心理掌握	mb;mg ke;hd xt;zb de;bu xn;dd li;wl vh;uk wo;fw
 某科學的未元物質	mb;mg ke;hd xt;zb de;bu wz;ex yr;aw wu;nw vi;bj
 某科學的超樂曲集	mb;mg ke;hd xt;zb de;bu ik;zv yt;my qu;aa ji;vm
@@ -50918,7 +50918,7 @@ use_preset_vocabulary: false
 校條祭	xc;mj tc;rt ji;uy
 校歌	xc;mj ge;qg
 校歌齊唱	xc;mj ge;qg qi;we ih;ki
-校舍的後方埋藏着天使	xc;mj ue;ru de;bu hb;xw fh;wd ml;tl ch;cz ve;yo tm;ad ui;rl
+校舍的後方埋藏着天使	xc;mj ue;ru de;bu hb;xw fh;dg ml;tl ch;cz ve;yo tm;ad ui;rl
 校醫	xc;mj yi;yu
 校長	xc;mj vh;ad
 校長先生	xc;mj vh;ad xm;ne ug;na
@@ -51935,8 +51935,8 @@ use_preset_vocabulary: false
 棘龍	ji;cc ls;lg
 棚橋鈴音	pg;mp qc;mq ly;jl yn;lo
 棚町薰	pg;mp ty;td xp;cx
-棟方愛海	ds;md fh;wd ai;xw hl;dm
-棟方真梨子	ds;md fh;wd vf;uj li;ml zi;aa
+棟方愛海	ds;md fh;dg ai;xw hl;dm
+棟方真梨子	ds;md fh;dg vf;uj li;ml zi;aa
 棠棣血	th;mk di;ml xt;pa
 棣棠花	di;ml th;mk hw;ch
 森七菜	sf;ml qi;ag cl;cc
@@ -52616,14 +52616,14 @@ use_preset_vocabulary: false
 樂一通	le;my yi;aa ts;zy
 樂不思蜀	le;my bu;ad si;xt uu;si
 樂元素	le;my yr;aw su;sf
-樂動魔方	le;my ds;lv mo;gm fh;wd
+樂動魔方	le;my ds;lv mo;gm fh;dg
 樂喵	le;my mc;km
 樂器兵	yt;my qi;kk by;qb
 樂園	le;my yr;ky
 樂園之翼	le;my yr;ky vi;dd yi;yg
 樂園已至	le;my yr;ky yi;vg vi;tv
 樂園市街	le;my yr;ky ui;wj jx;xg
-樂園是偵探不在的地方	le;my yr;ky ui;op vf;rv tj;fm bu;ad zl;ut de;bu di;ty fh;wd
+樂園是偵探不在的地方	le;my yr;ky ui;op vf;rv tj;fm bu;ad zl;ut de;bu di;ty fh;dg
 樂園殺手	le;my yr;ky ua;uu ub;pa
 樂園的你	le;my yr;ky de;bu ni;re
 樂園的基因	le;my yr;ky de;bu ji;tq yn;kd
@@ -52804,7 +52804,7 @@ use_preset_vocabulary: false
 樹莓毒藥	uu;mc mz;cm du;fm yk;cl
 樹莓灌木	uu;mc mz;cm gr;dv mu;ad
 樹莓田里的守望者	uu;mc mz;cm tm;aa li;aa de;bu ub;bc wh;wo ve;ol
-樹莓立方體	uu;mc mz;cm li;da fh;wd ti;gd
+樹莓立方體	uu;mc mz;cm li;da fh;dg ti;gd
 樹葉車票	uu;mc ye;cm ie;aa pc;xu
 樹袋熊	uu;mc dl;yd xs;hn
 樹野杏	uu;mc ye;ly xy;mk
@@ -53693,7 +53693,7 @@ use_preset_vocabulary: false
 次元醬	ci;dq yr;aw jd;yj
 次元鏡像	ci;dq yr;aw jy;jj xd;rx
 次元障壁	ci;dq yr;aw vh;ev bi;tb
-次元魔方	ci;dq yr;aw mo;gm fh;wd
+次元魔方	ci;dq yr;aw mo;gm fh;dg
 次元魔法	ci;dq yr;aw mo;gm fa;dq
 次文化	ci;dq wf;wi hw;rb
 次日凌晨三點半	ci;dq ri;aa ly;dl if;oi sj;aa dm;hv bj;bf
@@ -53809,7 +53809,7 @@ use_preset_vocabulary: false
 歌蕾蒂婭	ge;qg lz;cl di;cd ya;ny
 歌蘭蒂斯	ge;qg lj;cj di;cd si;jq
 歌蘭蒂斯格拉西亞	ge;qg lj;cj di;cd si;jq ge;mg la;fl xi;aa ya;aa
-歌行四方	ge;qg xy;xi si;aa fh;wd
+歌行四方	ge;qg xy;xi si;aa fh;dg
 歌詞	ge;qg ci;ys
 歌詞本	ge;qg ci;ys bf;aa
 歌詞自卑情結	ge;qg ci;ys zi;pa bz;pa qy;xq jx;sj
@@ -53872,7 +53872,7 @@ use_preset_vocabulary: false
 歐洲七葉樹	ou;qq vb;dv qi;ag ye;cm uu;mc
 歐洲冬青	ou;qq vb;dv ds;wd qy;of
 歐洲救援作戰	ou;qq vb;dv jq;wq yr;fy zo;rv vj;gd
-歐洲方面反擊作戰	ou;qq vb;dv fh;wd mm;aa fj;py ji;fu zo;rv vj;gd
+歐洲方面反擊作戰	ou;qq vb;dv fh;dg mm;aa fj;py ji;fu zo;rv vj;gd
 歐洲棲姬	ou;qq vb;dv qi;mq ji;ni
 歐洲水姬	ou;qq vb;dv uv;ad ji;ni
 歐洲聯盟	ou;qq vb;dv lm;ea mg;mm
@@ -53955,7 +53955,7 @@ use_preset_vocabulary: false
 歡樂頌	hr;qv le;my ss;yg
 歡欣雀躍的動物進行曲	hr;qv xn;qj qt;vx yt;zd de;bu ds;lv wu;nw jn;zv xy;xi qu;aa
 歡歡樂樂安樂死	hr;qv hr;qv le;my le;my an;bn le;my si;db
-歡笑方式	hr;qv xc;vy fh;wd ui;gy
+歡笑方式	hr;qv xc;vy fh;dg ui;gy
 歡脫的小水母	hr;qv to;od de;bu xc;ad uv;ad mu;vd
 歡迎	hr;qv yy;ze
 歡迎來到	hr;qv yy;ze ll;ad dk;dv
@@ -54029,9 +54029,9 @@ use_preset_vocabulary: false
 正式名稱	vg;av ui;gy my;xk ig;hr
 正弦	vg;av xm;gx
 正弦娘	vg;av xm;gx nd;nl
-正後方的神威	vg;av hb;xw fh;wd de;bu uf;uu wz;gn
+正後方的神威	vg;av hb;xw fh;dg de;bu uf;uu wz;gn
 正教	vg;av jc;wx
-正方形	vg;av fh;wd xy;pk
+正方形	vg;av fh;dg xy;pk
 正月	vg;av yt;pa
 正月的土之牧師	vg;av yt;pa de;bu tu;aa vi;dd mu;nw ui;vb
 正月的土之騎士	vg;av yt;pa de;bu tu;aa vi;dd qi;mq ui;aa
@@ -54065,7 +54065,7 @@ use_preset_vocabulary: false
 正確的	vg;av qt;uv de;bu
 正確的卡多	vg;av qt;uv de;bu ka;ub do;xx
 正確答案	vg;av qt;uv da;vh an;ma
-正確飼養你的方法	vg;av qt;uv si;us yh;yl ni;re de;bu fh;wd fa;dq
+正確飼養你的方法	vg;av qt;uv si;us yh;yl ni;re de;bu fh;dg fa;dq
 正窗所對	vg;av id;xx so;hj dv;ct
 正統的血統	vg;av ts;si de;bu xt;pa ts;si
 正統觀念	vg;av ts;si gr;jv nm;xj
@@ -54396,7 +54396,7 @@ use_preset_vocabulary: false
 歲衍流光處	sv;vx yj;xd lq;di gd;ea iu;hi
 歲遠	sv;vx yr;zy
 歷代一位回顧	li;iv dl;ry yi;aa wz;rl hv;kk gu;yg
-歷代怪人巨大化方式	li;iv dl;ry gy;xu rf;pd ju;kk da;ad hw;rb fh;wd ui;gy
+歷代怪人巨大化方式	li;iv dl;ry gy;xu rf;pd ju;kk da;ad hw;rb fh;dg ui;gy
 歷代時間線	li;iv dl;ry ui;os jm;mo xm;sq
 歷代更新要素	li;iv dl;ry gg;ad xn;jq yk;xn su;sf
 歷代賽季更新	li;iv dl;ry sl;bb ji;hz gg;ad xn;jq
@@ -54572,7 +54572,7 @@ use_preset_vocabulary: false
 死庫水	si;db ku;gi uv;ad
 死後世界戰線	si;db hb;xw ui;ca jx;tj vj;gd xm;sq
 死後文	si;db hb;xw wf;wi
-死後方得永恆	si;db hb;xw fh;wd de;xc ys;dd hg;xa
+死後方得永恆	si;db hb;xw fh;dg de;xc ys;dd hg;xa
 死徒	si;db tu;xz
 死徒二十七祖	si;db tu;xz er;aa ui;aa qi;ag zu;uq
 死戀電臺	si;db lm;xs dm;yd tl;uv
@@ -54974,7 +54974,7 @@ use_preset_vocabulary: false
 比喻梗	bi;bb yu;ky gg;mg
 比嘉久美子	bi;bb jw;uj jq;pd mz;dy zi;aa
 比嘉光宏	bi;bb jw;uj gd;ea hs;bh
-比嘉彼方	bi;bb jw;uj bi;xp fh;wd
+比嘉彼方	bi;bb jw;uj bi;xp fh;dg
 比嘉良介	bi;bb jw;uj ld;dg jx;ra
 比土地更深沉的是我們的血	bi;bb tu;aa di;ty gg;ad uf;dm if;dj de;bu ui;op wo;pd mf;rm de;bu xt;pa
 比基尼	bi;bb ji;tq ni;ub
@@ -54988,9 +54988,9 @@ use_preset_vocabulary: false
 比夫龍	bi;bb fu;ad ls;lg
 比奈森沙耶	bi;bb nl;du sf;ml ua;du ye;ee
 比奧蘭迪	bi;bb ao;db lj;cj di;zy
-比宇宙更遙遠的地方	bi;bb yu;by vb;by gg;ad yk;zf yr;zy de;bu di;ty fh;wd
-比宇宙更遠的地方	bi;bb yu;by vb;by gg;ad yr;zy de;bu di;ty fh;wd
-比宇宙還遠的地方	bi;bb yu;by vb;by hl;zh yr;zy de;bu di;ty fh;wd
+比宇宙更遙遠的地方	bi;bb yu;by vb;by gg;ad yk;zf yr;zy de;bu di;ty fh;dg
+比宇宙更遠的地方	bi;bb yu;by vb;by gg;ad yr;zy de;bu di;ty fh;dg
+比宇宙還遠的地方	bi;bb yu;by vb;by hl;zh yr;zy de;bu di;ty fh;dg
 比安卡	bi;bb an;bn ka;ub
 比安卡幽蘭黛爾阿塔吉娜	bi;bb an;bn ka;ub yb;uy lj;cj dl;hd er;ay aa;ek ta;td ji;ku na;nn
 比安卡真理	bi;bb an;bn ka;ub vf;uj li;wl
@@ -55831,7 +55831,7 @@ use_preset_vocabulary: false
 永遠亭	ys;dd yr;zy ty;wd
 永遠同在	ys;dd yr;zy ts;kk zl;ut
 永遠在一起	ys;dd yr;zy zl;ut yi;aa qi;zj
-永遠在這個地方	ys;dd yr;zy zl;ut ve;zy ge;rg di;ty fh;wd
+永遠在這個地方	ys;dd yr;zy zl;ut ve;zy ge;rg di;ty fh;dg
 永遠地	ys;dd yr;zy di;ty
 永遠少年	ys;dd yr;zy uk;xp nm;ra
 永遠是深夜有多好	ys;dd yr;zy ui;op uf;dm ye;wd yb;ou do;xx hk;nz
@@ -56333,7 +56333,7 @@ use_preset_vocabulary: false
 沒有您就沒有祖國	mz;du yb;ou nn;xn jq;yj mz;du yb;ou zu;uq go;kh
 沒有情人就跟情人節一起過啊	mz;du yb;ou qy;xq rf;pd jq;yj gf;zg qy;xq rf;pd jx;vj yi;aa qi;zj go;zg aa;ka
 沒有惹你們任何人	mz;du yb;ou re;xr ni;re mf;rm rf;rr he;rk rf;pd
-沒有方向	mz;du yb;ou fh;wd xd;pk
+沒有方向	mz;du yb;ou fh;dg xd;pk
 沒有柏青哥的星球	mz;du yb;ou bo;mb qy;of ge;kd de;bu xy;ou qq;wq
 沒有比我更有愛心的騎士了	mz;du yb;ou bi;bb wo;pd gg;ad yb;ou ai;xw xn;dd de;bu qi;mq ui;aa le;aa
 沒有比道歉招待會更精彩的表演了	mz;du yb;ou bi;bb dk;zu qm;qj vk;fv dl;xs hv;ro gg;ad jy;mq cl;pc de;bu bc;fy yj;dy le;aa
@@ -56695,14 +56695,14 @@ use_preset_vocabulary: false
 泉卡迪斯	qr;ub ka;ub di;zy si;jq
 泉宗次郎	qr;ub zs;bu ci;dq lh;el
 泉尚摯	qr;ub uh;xk vi;uv
-泉彼方	qr;ub bi;xp fh;wd
+泉彼方	qr;ub bi;xp fh;dg
 泉戶琥珀	qr;ub hu;pk hu;wh po;wb
 泉戶真白	qr;ub hu;pk vf;uj bl;pa
 泉戶裕理	qr;ub hu;pk yu;yg li;wl
 泉新一	qr;ub xn;jq yi;aa
 泉桃華	qr;ub tk;mv hw;ca
 泉欣雨	qr;ub xn;qj yu;ad
-泉此方	qr;ub ci;vb fh;wd
+泉此方	qr;ub ci;vb fh;dg
 泉比奈	qr;ub bi;bb nl;du
 泉水	qr;ub uv;ad
 泉水之靈	qr;ub uv;ad vi;dd ly;wl
@@ -57700,7 +57700,7 @@ use_preset_vocabulary: false
 浦島太郎	pu;df dk;nu tl;dd lh;el
 浦島虎徹	pu;df dk;nu hu;hj ie;xw
 浦彩	pu;df cl;pc
-浦方麗	pu;df fh;wd li;ll
+浦方麗	pu;df fh;dg li;ll
 浦波	pu;df bo;dp
 浦澤直樹	pu;df ze;dx vi;uq uu;mc
 浦玥	pu;df yt;wo
@@ -58379,7 +58379,7 @@ use_preset_vocabulary: false
 淑女同萌	uu;du nv;aa ts;kk mg;cm
 淑女好逑	uu;du nv;aa hk;nz qq;zq
 淑女的小小提案	uu;du nv;aa de;bu xc;ad xc;ad ti;fu an;ma
-淑女草莓的製作方法	uu;du nv;aa ck;cz mz;cm de;bu vi;yv zo;rv fh;wd fa;dq
+淑女草莓的製作方法	uu;du nv;aa ck;cz mz;cm de;bu vi;yv zo;rv fh;dg fa;dq
 淑子	uu;du zi;aa
 淑馨	uu;du xn;xu
 淘氣	tk;dt qi;qm
@@ -59123,7 +59123,7 @@ use_preset_vocabulary: false
 港灣	gh;dx wj;dg
 港灣夏姬	gh;dx wj;dg xw;wz ji;ni
 港灣棲姬	gh;dx wj;dg qi;mq ji;ni
-港灣棲姬與北方醬	gh;dx wj;dg qi;mq ji;ni yu;ba bz;ag fh;wd jd;yj
+港灣棲姬與北方醬	gh;dx wj;dg qi;mq ji;ni yu;ba bz;ag fh;dg jd;yj
 港灣水鬼	gh;dx wj;dg uv;ad gv;pd
 港詭實錄	gh;dx gv;yw ui;bg lu;jl
 港道理	gh;dx dk;zu li;wl
@@ -59707,7 +59707,7 @@ use_preset_vocabulary: false
 漢萱兒	hj;dh xr;cx er;ej
 漢蒂卡拉	hj;dh di;cd ka;ub la;fl
 漢蘭德	hj;dh lj;cj de;xx
-漢語方言	hj;dh yu;yw fh;wd yj;wk
+漢語方言	hj;dh yu;yw fh;dg yj;wk
 漢諾威	hj;dh no;yr wz;gn
 漢諾的崇高力量	hj;dh no;yr de;bu is;uz gk;wk li;gp ld;ol
 漢謨拉比	hj;dh mo;ym la;fl bi;bb
@@ -59774,7 +59774,7 @@ use_preset_vocabulary: false
 漫畫密碼	mj;dm hw;ya mi;ub ma;um
 漫畫小說作品	mj;dm hw;ya xc;ad uo;yd zo;rv pn;kk
 漫畫師	mj;dm hw;ya ui;vb
-漫畫微分方程	mj;dm hw;ya wz;xw ff;bd fh;wd ig;hi
+漫畫微分方程	mj;dm hw;ya wz;xw ff;bd fh;dg ig;hi
 漫畫微積分	mj;dm hw;ya wz;xw ji;hz ff;bd
 漫畫效果線	mj;dm hw;ya xc;wj go;tm xm;sq
 漫畫數據庫	mj;dm hw;ya uu;wl ju;fj ku;gi
@@ -59815,7 +59815,7 @@ use_preset_vocabulary: false
 漫遊者日記	mj;dm yb;zy ve;ol ri;aa ji;yj
 漫鏡頭	mj;dm jy;jj tb;yd
 漫長的單相思	mj;dm ih;ad de;bu dj;kd xd;mo si;xt
-漫長的時間遙遠的地方	mj;dm ih;ad de;bu ui;os jm;mo yk;zf yr;zy de;bu di;ty fh;wd
+漫長的時間遙遠的地方	mj;dm ih;ad de;bu ui;os jm;mo yk;zf yr;zy de;bu di;ty fh;dg
 漫靈娘	mj;dm ly;wl nd;nl
 漲姿勢	vh;dv zi;nc ui;lv
 漲點啊	vh;dv dm;hv aa;ka
@@ -61586,7 +61586,7 @@ use_preset_vocabulary: false
 無雙全明星	wu;rh ud;vy qr;rw my;oo xy;ou
 無雙劍姬	wu;rh ud;vy jm;dq ji;ni
 無雙大蛇	wu;rh ud;vy da;ad ue;it
-無雙方天戟	wu;rh ud;vy fh;wd tm;ad ji;gu
+無雙方天戟	wu;rh ud;vy fh;dg tm;ad ji;gu
 無雙鬼	wu;rh ud;vy gv;pd
 無雪的故鄉	wu;rh xt;yx de;bu gu;wg xd;el
 無零	wu;rh ly;yl
@@ -61929,7 +61929,7 @@ use_preset_vocabulary: false
 熱情迷脣	re;hv qy;xq mi;zm ip;oi
 熱愛一百零五度的你	re;hv ai;xw yi;aa bl;ab ly;yl wu;aa du;gy de;bu ni;re
 熱愛我們的生活	re;hv ai;xw wo;pd mf;rm de;bu ug;na ho;du
-熱愛的前方	re;hv ai;xw de;bu qm;qd fh;wd
+熱愛的前方	re;hv ai;xw de;bu qm;qd fh;dg
 熱愛販賣軍火的你	re;hv ai;xw fj;bf ml;um jp;bi ho;dd de;bu ni;re
 熱感覺	re;hv gj;xx jt;jb
 熱戀之花	re;hv lm;xs vi;dd hw;ch
@@ -62276,7 +62276,7 @@ use_preset_vocabulary: false
 爭霸	vg;va ba;yo
 爲了不忘卻	wz;vh le;aa bu;ad wh;xw qt;eg
 爲了你唱下去	wz;vh le;aa ni;re ih;ki xw;ab qu;ts
-爲了到達那個地方	wz;vh le;aa dk;dv da;zy na;el ge;rg di;ty fh;wd
+爲了到達那個地方	wz;vh le;aa dk;dv da;zy na;el ge;rg di;ty fh;dg
 爲了努力的你而寫的小夜曲	wz;vh le;aa nu;ln li;gp de;bu ni;re er;aa xx;bh de;bu xc;ad ye;wd qu;aa
 爲了印第的笑容	wz;vh le;aa yn;ey di;vp de;bu xc;vy rs;bg
 爲了夢中見到的那孩子	wz;vh le;aa mg;cx vs;aa jm;oe dk;dv de;bu na;el hl;zh zi;aa
@@ -63567,10 +63567,10 @@ use_preset_vocabulary: false
 獸奴假面	ub;qu nu;ny jw;rj mm;aa
 獸娘	ub;qu nd;nl
 獸娘動物園	ub;qu nd;nl ds;lv wu;nw yr;ky
-獸娘育成方案	ub;qu nd;nl yu;os ig;gg fh;wd an;ma
-獸孃的撫育方法	ub;qu nd;nx de;bu fu;fw yu;os fh;wd fa;dq
-獸孃的育成方法	ub;qu nd;nx de;bu yu;os ig;gg fh;wd fa;dq
-獸孃的養成方法	ub;qu nd;nx de;bu yh;yl ig;gg fh;wd fa;dq
+獸娘育成方案	ub;qu nd;nl yu;os ig;gg fh;dg an;ma
+獸孃的撫育方法	ub;qu nd;nx de;bu fu;fw yu;os fh;dg fa;dq
+獸孃的育成方法	ub;qu nd;nx de;bu yu;os ig;gg fh;dg fa;dq
+獸孃的養成方法	ub;qu nd;nx de;bu yh;yl ig;gg fh;dg fa;dq
 獸孃的養育法	ub;qu nd;nx de;bu yh;yl yu;os fa;dq
 獸學	ub;qu xt;zb
 獸尾	ub;qu wz;um
@@ -64258,7 +64258,7 @@ use_preset_vocabulary: false
 珍貴的寶物	vf;wp gv;bg de;bu bk;bb wu;nw
 珍貴的朋友	vf;wp gv;bg de;bu pg;oo yb;yu
 珍貴的雞	vf;wp gv;bg de;bu ji;vx
-珍重的地方	vf;wp vs;pa de;bu di;ty fh;wd
+珍重的地方	vf;wp vs;pa de;bu di;ty fh;dg
 珍魚	vf;wp yu;dh
 珠世	vu;wv ui;ca
 珠世的貓	vu;wv ui;ca de;bu mk;vm
@@ -65395,7 +65395,7 @@ use_preset_vocabulary: false
 生存因子	ug;na cp;uz yn;kd zi;aa
 生存境界	ug;na cp;uz jy;tj jx;tj
 生存恐懼	ug;na cp;uz ks;xg ju;xq
-生存方式	ug;na cp;uz fh;wd ui;gy
+生存方式	ug;na cp;uz fh;dg ui;gy
 生存本能	ug;na cp;uz bf;aa ng;sb
 生存模式	ug;na cp;uz mo;mm ui;gy
 生存競爭	ug;na cp;uz jy;jj vg;va
@@ -65509,7 +65509,7 @@ use_preset_vocabulary: false
 生鹽乃愛	ug;na yj;lm nl;pg ai;xw
 生鹽諾亞	ug;na yj;lm no;yr ya;aa
 產屋敷天音	ij;ui wu;uv fu;wf tm;ad yn;lo
-產屋敷彼方	ij;ui wu;uv fu;wf bi;xp fh;wd
+產屋敷彼方	ij;ui wu;uv fu;wf bi;xp fh;dg
 產屋敷日香	ij;ui wu;uv fu;wf ri;aa xd;ho
 產屋敷杭奈	ij;ui wu;uv fu;wf hh;mk nl;du
 產屋敷耀哉	ij;ui wu;uv fu;wf yk;gd zl;kg
@@ -65833,7 +65833,7 @@ use_preset_vocabulary: false
 男亂馬	nj;tl lr;gy ma;ah
 男二光環	nj;tl er;aa gd;ea hr;wh
 男人就應該幹男人	nj;tl rf;pd jq;yj yy;xv gl;yh gj;ug nj;tl rf;pd
-男人就要血氣方剛	nj;tl rf;pd jq;yj yk;xn xt;pa qi;qm fh;wd gh;dg
+男人就要血氣方剛	nj;tl rf;pd jq;yj yk;xn xt;pa qi;qm fh;dg gh;dg
 男人就該幹男人	nj;tl rf;pd jq;yj gl;yh gj;ug nj;tl rf;pd
 男人變態有什麼錯	nj;tl rf;pd bm;ws tl;xn yb;ou uf;ru me;my co;jx
 男人領域	nj;tl rf;pd ly;yl yu;th
@@ -65950,7 +65950,7 @@ use_preset_vocabulary: false
 畢姆	bi;aa mu;nm
 畢巴	bi;aa ba;ag
 畢巴娘	bi;aa ba;ag nd;nl
-畢方支援直升機	bi;aa fh;wd vi;uy yr;fy vi;uq ug;pc ji;mj
+畢方支援直升機	bi;aa fh;dg vi;uy yr;fy vi;uq ug;pc ji;mj
 畢業	bi;aa ye;yl
 畢業之歌	bi;aa ye;yl vi;dd ge;qg
 畢業了	bi;aa ye;yl le;aa
@@ -66701,7 +66701,7 @@ use_preset_vocabulary: false
 白天黑夜	bl;pa tm;ad hz;ha ye;wd
 白如雪的公主啊	bl;pa ru;nk xt;yx de;bu gs;sb vu;dw aa;ka
 白姬	bl;pa ji;ni
-白姬彼方	bl;pa ji;ni bi;xp fh;wd
+白姬彼方	bl;pa ji;ni bi;xp fh;dg
 白娘子	bl;pa nd;nl zi;aa
 白婭	bl;pa ya;ny
 白婭杜羅德赫爾梅尼姆	bl;pa ya;ny du;mt lo;sv de;xx he;ii er;ay mz;mm ni;ub mu;nm
@@ -67564,7 +67564,7 @@ use_preset_vocabulary: false
 皇家宰相佐爾洛克	hd;bw jw;bu zl;bx xd;mo zo;rz er;ay lo;dg ke;eg
 皇家幸運號	hd;bw jw;bu xy;tu yp;zj hk;hh
 皇家戰鬥	hd;bw jw;bu vj;gd db;wa
-皇家方舟	hd;bw jw;bu fh;wd vb;pd
+皇家方舟	hd;bw jw;bu fh;dg vb;pd
 皇家榮耀	hd;bw jw;bu rs;mb yk;gd
 皇家橡樹	hd;bw jw;bu xd;mx uu;mc
 皇家版	hd;bw jw;bu bj;pf
@@ -67791,7 +67791,7 @@ use_preset_vocabulary: false
 盜賊的煙玉	dk;mc zz;br de;bu yj;ht yu;wd
 盜蹠	dk;mc vi;zu
 盜鏈	dk;mc lm;jl
-盟約的彼方	mg;mm yt;su de;bu bi;xp fh;wd
+盟約的彼方	mg;mm yt;su de;bu bi;xp fh;dg
 盟約者	mg;mm yt;su ve;ol
 盟軍	mg;mm jp;bi
 盟軍兵營	mg;mm jp;bi by;qb yy;lb
@@ -68011,7 +68011,7 @@ use_preset_vocabulary: false
 直到能再次歌唱之前都要呼喊着你	vi;uq dk;dv ng;sb zl;aa ci;dq ge;qg ih;ki vi;dd qm;qd db;ev yk;xn hu;kh hj;kx ve;yo ni;re
 直到與你成爲家人	vi;uq dk;dv yu;ba ni;re ig;gg wz;vh jw;bu rf;pd
 直到與約定永遠做朋友的女性朋友不再是朋友	vi;uq dk;dv yu;ba yt;su dy;bp ys;dd yr;zy zo;rg pg;oo yb;yu de;bu nv;aa xy;xu pg;oo yb;yu bu;ad zl;aa ui;op pg;oo yb;yu
-直到那由他的遠方	vi;uq dk;dv na;el yb;aa ta;ry de;bu yr;zy fh;wd
+直到那由他的遠方	vi;uq dk;dv na;el yb;aa ta;ry de;bu yr;zy fh;dg
 直到銀河系宇宙的盡頭	vi;uq dk;dv yn;jg he;dk xi;ps yu;by vb;by de;bu jn;mh tb;yd
 直升機	vi;uq ug;pc ji;mj
 直呼內行	vi;uq hu;kh nz;kr hh;xi
@@ -68737,7 +68737,7 @@ use_preset_vocabulary: false
 瞬間心動	up;ou jm;mo xn;dd ds;lv
 瞬間心跳	up;ou jm;mo xn;dd tc;zv
 瞬間戲劇性	up;ou jm;mo xi;gd ju;dj xy;xu
-瞬間明白界隈曲製作方法的視頻	up;ou jm;mo my;oo bl;pa jx;tj wz;ew qu;aa vi;yv zo;rv fh;wd fa;dq de;bu ui;ju pn;yb
+瞬間明白界隈曲製作方法的視頻	up;ou jm;mo my;oo bl;pa jx;tj wz;ew qu;aa vi;yv zo;rv fh;dg fa;dq de;bu ui;ju pn;yb
 瞬間爆炸	up;ou jm;mo bk;hb va;hv
 瞬間的永恆	up;ou jm;mo de;bu ys;dd hg;xa
 瞬間的閃耀	up;ou jm;mo de;bu uj;mr yk;gd
@@ -69638,7 +69638,7 @@ use_preset_vocabulary: false
 祈禱之國的莉莉艾爾	qi;uj dk;uu vi;dd go;kh de;bu li;cl li;cl ai;ci er;ay
 祈禱之歌	qi;uj dk;uu vi;dd ge;qg
 祈禱師	qi;uj dk;uu ui;vb
-祈禱的彼方	qi;uj dk;uu de;bu bi;xp fh;wd
+祈禱的彼方	qi;uj dk;uu de;bu bi;xp fh;dg
 祈禱的筆記	qi;uj dk;uu de;bu bi;vy ji;yj
 祈禱的花火詩	qi;uj dk;uu de;bu hw;ch ho;dd ui;ys
 祈禱的雙翼	qi;uj dk;uu de;bu ud;vy yi;yg
@@ -70537,8 +70537,8 @@ use_preset_vocabulary: false
 禁忌西部	jn;ul ji;xj xi;aa bu;ek
 禁斷戀愛	jn;ul dr;ja lm;xs ai;xw
 禁斷水晶	jn;ul dr;ja uv;ad jy;oo
-禁斷的偏方三八面體	jn;ul dr;ja de;bu pm;rb fh;wd sj;aa ba;pd mm;aa ti;gd
-禁斷的偏方面體	jn;ul dr;ja de;bu pm;rb fh;wd mm;aa ti;gd
+禁斷的偏方三八面體	jn;ul dr;ja de;bu pm;rb fh;dg sj;aa ba;pd mm;aa ti;gd
+禁斷的偏方面體	jn;ul dr;ja de;bu pm;rb fh;dg mm;aa ti;gd
 禁斷的果體樂園	jn;ul dr;ja de;bu go;tm ti;gd le;my yr;ky
 禁斷的異本	jn;ul dr;ja de;bu yi;tg bf;aa
 禁斷的裸體樂園	jn;ul dr;ja de;bu lo;yg ti;gd le;my yr;ky
@@ -70975,7 +70975,7 @@ use_preset_vocabulary: false
 科加斯	ke;hd jw;lk si;jq
 科塔爾汗	ke;hd ta;td er;ay hj;dg
 科塞特斯	ke;hd sl;tb te;ns si;jq
-科學一方通行	ke;hd xt;zb yi;aa fh;wd ts;zy xy;xi
+科學一方通行	ke;hd xt;zb yi;aa fh;dg ts;zy xy;xi
 科學冒險	ke;hd xt;zb mk;oo xm;eq
 科學家	ke;hd xt;zb jw;bu
 科學家類魂器	ke;hd xt;zb jw;bu lz;yl hp;gy qi;kk
@@ -70989,7 +70989,7 @@ use_preset_vocabulary: false
 科學特搜隊	ke;hd xt;zb te;ns sb;fs dv;eu
 科學狂人	ke;hd xt;zb kd;qw rf;pd
 科學猴	ke;hd xt;zb hb;qh
-科學的一方通行	ke;hd xt;zb de;bu yi;aa fh;wd ts;zy xy;xi
+科學的一方通行	ke;hd xt;zb de;bu yi;aa fh;dg ts;zy xy;xi
 科學的超電磁炮	ke;hd xt;zb de;bu ik;zv dm;yd ci;uz pk;hb
 科學警備隊	ke;hd xt;zb jy;yj bz;ry dv;eu
 科學超樂曲集	ke;hd xt;zb ik;zv yt;my qu;aa ji;vm
@@ -71027,7 +71027,7 @@ use_preset_vocabulary: false
 科斯米婭	ke;hd si;jq mi;dd ya;ny
 科斯莫古	ke;hd si;jq mo;cd gu;uk
 科斯魔	ke;hd si;jq mo;gm
-科方	ke;hd fh;wd
+科方	ke;hd fh;dg
 科曼	ke;hd mj;oy
 科林伊利亞特	ke;hd ln;mm yi;ry li;hd ya;aa te;ns
 科林麥克雷拉力賽	ke;hd ln;mm ml;lx ke;eg lz;yt la;fl li;gp sl;bb
@@ -71549,7 +71549,7 @@ use_preset_vocabulary: false
 空洞世界的前奏曲	ks;xg ds;dt ui;ca jx;tj de;bu qm;qd zb;tf qu;aa
 空洞怪物	ks;xg ds;dt gy;xu wu;nw
 空洞騎士	ks;xg ds;dt qi;mq ui;aa
-空深彼方	ks;xg uf;dm bi;xp fh;wd
+空深彼方	ks;xg uf;dm bi;xp fh;dg
 空無一物創作者	ks;xg wu;rh yi;aa wu;nw id;dc zo;rv ve;ol
 空無的念	ks;xg wu;rh de;bu nm;xj
 空爆	ks;xg bk;hb
@@ -71660,7 +71660,7 @@ use_preset_vocabulary: false
 穿衣顯瘦	ir;xy yi;dd xm;ys ub;bs
 穿越	ir;xy yt;zy
 穿越宇宙的少女	ir;xy yt;zy yu;by vb;by de;bu uk;xp nv;aa
-穿越彼方的水線	ir;xy yt;zy bi;xp fh;wd de;bu uv;ad xm;sq
+穿越彼方的水線	ir;xy yt;zy bi;xp fh;dg de;bu uv;ad xm;sq
 穿越文	ir;xy yt;zy wf;wi
 穿越時空的少女	ir;xy yt;zy ui;os ks;xg de;bu uk;xp nv;aa
 穿越暴風雨	ir;xy yt;zy bk;ou fg;ji yu;ad
@@ -71759,7 +71759,7 @@ use_preset_vocabulary: false
 窮鼠的進擊	qs;xg uu;ju de;bu jn;zv ji;fu
 竈神	zk;xm uf;uu
 竈門六太	zk;xm mf;aa lq;wb tl;dd
-竈門彼方	zk;xm mf;aa bi;xp fh;wd
+竈門彼方	zk;xm mf;aa bi;xp fh;dg
 竈門炭十郎	zk;xm mf;aa tj;uh ui;aa lh;el
 竈門炭彥	zk;xm mf;aa tj;uh yj;pi
 竈門炭治郎	zk;xm mf;aa tj;uh vi;dt lh;el
@@ -72225,7 +72225,7 @@ use_preset_vocabulary: false
 第三新東京市	di;vp sj;aa xn;jq ds;ad jy;wx ui;wj
 第三新東京市第一中學	di;vp sj;aa xn;jq ds;ad jy;wx ui;wj di;vp yi;aa vs;aa xt;zb
 第三新東京市第一中學校	di;vp sj;aa xn;jq ds;ad jy;wx ui;wj di;vp yi;aa vs;aa xt;zb xc;mj
-第三方勢力	di;vp sj;aa fh;wd ui;lv li;gp
+第三方勢力	di;vp sj;aa fh;dg ui;lv li;gp
 第三期	di;vp sj;aa qi;oq
 第三次世界大戰	di;vp sj;aa ci;dq ui;ca jx;tj da;ad vj;gd
 第三次失眠	di;vp sj;aa ci;dq ui;pf mm;om
@@ -72378,7 +72378,7 @@ use_preset_vocabulary: false
 第十期	di;vp ui;aa qi;oq
 第十章	di;vp ui;aa vh;lz
 第十賽季	di;vp ui;aa sl;bb ji;hz
-第四代東方憲助	di;vp si;aa dl;ry ds;ad fh;wd xm;bx vu;lq
+第四代東方憲助	di;vp si;aa dl;ry ds;ad fh;dg xm;bx vu;lq
 第四天災	di;vp si;aa tm;ad zl;hi
 第四天災流	di;vp si;aa tm;ad zl;hi lq;di
 第四屆創天綜合同人祭	di;vp si;aa jx;uk id;dc tm;ad zs;sz he;rk ts;kk rf;pd ji;uy
@@ -73029,7 +73029,7 @@ use_preset_vocabulary: false
 粟田口	su;mx tm;aa kb;aa
 粢愛麗絲	zi;mc ai;xw li;ll si;ss
 粢飯	zi;mc fj;uf
-粵方言	yt;pk fh;wd yj;wk
+粵方言	yt;pk fh;dg yj;wk
 粵語	yt;pk yu;yw
 精分	jy;mq ff;bd
 精子	jy;mq zi;aa
@@ -73269,7 +73269,7 @@ use_preset_vocabulary: false
 約定的夢幻島	yt;su dy;bp de;bu mg;cx hr;yg dk;nu
 約定的夢想	yt;su dy;bp de;bu mg;cx xd;xx
 約定的天空	yt;su dy;bp de;bu tm;ad ks;xg
-約定的彼方	yt;su dy;bp de;bu bi;xp fh;wd
+約定的彼方	yt;su dy;bp de;bu bi;xp fh;dg
 約定的羈絆	yt;su dy;bp de;bu ji;sm bj;sb
 約定的話語	yt;su dy;bp de;bu hw;yu yu;yw
 約定的踏青之旅	yt;su dy;bp de;bu ta;zt qy;of vi;dd lv;fp
@@ -73684,7 +73684,7 @@ use_preset_vocabulary: false
 納木維基	na;sn mu;ad wz;sv ji;tq
 納村不道	na;sn cp;mc bu;ad dk;zu
 納森	na;sn sf;ml
-納比斯汀的方舟	na;sn bi;bb si;jq ty;dd de;bu fh;wd vb;pd
+納比斯汀的方舟	na;sn bi;bb si;jq ty;dd de;bu fh;dg vb;pd
 納沙幸子	na;sn ua;du xy;tu zi;aa
 納涼型妮妙	na;sn ld;dj xy;tx ni;nn mc;nu
 納涼型歌姬亞瑟	na;sn ld;dj xy;tx ge;qg ji;ni ya;aa se;wb
@@ -75321,16 +75321,16 @@ use_preset_vocabulary: false
 緒川堇子	xu;sv ir;pa jn;ca zi;aa
 緒川慎次	xu;sv ir;pa uf;xv ci;dq
 緒彌之花	xu;sv mi;ge vi;dd hw;ch
-緒方佑奈	xu;sv fh;wd yb;ry nl;du
-緒方修	xu;sv fh;wd xq;rp
-緒方惠美	xu;sv fh;wd hv;xh mz;dy
-緒方智繪里	xu;sv fh;wd vi;ov hv;sh li;aa
-緒方理奈	xu;sv fh;wd li;wl nl;du
-緒方理珠	xu;sv fh;wd li;wl vu;wv
-緒方環奈	xu;sv fh;wd hr;wh nl;du
-緒方稔二	xu;sv fh;wd rf;hn er;aa
-緒方賢一	xu;sv fh;wd xm;by yi;aa
-緒方黛	xu;sv fh;wd dl;hd
+緒方佑奈	xu;sv fh;dg yb;ry nl;du
+緒方修	xu;sv fh;dg xq;rp
+緒方惠美	xu;sv fh;dg hv;xh mz;dy
+緒方智繪里	xu;sv fh;dg vi;ov hv;sh li;aa
+緒方理奈	xu;sv fh;dg li;wl nl;du
+緒方理珠	xu;sv fh;dg li;wl vu;wv
+緒方環奈	xu;sv fh;dg hr;wh nl;du
+緒方稔二	xu;sv fh;dg rf;hn er;aa
+緒方賢一	xu;sv fh;dg xm;by yi;aa
+緒方黛	xu;sv fh;dg dl;hd
 緒言	xu;sv yj;wk
 緘默	jm;sx mo;hq
 緘默德克薩斯	jm;sx mo;hq de;xx ke;eg sa;ci si;jq
@@ -75931,7 +75931,7 @@ use_preset_vocabulary: false
 羅百江	lo;sv bl;ab jd;dg
 羅盛	lo;sv ug;mi
 羅盤娘	lo;sv pj;mb nd;nl
-羅盤的彼方	lo;sv pj;mb de;bu bi;xp fh;wd
+羅盤的彼方	lo;sv pj;mb de;bu bi;xp fh;dg
 羅真	lo;sv vf;uj
 羅砂	lo;sv ua;uu
 羅穆路斯	lo;sv mu;hp lu;zg si;jq
@@ -76132,7 +76132,7 @@ use_preset_vocabulary: false
 美味的妖怪	mz;dy wz;kw de;bu yk;ny gy;xu
 美味的布丁	mz;dy wz;kw de;bu bu;ju dy;aa
 美味的約會	mz;dy wz;kw de;bu yt;su hv;ro
-美味麪包的製作方法	mz;dy wz;kw mm;mm bk;gs de;bu vi;yv zo;rv fh;wd fa;dq
+美味麪包的製作方法	mz;dy wz;kw mm;mm bk;gs de;bu vi;yv zo;rv fh;dg fa;dq
 美和	mz;dy he;hk
 美和瑪麗	mz;dy he;hk ma;wm li;ll
 美咲	mz;dy xc;kg
@@ -76421,7 +76421,7 @@ use_preset_vocabulary: false
 美麗的四季	mz;dy li;ll de;bu si;aa ji;hz
 美麗的夜鶯	mz;dy li;ll de;bu ye;wd yy;nb
 美麗的大地	mz;dy li;ll de;bu da;ad di;ty
-美麗的天使在遠方召喚你	mz;dy li;ll de;bu tm;ad ui;rl zl;ut yr;zy fh;wd vk;kd hr;kh ni;re
+美麗的天使在遠方召喚你	mz;dy li;ll de;bu tm;ad ui;rl zl;ut yr;zy fh;dg vk;kd hr;kh ni;re
 美麗的悲劇	mz;dy li;ll de;bu bz;xf ju;dj
 美麗的果實	mz;dy li;ll de;bu go;tm ui;bg
 美麗的流星	mz;dy li;ll de;bu lq;di xy;ou
@@ -76570,7 +76570,7 @@ use_preset_vocabulary: false
 羽扇豆	yu;xx uj;hy db;aa
 羽斯緹薩	yu;xx si;jq ti;su sa;ci
 羽斯緹薩里姿萊希馮愛因茲貝倫	yu;xx si;jq ti;su sa;ci li;aa zi;nc ll;cl xi;ib fg;dm ai;xw yn;kd zi;cy bz;ob lp;rl
-羽方由佳	yu;xx fh;wd yb;aa jw;rg
+羽方由佳	yu;xx fh;dg yb;aa jw;rg
 羽日	yu;xx ri;aa
 羽月莉音的帝國	yu;xx yt;pa li;cl yn;lo de;bu di;jb go;kh
 羽村京平	yu;xx cp;mc jy;wx py;aa
@@ -76828,7 +76828,7 @@ use_preset_vocabulary: false
 老山龍	lk;lb uj;aa ls;lg
 老崔	lk;lb cv;uv
 老師	lk;lb ui;vb
-老師溫柔的殺人方法	lk;lb ui;vb wf;dm rb;mm de;bu ua;uu rf;pd fh;wd fa;dq
+老師溫柔的殺人方法	lk;lb ui;vb wf;dm rb;mm de;bu ua;uu rf;pd fh;dg fa;dq
 老師老師	lk;lb ui;vb lk;lb ui;vb
 老師聽我說	lk;lb ui;vb ty;ex wo;pd uo;yd
 老師與二宮同學	lk;lb ui;vb yu;ba er;aa gs;bl ts;kk xt;zb
@@ -77218,7 +77218,7 @@ use_preset_vocabulary: false
 聖誕紅	ug;wk dj;yy hs;sg
 聖誕老人	ug;wk dj;yy lk;lb rf;pd
 聖誕老人來到小鎮	ug;wk dj;yy lk;lb rf;pd ll;ad dk;dv xc;ad vf;jv
-聖誕老人是何方人士	ug;wk dj;yy lk;lb rf;pd ui;op he;rk fh;wd rf;pd ui;aa
+聖誕老人是何方人士	ug;wk dj;yy lk;lb rf;pd ui;op he;rk fh;dg rf;pd ui;aa
 聖誕老人服	ug;wk dj;yy lk;lb rf;pd fu;oy
 聖誕老人等不到天亮	ug;wk dj;yy lk;lb rf;pd dg;vs bu;ad dk;dv tm;ad ld;wj
 聖誕老人進城來	ug;wk dj;yy lk;lb rf;pd jn;zv ig;ti ll;ad
@@ -77809,7 +77809,7 @@ use_preset_vocabulary: false
 脫出	to;od iu;aa
 脫出之國的愛麗絲	to;od iu;aa vi;dd go;kh de;bu ai;xw li;ll si;ss
 脫出遊戲	to;od iu;aa yb;zy xi;gd
-脫女孩子衣服的方法	to;od nv;aa hl;zh zi;aa yi;dd fu;oy de;bu fh;wd fa;dq
+脫女孩子衣服的方法	to;od nv;aa hl;zh zi;aa yi;dd fu;oy de;bu fh;dg fa;dq
 脫掉小褲褲	to;od dc;fv xc;ad ku;yk ku;yk
 脫獄	to;od yu;qq
 脫線	to;od xm;sq
@@ -78413,8 +78413,8 @@ use_preset_vocabulary: false
 與你再次相會之日	yu;ba ni;re zl;aa ci;dq xd;mo hv;ro vi;dd ri;aa
 與你失去的東西	yu;ba ni;re ui;pf qu;ts de;bu ds;ad xi;aa
 與你心相連	yu;ba ni;re xn;dd xd;mo lm;zi
-與你戀愛的戀愛方法	yu;ba ni;re lm;xs ai;xw de;bu lm;xs ai;xw fh;wd fa;dq
-與你戀愛與戀愛的方法	yu;ba ni;re lm;xs ai;xw yu;ba lm;xs ai;xw de;bu fh;wd fa;dq
+與你戀愛的戀愛方法	yu;ba ni;re lm;xs ai;xw de;bu lm;xs ai;xw fh;dg fa;dq
+與你戀愛與戀愛的方法	yu;ba ni;re lm;xs ai;xw yu;ba lm;xs ai;xw de;bu fh;dg fa;dq
 與你成詩	yu;ba ni;re ig;gg ui;ys
 與你所見之夢	yu;ba ni;re so;hj jm;oe vi;dd mg;cx
 與你收集幸福	yu;ba ni;re ub;wj ji;vm xy;tu fu;uf
@@ -78457,7 +78457,7 @@ use_preset_vocabulary: false
 與君願	yu;ba jp;ky yr;yy
 與咖啡孃的午茶時光	yu;ba ka;kj fz;kf nd;nx de;bu wu;ru ia;cm ui;os gd;ea
 與喜歡的人相似的後輩	yu;ba xi;uk hr;qv de;bu rf;pd xd;mo si;ry de;bu hb;xw bz;if
-與喫貨戀愛的唯一方法	yu;ba ii;kq ho;bh lm;xs ai;xw de;bu wz;kv yi;aa fh;wd fa;dq
+與喫貨戀愛的唯一方法	yu;ba ii;kq ho;bh lm;xs ai;xw de;bu wz;kv yi;aa fh;dg fa;dq
 與天同行的觀測者	yu;ba tm;ad ts;kk hh;xi de;bu gr;jv ce;dz ve;ol
 與天色相連	yu;ba tm;ad se;db xd;mo lm;zi
 與奈落的契約	yu;ba nl;du lo;cl de;bu qi;dd yt;su
@@ -78717,7 +78717,7 @@ use_preset_vocabulary: false
 航空站	hh;vk ks;xg vj;lv
 航空鯊	hh;vk ks;xg ua;yu
 航船讚歌	hh;vk ir;vk zj;yz ge;qg
-航跡雲的彼方	hh;vk ji;zy yp;yy de;bu bi;xp fh;wd
+航跡雲的彼方	hh;vk ji;zy yp;yy de;bu bi;xp fh;dg
 航速	hh;vk su;zu
 舶來的日之法師	bo;vb ll;ad de;bu ri;aa vi;dd fa;dq ui;vb
 船久保浩子	ir;vk jq;pd bk;rd hk;dg zi;aa
@@ -78750,7 +78750,7 @@ use_preset_vocabulary: false
 艦娘一覽	jm;vj nd;nl yi;aa lj;jl
 艦娘世界	jm;vj nd;nl ui;ca jx;tj
 艦娘乃歌	jm;vj nd;nl nl;pg ge;qg
-艦娘入手方式一覽	jm;vj nd;nl ru;pd ub;pa fh;wd ui;gy yi;aa lj;jl
+艦娘入手方式一覽	jm;vj nd;nl ru;pd ub;pa fh;dg ui;gy yi;aa lj;jl
 艦娘出擊	jm;vj nd;nl iu;aa ji;fu
 艦娘國服	jm;vj nd;nl go;kh fu;oy
 艦娘在公寓裏上任了不是嗎	jm;vj nd;nl zl;ut gs;sb yu;by li;wy uh;aa rf;rr le;aa bu;ad ui;op ma;km
@@ -79018,7 +79018,7 @@ use_preset_vocabulary: false
 艾爾夏爾雷頓	ai;ci er;ay xw;wz er;ay lz;yt dp;yt
 艾爾女神	ai;ci er;ay nv;aa uf;uu
 艾爾希	ai;ci er;ay xi;ib
-艾爾平方	ai;ci er;ay py;aa fh;wd
+艾爾平方	ai;ci er;ay py;aa fh;dg
 艾爾庫	ai;ci er;ay ku;gi
 艾爾弗	ai;ci er;ay fu;aa
 艾爾德利奇	ai;ci er;ay de;xx li;hd qi;dk
@@ -80586,7 +80586,7 @@ use_preset_vocabulary: false
 草帽	ck;cz mk;jm
 草帽一夥	ck;cz mk;jm yi;aa ho;gd
 草帽海賊團	ck;cz mk;jm hl;dm zz;br tr;kv
-草方塊娘	ck;cz fh;wd ky;tg nd;nl
+草方塊娘	ck;cz fh;dg ky;tg nd;nl
 草木皆兵	ck;cz mu;ad jx;bb by;qb
 草木語	ck;cz mu;ad yu;yw
 草榴	ck;cz lq;ml
@@ -81441,7 +81441,7 @@ use_preset_vocabulary: false
 華容道	hw;ca rs;bg dk;zu
 華小科	hw;ca xc;ad ke;hd
 華強劈瓜	hw;ca qd;gi pi;db gw;pd
-華強方特	hw;ca qd;gi fh;wd te;ns
+華強方特	hw;ca qd;gi fh;dg te;ns
 華強買瓜	hw;ca qd;gi ml;bs gw;pd
 華彩	hw;ca cl;pc
 華彩月	hw;ca cl;pc yt;pa
@@ -81818,12 +81818,12 @@ use_preset_vocabulary: false
 萌擬人化	mg;cm ni;fy rf;pd hw;rb
 萌文化	mg;cm wf;wi hw;rb
 萌新	mg;cm xn;jq
-萌新二次方	mg;cm xn;jq er;aa ci;dq fh;wd
+萌新二次方	mg;cm xn;jq er;aa ci;dq fh;dg
 萌新基本法	mg;cm xn;jq ji;tq bf;aa fa;dq
 萌旅遊	mg;cm lv;fp yb;zy
 萌日	mg;cm ri;aa
 萌日本史	mg;cm ri;aa bf;aa ui;ki
-萌東方遊戲製作組	mg;cm ds;ad fh;wd yb;zy xi;gd vi;yv zo;rv zu;sq
+萌東方遊戲製作組	mg;cm ds;ad fh;dg yb;zy xi;gd vi;yv zo;rv zu;sq
 萌死	mg;cm si;db
 萌死他卡多	mg;cm si;db ta;ry ka;ub do;xx
 萌死戳	mg;cm si;db io;gd
@@ -82566,8 +82566,8 @@ use_preset_vocabulary: false
 蒼乃美希	ch;cc nl;pg mz;dy xi;ib
 蒼乃輝	ch;cc nl;pg hv;gj
 蒼乃雲德拉歌萊茵	ch;cc nl;pg yp;yy de;xx la;fl ge;qg ll;cl yn;cy
-蒼之彼方	ch;cc vi;dd bi;xp fh;wd
-蒼之彼方的四重奏	ch;cc vi;dd bi;xp fh;wd de;bu si;aa is;pa zb;tf
+蒼之彼方	ch;cc vi;dd bi;xp fh;dg
+蒼之彼方的四重奏	ch;cc vi;dd bi;xp fh;dg de;bu si;aa is;pa zb;tf
 蒼之曜	ch;cc vi;dd yk;od
 蒼之淚	ch;cc vi;dd lz;dl
 蒼之濤	ch;cc vi;dd tk;du
@@ -82663,7 +82663,7 @@ use_preset_vocabulary: false
 蒼藍反像	ch;cc lj;cj fj;py xd;rx
 蒼藍咆哮	ch;cc lj;cj pk;kb xc;kx
 蒼藍所棲	ch;cc lj;cj so;hj qi;mq
-蒼藍東方搖籃曲	ch;cc lj;cj ds;ad fh;wd yk;ff lj;vj qu;aa
+蒼藍東方搖籃曲	ch;cc lj;cj ds;ad fh;dg yk;ff lj;vj qu;aa
 蒼藍殘響	ch;cc lj;cj cj;dj xd;yx
 蒼藍清淨之歌	ch;cc lj;cj qy;dq jy;dv vi;dd ge;qg
 蒼藍衝動	ch;cc lj;cj is;xv ds;lv
@@ -82930,7 +82930,7 @@ use_preset_vocabulary: false
 蕭薰兒	xc;cs xp;cx er;ej
 蕭迪	xc;cs di;zy
 蕭逸	xc;cs yi;zt
-蕭隆庫方	xc;cs ls;eu ku;gi fh;wd
+蕭隆庫方	xc;cs ls;eu ku;gi fh;dg
 蕭雲	xc;cs yp;yy
 蕭默歌	xc;cs mo;hq ge;qg
 蕾伊	lz;cl yi;ry
@@ -83385,7 +83385,7 @@ use_preset_vocabulary: false
 藍天汽水	lj;cj tm;ad qi;dq uv;ad
 藍天牽牛花	lj;cj tm;ad qm;ns nq;pa hw;ch
 藍天的加繆	lj;cj tm;ad de;bu jw;lk mb;sl
-藍天的製作方法	lj;cj tm;ad de;bu vi;yv zo;rv fh;wd fa;dq
+藍天的製作方法	lj;cj tm;ad de;bu vi;yv zo;rv fh;dg fa;dq
 藍天錯覺症	lj;cj tm;ad co;jx jt;jb vg;bv
 藍天飛行隊物語	lj;cj tm;ad fz;ff xy;xi dv;eu wu;nw yu;yw
 藍婷	lj;cj ty;nt
@@ -83475,7 +83475,7 @@ use_preset_vocabulary: false
 藍色天使隊	lj;cj se;db tm;ad ui;rl dv;eu
 藍色學者與戲言跟班	lj;cj se;db xt;zb ve;ol yu;ba xi;gd yj;wk gf;zg bj;dw
 藍色少年路	lj;cj se;db uk;xp nm;ra lu;zg
-藍色平方	lj;cj se;db py;aa fh;wd
+藍色平方	lj;cj se;db py;aa fh;dg
 藍色恐懼	lj;cj se;db ks;xg ju;xq
 藍色星原	lj;cj se;db xy;ou yr;ix
 藍色星原旅謠	lj;cj se;db xy;ou yr;ix lv;fp yk;yf
@@ -84478,7 +84478,7 @@ use_preset_vocabulary: false
 虹之旋律	hs;ig vi;dd xr;fp lv;xy
 虹之橋樑	hs;ig vi;dd qc;mq ld;ml
 虹之生命	hs;ig vi;dd ug;na my;re
-虹之行方	hs;ig vi;dd xy;xi fh;wd
+虹之行方	hs;ig vi;dd xy;xi fh;dg
 虹之衣	hs;ig vi;dd yi;dd
 虹之間	hs;ig vi;dd jm;mo
 虹之音	hs;ig vi;dd yn;lo
@@ -85830,8 +85830,8 @@ use_preset_vocabulary: false
 製作組通訊	vi;yv zo;rv zu;sq ts;zy xp;yu
 製冷女孩	vi;yv lg;dl nv;aa hl;zh
 製冷開始	vi;yv lg;dl kl;mk ui;nt
-製造嬰孩的方法	vi;yv zk;zg yy;nb hl;zh de;bu fh;wd fa;dq
-製造小孩的正確方法	vi;yv zk;zg xc;ad hl;zh de;bu vg;av qt;uv fh;wd fa;dq
+製造嬰孩的方法	vi;yv zk;zg yy;nb hl;zh de;bu fh;dg fa;dq
+製造小孩的正確方法	vi;yv zk;zg xc;ad hl;zh de;bu vg;av qt;uv fh;dg fa;dq
 複印者	fu;yf yn;ey ve;ol
 複寫遊戲	fu;yf xx;bh yb;zy xi;gd
 複製中心	fu;yf vi;yv vs;aa xn;dd
@@ -85851,7 +85851,7 @@ use_preset_vocabulary: false
 褐果	he;yh go;tm
 褐發	he;yh fa;du
 褐瞳	he;yh ts;ot
-褐色的彼方	he;yh se;db de;bu bi;xp fh;wd
+褐色的彼方	he;yh se;db de;bu bi;xp fh;dg
 褐色皮膚	he;yh se;db pi;ad fu;hw
 褐色肌	he;yh se;db ji;oj
 褐色肌膚	he;yh se;db ji;oj fu;hw
@@ -86014,13 +86014,13 @@ use_preset_vocabulary: false
 西攔花	xi;aa lj;fj hw;ch
 西斯	xi;aa si;jq
 西斯狄娜艾爾	xi;aa si;jq di;qh na;nn ai;ci er;ay
-西方五月雨	xi;aa fh;wd wu;aa yt;pa yu;ad
-西方再打通	xi;aa fh;wd zl;aa da;fd ts;zy
-西方幡紫龍	xi;aa fh;wd fj;jf zi;sc ls;lg
-西方海域	xi;aa fh;wd hl;dm yu;th
-西方秋霜玉	xi;aa fh;wd qq;hh ud;yx yu;wd
-西方稀翁玉	xi;aa fh;wd xi;hx wg;yg yu;wd
-西方苦瓜	xi;aa fh;wd ku;cg gw;pd
+西方五月雨	xi;aa fh;dg wu;aa yt;pa yu;ad
+西方再打通	xi;aa fh;dg zl;aa da;fd ts;zy
+西方幡紫龍	xi;aa fh;dg fj;jf zi;sc ls;lg
+西方海域	xi;aa fh;dg hl;dm yu;th
+西方秋霜玉	xi;aa fh;dg qq;hh ud;yx yu;wd
+西方稀翁玉	xi;aa fh;dg xi;hx wg;yg yu;wd
+西方苦瓜	xi;aa fh;dg ku;cg gw;pd
 西施	xi;aa ui;fy
 西施惠	xi;aa ui;fy hv;xh
 西日暮里	xi;aa ri;aa mu;om li;aa
@@ -86312,7 +86312,7 @@ use_preset_vocabulary: false
 規則怪談	gv;fj ze;db gy;xu tj;yy
 規則書	gv;fj ze;db uu;oy
 規則系統集合	gv;fj ze;db xi;ps ts;si ji;vm he;rk
-規則變體與地方規則	gv;fj ze;db bm;ws ti;gd yu;ba di;ty fh;wd gv;fj ze;db
+規則變體與地方規則	gv;fj ze;db bm;ws ti;gd yu;ba di;ty fh;dg gv;fj ze;db
 規則類怪談	gv;fj ze;db lz;yl gy;xu tj;yy
 覓光	mi;jv gd;ea
 覓得寶物之日	mi;jv de;xc bk;bb wu;nw vi;dd ri;aa
@@ -86459,7 +86459,7 @@ use_preset_vocabulary: false
 角元明日香	jc;dy yr;aw my;oo ri;aa xd;ho
 角卷棉芽	jc;dy jr;ef mm;mb ya;cy
 角卷綿芽	jc;dy jr;ef mm;sb ya;cy
-角圓方叉	jc;dy yr;ky fh;wd ia;yd
+角圓方叉	jc;dy yr;ky fh;dg ia;yd
 角姐	jc;dy jx;nq
 角宿一	jc;dy su;bb yi;aa
 角居裕也	jc;dy ju;ug yu;yg ye;gg
@@ -86599,7 +86599,7 @@ use_preset_vocabulary: false
 言靈編織的未來	yj;wk ly;wl bm;sb vi;sg de;bu wz;ex ll;ad
 訂婚是必然	dy;yd hp;nh ui;op bi;dd rj;hq
 訃告人	fu;yb gk;kn rf;pd
-計分方式	ji;yu ff;bd fh;wd ui;gy
+計分方式	ji;yu ff;bd fh;dg ui;gy
 計分規則	ji;yu ff;bd gv;fj ze;db
 計劃的一部分	ji;yu hw;dh de;bu yi;aa bu;ek ff;bd
 計劃通	ji;yu hw;dh ts;zy
@@ -86712,7 +86712,7 @@ use_preset_vocabulary: false
 記憶抹消	ji;yj yi;xy mo;fm xc;dx
 記憶消除	ji;yj yi;xy xc;dx iu;ey
 記憶的怪物	ji;yj yi;xy de;bu gy;xu wu;nw
-記憶的方舟	ji;yj yi;xy de;bu fh;wd vb;pd
+記憶的方舟	ji;yj yi;xy de;bu fh;dg vb;pd
 記憶的水槽	ji;yj yi;xy de;bu uv;ad ck;mc
 記憶的碎片	ji;yj yi;xy de;bu sv;uz pm;pa
 記憶的神子	ji;yj yi;xy de;bu uf;uu zi;aa
@@ -86886,7 +86886,7 @@ use_preset_vocabulary: false
 詩織霧人	ui;ys vi;sg wu;yw rf;pd
 詩與命運之歌	ui;ys yu;ba my;re yp;zj vi;dd ge;qg
 詩與夢	ui;ys yu;ba mg;cx
-詩與沒有他的遠方	ui;ys yu;ba mz;du yb;ou ta;ry de;bu yr;zy fh;wd
+詩與沒有他的遠方	ui;ys yu;ba mz;du yb;ou ta;ry de;bu yr;zy fh;dg
 詩芙麗	ui;ys fu;cf li;ll
 詩花	ui;ys hw;ch
 詩詩	ui;ys ui;ys
@@ -87023,7 +87023,7 @@ use_preset_vocabulary: false
 語體教	yu;yw ti;gd jc;wx
 誠二	ig;yi er;aa
 誠哥	ig;yi ge;kd
-誠哥戰鬥過的地方	ig;yi ge;kd vj;gd db;wa go;zg de;bu di;ty fh;wd
+誠哥戰鬥過的地方	ig;yi ge;kd vj;gd db;wa go;zg de;bu di;ty fh;dg
 誠哥死得早	ig;yi ge;kd si;db de;xc zk;ou
 誠哥死的早	ig;yi ge;kd si;db de;bu zk;ou
 誠妖您來怪異戶籍科	ig;yi yk;ny nn;xn ll;ad gy;xu yi;tg hu;pk ji;vx ke;hd
@@ -87074,7 +87074,7 @@ use_preset_vocabulary: false
 說謊的魔女與灰色的彩虹	uo;yd hd;yh de;bu mo;gm nv;aa yu;ba hv;hu se;db de;bu cl;pc hs;ig
 說謊者的筆記	uo;yd hd;yh ve;ol de;bu bi;vy ji;yj
 說雞不說吧文明你我他	uo;yd ji;vx bu;ad uo;yd ba;kb wf;wi my;oo ni;re wo;pd ta;ry
-誰人的遠方	uv;yv rf;pd de;bu yr;zy fh;wd
+誰人的遠方	uv;yv rf;pd de;bu yr;zy fh;dg
 誰來	uv;yv ll;ad
 誰家的雞	uv;yv jw;bu de;bu ji;vx
 誰彼	uv;yv bi;xp
@@ -87203,7 +87203,7 @@ use_preset_vocabulary: false
 請毒死我	qy;yq du;fm si;db wo;pd
 請求	qy;yq qq;ad
 請注意星期三	qy;yq vu;dv yi;xy xy;ou qi;oq sj;aa
-請注意自己的身份和說話方式	qy;yq vu;dv yi;xy zi;pa ji;ag de;bu uf;pp ff;rf he;hk uo;yd hw;yu fh;wd ui;gy
+請注意自己的身份和說話方式	qy;yq vu;dv yi;xy zi;pa ji;ag de;bu uf;pp ff;rf he;hk uo;yd hw;yu fh;dg ui;gy
 請留在我身邊	qy;yq lq;td zl;ut wo;pd uf;pp bm;zf
 請神上身	qy;yq uf;uu uh;aa uf;pp
 請等一下	qy;yq dg;vs yi;aa xw;ab
@@ -87298,7 +87298,7 @@ use_preset_vocabulary: false
 諾亞帆船	no;yr ya;aa fj;jf ir;vk
 諾亞幻想	no;yr ya;aa hr;yg xd;xx
 諾亞教派	no;yr ya;aa jc;wx pl;dp
-諾亞方舟	no;yr ya;aa fh;wd vb;pd
+諾亞方舟	no;yr ya;aa fh;dg vb;pd
 諾亞的瓶子	no;yr ya;aa de;bu py;wb zi;aa
 諾亞第三章列王新世紀篇	no;yr ya;aa di;vp sj;aa vh;lz lx;dd wh;aa xn;jq ui;ca ji;sj pm;vb
 諾伊庫洛姆	no;yr yi;ry ku;gi lo;dg mu;nm
@@ -87766,7 +87766,7 @@ use_preset_vocabulary: false
 讓偶像綻放	rh;yx ou;ry xd;rx vj;sd fh;wf
 讓偶像綻放光芒	rh;yx ou;ry xd;rx vj;sd fh;wf gd;ea mh;cw
 讓其響徹	rh;yx qi;ba xd;yx ie;xw
-讓可愛而過度謹慎的大小姐綻放笑容的方法	rh;yx ke;dk ai;xw er;aa go;zg du;gy jn;yj uf;xv de;bu da;ad xc;ad jx;nq vj;sd fh;wf xc;vy rs;bg de;bu fh;wd fa;dq
+讓可愛而過度謹慎的大小姐綻放笑容的方法	rh;yx ke;dk ai;xw er;aa go;zg du;gy jn;yj uf;xv de;bu da;ad xc;ad jx;nq vj;sd fh;wf xc;vy rs;bg de;bu fh;dg fa;dq
 讓囂張的雌小鬼明白	rh;yx xc;kk vh;gi de;bu ci;vc xc;ad gv;pd my;oo bl;pa
 讓回憶靜止	rh;yx hv;kk yi;xy jy;qv vi;aa
 讓基爾希斯坦	rh;yx ji;tq er;ay xi;ib si;jq tj;td
@@ -87795,8 +87795,8 @@ use_preset_vocabulary: false
 讓我聽到愛的歌聲吧	rh;yx wo;pd ty;ex dk;dv ai;xw de;bu ge;qg ug;eq ba;kb
 讓我聽見愛的歌聲	rh;yx wo;pd ty;ex jm;oe ai;xw de;bu ge;qg ug;eq
 讓我跪下	rh;yx wo;pd gv;zw xw;ab
-讓烏鴉啼叫的方式	rh;yx wu;ph ya;ny ti;kd jc;kj de;bu fh;wd ui;gy
-讓獨角獸長大成人的方法	rh;yx du;qu jc;dy ub;qu vh;ad da;ad ig;gg rf;pd de;bu fh;wd fa;dq
+讓烏鴉啼叫的方式	rh;yx wu;ph ya;ny ti;kd jc;kj de;bu fh;dg ui;gy
+讓獨角獸長大成人的方法	rh;yx du;qu jc;dy ub;qu vh;ad da;ad ig;gg rf;pd de;bu fh;dg fa;dq
 讓笨蛋登上舞臺吧	rh;yx bf;vb dj;ip dg;dd uh;aa wu;rf tl;uv ba;kb
 讓葉	rh;yx ye;cm
 讓這一分鐘停留	rh;yx ve;zy yi;aa ff;bd vs;jt ty;rt lq;td
@@ -89377,7 +89377,7 @@ use_preset_vocabulary: false
 超棒的男朋友	ik;zv bh;mf de;bu nj;tl pg;oo yb;yu
 超機器人生命體變形金剛	ik;zv ji;mj qi;kk rf;pd ug;na my;re ti;gd bm;ws xy;pk jn;ra gh;dg
 超機怪蟲對觀突觸蟲	ik;zv ji;mj gy;xu is;ii dv;ct gr;jv tu;xq iu;ju is;ii
-超機怪蟲方舟感質蟲	ik;zv ji;mj gy;xu is;ii fh;wd vb;pd gj;xx vi;bj is;ii
+超機怪蟲方舟感質蟲	ik;zv ji;mj gy;xu is;ii fh;dg vb;pd gj;xx vi;bj is;ii
 超機怪蟲聖言神經元蟲	ik;zv ji;mj gy;xu is;ii ug;wk yj;wk uf;uu jy;sg yr;aw is;ii
 超次元大海戰	ik;zv ci;dq yr;aw da;ad hl;dm vj;gd
 超次元學院	ik;zv ci;dq yr;aw xt;zb yr;ew
@@ -89639,7 +89639,7 @@ use_preset_vocabulary: false
 越南語版	yt;zy nj;ua yu;yw bj;pf
 越女劍	yt;zy nv;aa jm;dq
 越峯	yt;zy fg;uf
-越彼方	yt;zy bi;xp fh;wd
+越彼方	yt;zy bi;xp fh;dg
 越後屋浩介	yt;zy hb;xw wu;uv hk;dg jx;ra
 越後市子	yt;zy hb;xw ui;wj zi;aa
 越後莉拉	yt;zy hb;xw li;cl la;fl
@@ -89707,7 +89707,7 @@ use_preset_vocabulary: false
 趙懷真	vk;zx hy;xh vf;uj
 趙成晨	vk;zx ig;gg if;oi
 趙敏	vk;zx mn;wm
-趙方旭	vk;zx fh;wd xu;oj
+趙方旭	vk;zx fh;dg xu;oj
 趙日天	vk;zx ri;aa tm;ad
 趙昂	vk;zx ah;oe
 趙有勁	vk;zx yb;ou jn;lg
@@ -89836,7 +89836,7 @@ use_preset_vocabulary: false
 路上小心	lu;zg uh;aa xc;ad xn;dd
 路人	lu;zg rf;pd
 路人女主	lu;zg rf;pd nv;aa vu;dw
-路人女主的養成方法	lu;zg rf;pd nv;aa vu;dw de;bu yh;yl ig;gg fh;wd fa;dq
+路人女主的養成方法	lu;zg rf;pd nv;aa vu;dw de;bu yh;yl ig;gg fh;dg fa;dq
 路人甲	lu;zg rf;pd jw;aa
 路人男主	lu;zg rf;pd nj;tl vu;dw
 路人的我在你房間裏做的事班裏沒人知道	lu;zg rf;pd de;bu wo;pd zl;ut ni;re fh;hf jm;mo li;wy zo;rg de;bu ui;aa bj;dw li;wy mz;du rf;pd vi;ku dk;zu
@@ -90129,7 +90129,7 @@ use_preset_vocabulary: false
 軍工廠	jp;bi gs;aa ih;gi
 軍師	jp;bi ui;vb
 軍師什麼的不幹啦	jp;bi ui;vb uf;ru me;my de;bu bu;ad gj;ug la;kl
-軍方	jp;bi fh;wd
+軍方	jp;bi fh;dg
 軍服	jp;bi fu;oy
 軍服公主	jp;bi fu;oy gs;sb vu;dw
 軍械薄荷	jp;bi xx;mj bo;cc he;ch
@@ -90479,7 +90479,7 @@ use_preset_vocabulary: false
 辛西婭瑪格麗特	xn;lu xi;aa ya;ny ma;wm ge;mg li;ll te;ns
 辛評	xn;lu py;yp
 辛諾克	xn;lu no;yr ke;eg
-辛辣方程式	xn;lu la;xu fh;wd ig;hi ui;gy
+辛辣方程式	xn;lu la;xu fh;dg ig;hi ui;gy
 辛迪	xn;lu di;zy
 辛迪沐恩	xn;lu di;zy mu;dm en;xy
 辛達菲利普	xn;lu da;zy fz;cf li;hd pu;ob
@@ -90580,14 +90580,14 @@ use_preset_vocabulary: false
 近松孝丞	jn;zj ss;mg xc;zl ig;la
 近江八幡城	jn;zj jd;dg ba;pd fj;jf ig;ti
 近江小小路	jn;zj jd;dg xc;ad xc;ad lu;zg
-近江彼方	jn;zj jd;dg bi;xp fh;wd
+近江彼方	jn;zj jd;dg bi;xp fh;dg
 近江知永	jn;zj jd;dg vi;ku ys;dd
 近江聯合	jn;zj jd;dg lm;ea he;rk
 近江遙	jn;zj jd;dg yk;zf
 近海小型艦艇	jn;zj hl;dm xc;ad xy;tx jm;vj ty;vt
 近海與內河艦艇	jn;zj hl;dm yu;ba nz;kr he;dk jm;vj ty;vt
 近界	jn;zj jx;tj
-近畿方言	jn;zj ji;tg fh;wd yj;wk
+近畿方言	jn;zj ji;tg fh;dg yj;wk
 近藤亞紗子	jn;zj tg;ct ya;aa ua;su zi;aa
 近藤佳奈子	jn;zj tg;ct jw;rg nl;du zi;aa
 近藤勳	jn;zj tg;ct xp;lh
@@ -90771,7 +90771,7 @@ use_preset_vocabulary: false
 迴響	hv;zh xd;yx
 迴響的愛之歌	hv;zh xd;yx de;bu ai;xw vi;dd ge;qg
 迴響的話語	hv;zh xd;yx de;bu hw;yu yu;yw
-迴響着愛之名的地方	hv;zh xd;yx ve;yo ai;xw vi;dd my;xk de;bu di;ty fh;wd
+迴響着愛之名的地方	hv;zh xd;yx ve;yo ai;xw vi;dd my;xk de;bu di;ty fh;dg
 迷一瞬間	mi;zm yi;aa up;ou jm;mo
 迷之凸起	mi;zm vi;dd tu;aa qi;zj
 迷之突起	mi;zm vi;dd tu;xq qi;zj
@@ -90820,7 +90820,7 @@ use_preset_vocabulary: false
 迷失	mi;zm ui;pf
 迷失之牙	mi;zm ui;pf vi;dd ya;ap
 迷失勇者傳	mi;zm ui;pf ys;ly ve;ol ir;rv
-迷失方向的小綠	mi;zm ui;pf fh;wd xd;pk de;bu xc;ad lv;sl
+迷失方向的小綠	mi;zm ui;pf fh;dg xd;pk de;bu xc;ad lv;sl
 迷失未來	mi;zm ui;pf wz;ex ll;ad
 迷失樂園	mi;zm ui;pf le;my yr;ky
 迷失的世界	mi;zm ui;pf de;bu ui;ca jx;tj
@@ -91041,7 +91041,7 @@ use_preset_vocabulary: false
 逃離心靈廢墟	tk;zv li;vl xn;dd ly;wl fz;gf xu;tx
 逃離怨靈神社	tk;zv li;vl yr;xe ly;wl uf;uu ue;ut
 逃離恐怖島	tk;zv li;vl ks;xg bu;xb dk;nu
-逃離方塊	tk;zv li;vl fh;wd ky;tg
+逃離方塊	tk;zv li;vl fh;dg ky;tg
 逃離昔日	tk;zv li;vl xi;co ri;aa
 逃離無聊	tk;zv li;vl wu;rh lc;em
 逃離虛擬世界	tk;zv li;vl xu;hy ni;fy ui;ca jx;tj
@@ -91292,7 +91292,7 @@ use_preset_vocabulary: false
 這是一道送命題	ve;zy ui;op yi;aa dk;zu ss;zg my;re ti;uy
 這是人乾的事嗎	ve;zy ui;op rf;pd gj;uq de;bu ui;aa ma;km
 這是什麼	ve;zy ui;op uf;ru me;my
-這是什麼地方	ve;zy ui;op uf;ru me;my di;ty fh;wd
+這是什麼地方	ve;zy ui;op uf;ru me;my di;ty fh;dg
 這是何等的失態	ve;zy ui;op he;rk dg;vs de;bu ui;pf tl;xn
 這是何等的靈壓啊	ve;zy ui;op he;rk dg;vs de;bu ly;wl ya;ty aa;ka
 這是便宜糖	ve;zy ui;op pm;rg yi;bq th;mt
@@ -91349,7 +91349,7 @@ use_preset_vocabulary: false
 這腿我能玩一年	ve;zy tv;ot wo;pd ng;sb wj;wy yi;aa nm;ra
 這裏	ve;zy li;wy
 這裏一個老實人	ve;zy li;wy yi;aa ge;rg lk;lb ui;bg rf;pd
-這裏不是你該死去的地方	ve;zy li;wy bu;ad ui;op ni;re gl;yh si;db qu;ts de;bu di;ty fh;wd
+這裏不是你該死去的地方	ve;zy li;wy bu;ad ui;op ni;re gl;yh si;db qu;ts de;bu di;ty fh;dg
 這裏並不存在正義	ve;zy li;wy by;qy bu;ad cp;uz zl;ut vg;av yi;yw
 這裏喜歡	ve;zy li;wy xi;uk hr;qv
 這裏好像有壽命論的氣息啊	ve;zy li;wy hk;nz xd;rx yb;ou ub;uc my;re lp;yl de;bu qi;qm xi;xz aa;ka
@@ -91400,7 +91400,7 @@ use_preset_vocabulary: false
 通往明天的門	ts;zy wh;xv my;oo tm;ad de;bu mf;aa
 通往星遺物的鑰匙	ts;zy wh;xv xy;ou yi;zg wu;nw de;bu yk;jc ui;bu
 通往財寶的祕道	ts;zy wh;xv cl;bc bk;bb de;bu mi;ub dk;zu
-通往開始的地方	ts;zy wh;xv kl;mk ui;nt de;bu di;ty fh;wd
+通往開始的地方	ts;zy wh;xv kl;mk ui;nt de;bu di;ty fh;dg
 通心粉鉛筆	ts;zy xn;dd ff;mf qm;jk bi;vy
 通感紀元	ts;zy gj;xx ji;sj yr;aw
 通明燈火	ts;zy my;oo dg;hd ho;dd
@@ -91577,7 +91577,7 @@ use_preset_vocabulary: false
 連綴起星星	lm;zi vv;su qi;zj xy;ou xy;ou
 連綿的雨水	lm;zi mm;sb de;bu yu;ad uv;ad
 連線	lm;zi xm;sq
-連線方法	lm;zi xm;sq fh;wd fa;dq
+連線方法	lm;zi xm;sq fh;dg fa;dq
 連緣	lm;zi yr;st
 連緣咖啡	lm;zi yr;st ka;kj fz;kf
 連緣天影戰記	lm;zi yr;st tm;ad yy;pj vj;gd ji;yj
@@ -91629,7 +91629,7 @@ use_preset_vocabulary: false
 週刊虛擬歌手中文排行榜	vb;zv kj;dg xu;hy ni;fy ge;qg ub;pa vs;aa wf;wi pl;ff hh;xi bh;mp
 週刊虛擬歌手中文曲排行榜	vb;zv kj;dg xu;hy ni;fy ge;qg ub;pa vs;aa wf;wi qu;aa pl;ff hh;xi bh;mp
 週年慶類魂器	vb;zv nm;ra qy;gw lz;yl hp;gy qi;kk
-週日南方公園	vb;zv ri;aa nj;ua fh;wd gs;sb yr;ky
+週日南方公園	vb;zv ri;aa nj;ua fh;dg gs;sb yr;ky
 週日暫停	vb;zv ri;aa zj;ov ty;rt
 週日版報紙殭屍	vb;zv ri;aa bj;pf bk;ex vi;su jd;dj ui;us
 週日特刊殭屍	vb;zv ri;aa te;ns kj;dg jd;dj ui;us
@@ -91802,7 +91802,7 @@ use_preset_vocabulary: false
 遊戲王卡片	yb;zy xi;gd wh;aa ka;ub pm;pa
 遊戲王卡牌	yb;zy xi;gd wh;aa ka;ub pl;pb
 遊戲王卡組	yb;zy xi;gd wh;aa ka;ub zu;sq
-遊戲王官方卡片遊戲決鬥怪獸	yb;zy xi;gd wh;aa gr;bg fh;wd ka;ub pm;pa yb;zy xi;gd jt;dd db;wa gy;xu ub;qu
+遊戲王官方卡片遊戲決鬥怪獸	yb;zy xi;gd wh;aa gr;bg fh;dg ka;ub pm;pa yb;zy xi;gd jt;dd db;wa gy;xu ub;qu
 遊戲王怪獸龍鬥骰	yb;zy xi;gd wh;aa gy;xu ub;qu ls;lg db;wa tb;gu
 遊戲王角色	yb;zy xi;gd wh;aa jt;dy se;db
 遊戲玩家	yb;zy xi;gd wj;wy jw;bu
@@ -91935,7 +91935,7 @@ use_preset_vocabulary: false
 遍佈罌粟的回家路	bm;zb bu;rb yy;fb su;mx de;bu hv;kk jw;bu lu;zg
 遍佈罌粟的回家路上	bm;zb bu;rb yy;fb su;mx de;bu hv;kk jw;bu lu;zg uh;aa
 過勞死	go;zg lk;lb si;db
-過去上下牀的方式弱爆了	go;zg qu;ts uh;aa xw;ab id;pm de;bu fh;wd ui;gy ro;gd bk;hb le;aa
+過去上下牀的方式弱爆了	go;zg qu;ts uh;aa xw;ab id;pm de;bu fh;dg ui;gy ro;gd bk;hb le;aa
 過去的影像	go;zg qu;ts de;bu yy;pj xd;rx
 過去的殘像	go;zg qu;ts de;bu cj;dj xd;rx
 過呼吸	go;zg hu;kh xi;kj
@@ -91982,7 +91982,7 @@ use_preset_vocabulary: false
 道井悠	dk;zu jy;aa yb;xw
 道具	dk;zu ju;ba
 道具圖鑑	dk;zu ju;ba tu;kh jm;jj
-道具屋經營妙方	dk;zu ju;ba wu;uv jy;sg yy;lb mc;nu fh;wd
+道具屋經營妙方	dk;zu ju;ba wu;uv jy;sg yy;lb mc;nu fh;dg
 道具收集線	dk;zu ju;ba ub;wj ji;vm xm;sq
 道具總彙	dk;zu ju;ba zs;sc hv;jg
 道別的早晨就用約定之花點綴吧	dk;zu bx;dd de;bu zk;ou if;oi jq;yj ys;kf yt;su dy;bp vi;dd hw;ch dm;hv vv;su ba;kb
@@ -92029,7 +92029,7 @@ use_preset_vocabulary: false
 道路切割機	dk;zu lu;zg qx;dq ge;dh ji;mj
 道路千萬條	dk;zu lu;zg qm;pa wj;cy tc;rt
 道路千萬條安全第一條行車不規範親人兩行淚	dk;zu lu;zg qm;pa wj;cy tc;rt an;bn qr;rw di;vp yi;aa tc;rt xy;xi ie;aa bu;ad gv;fj fj;ve qn;jq rf;pd ld;ar xy;xi lz;dl
-道路的前方	dk;zu lu;zg de;bu qm;qd fh;wd
+道路的前方	dk;zu lu;zg de;bu qm;qd fh;dg
 達人	da;zy rf;pd
 達人殭屍	da;zy rf;pd jd;dj ui;us
 達伊	da;zy yi;ry
@@ -92132,7 +92132,7 @@ use_preset_vocabulary: false
 達魯伊	da;zy lu;yo yi;ry
 達默	da;zy mo;hq
 違和感	wz;zw he;hk gj;xx
-遙之彼方的接發球	yk;zf vi;dd bi;xp fh;wd de;bu jx;fq fa;du qq;wq
+遙之彼方的接發球	yk;zf vi;dd bi;xp fh;dg de;bu jx;fq fa;du qq;wq
 遙仰凰華	yk;zf yh;re hd;jh hw;ca
 遙名真帆	yk;zf my;xk vf;uj fj;jf
 遙弗雷澤	yk;zf fu;aa lz;yt ze;dx
@@ -92148,7 +92148,7 @@ use_preset_vocabulary: false
 遙遠	yk;zf yr;zy
 遙遠之月	yk;zf yr;zy vi;dd yt;pa
 遙遠之雨	yk;zf yr;zy vi;dd yu;ad
-遙遠彼方	yk;zf yr;zy bi;xp fh;wd
+遙遠彼方	yk;zf yr;zy bi;xp fh;dg
 遙遠時空	yk;zf yr;zy ui;os ks;xg
 遙遠時空中	yk;zf yr;zy ui;os ks;xg vs;aa
 遙遠未來	yk;zf yr;zy wz;ex ll;ad
@@ -92157,7 +92157,7 @@ use_preset_vocabulary: false
 遙遠的你	yk;zf yr;zy de;bu ni;re
 遙遠的吶喊	yk;zf yr;zy de;bu na;kn hj;kx
 遙遠的夢	yk;zf yr;zy de;bu mg;cx
-遙遠的彼方	yk;zf yr;zy de;bu bi;xp fh;wd
+遙遠的彼方	yk;zf yr;zy de;bu bi;xp fh;dg
 遙遠的故鄉	yk;zf yr;zy de;bu gu;wg xd;el
 遙遠的時空中	yk;zf yr;zy de;bu ui;os ks;xg vs;aa
 遙遠的未來	yk;zf yr;zy de;bu wz;ex ll;ad
@@ -92165,7 +92165,7 @@ use_preset_vocabulary: false
 遙遠的相遇	yk;zf yr;zy de;bu xd;mo yu;zy
 遙遠的藍天	yk;zf yr;zy de;bu lj;cj tm;ad
 遙遠的贈禮	yk;zf yr;zy de;bu zg;bc li;ud
-遙遠的遠方	yk;zf yr;zy de;bu yr;zy fh;wd
+遙遠的遠方	yk;zf yr;zy de;bu yr;zy fh;dg
 遙遠的青空	yk;zf yr;zy de;bu qy;of ks;xg
 遙遠的音樂	yk;zf yr;zy de;bu yn;lo yt;my
 遙遠的黃金鄉	yk;zf yr;zy de;bu hd;cb jn;ra xd;el
@@ -92218,13 +92218,13 @@ use_preset_vocabulary: false
 遠征選拔戰	yr;zy vg;xv xr;zx ba;fb vj;gd
 遠心力	yr;zy xn;dd li;gp
 遠房親戚	yr;zy fh;hf qn;jq qi;gx
-遠方	yr;zy fh;wd
-遠方傳來風笛	yr;zy fh;wd ir;rv ll;ad fg;ji di;vy
-遠方有星辰	yr;zy fh;wd yb;ou xy;ou if;iy
-遠方的搖籃曲	yr;zy fh;wd de;bu yk;ff lj;vj qu;aa
-遠方的氣息	yr;zy fh;wd de;bu qi;qm xi;xz
-遠方的街道	yr;zy fh;wd de;bu jx;xg dk;zu
-遠方的詩	yr;zy fh;wd de;bu ui;ys
+遠方	yr;zy fh;dg
+遠方傳來風笛	yr;zy fh;dg ir;rv ll;ad fg;ji di;vy
+遠方有星辰	yr;zy fh;dg yb;ou xy;ou if;iy
+遠方的搖籃曲	yr;zy fh;dg de;bu yk;ff lj;vj qu;aa
+遠方的氣息	yr;zy fh;dg de;bu qi;qm xi;xz
+遠方的街道	yr;zy fh;dg de;bu jx;xg dk;zu
+遠方的詩	yr;zy fh;dg de;bu ui;ys
 遠旅	yr;zy lv;fp
 遠旅休憩中的邂逅	yr;zy lv;fp xq;rm qi;xz vs;aa de;bu xx;zj hb;zh
 遠月學園	yr;zy yt;pa xt;zb yr;ky
@@ -92274,7 +92274,7 @@ use_preset_vocabulary: false
 遠野志貴	yr;zy ye;ly vi;xu gv;bg
 遠野想世木	yr;zy ye;ly xd;xx ui;ca mu;ad
 遠野戀	yr;zy ye;ly lm;xs
-遠野方助	yr;zy ye;ly fh;wd vu;lq
+遠野方助	yr;zy ye;ly fh;dg vu;lq
 遠野晶	yr;zy ye;ly jy;oo
 遠野梵	yr;zy ye;ly fj;mf
 遠野秋葉	yr;zy ye;ly qq;hh ye;cm
@@ -93241,7 +93241,7 @@ use_preset_vocabulary: false
 重要的事物	vs;pa yk;xn de;bu ui;aa wu;nw
 重要的人	vs;pa yk;xn de;bu rf;pd
 重要的朋友	vs;pa yk;xn de;bu pg;oo yb;yu
-重要的製作方法	vs;pa yk;xn de;bu vi;yv zo;rv fh;wd fa;dq
+重要的製作方法	vs;pa yk;xn de;bu vi;yv zo;rv fh;dg fa;dq
 重要的話語	vs;pa yk;xn de;bu hw;yu yu;yw
 重要的話說三遍	vs;pa yk;xn de;bu hw;yu uo;yd sj;aa bm;zb
 重要設定	vs;pa yk;xn ue;yu dy;bp
@@ -93352,7 +93352,7 @@ use_preset_vocabulary: false
 野怪	ye;ly gy;xu
 野戶真晝	ye;ly hu;pk vf;uj vb;yd
 野戶真陽	ye;ly hu;pk vf;uj yh;ey
-野方美紗緒	ye;ly fh;wd mz;dy ua;su xu;sv
+野方美紗緒	ye;ly fh;dg mz;dy ua;su xu;sv
 野春菊終末論	ye;ly ip;of ju;cj vs;sd mo;ad lp;yl
 野本螢	ye;ly bf;aa yy;ib
 野村和也	ye;ly cp;mc he;hk ye;gg
@@ -93782,7 +93782,7 @@ use_preset_vocabulary: false
 金色的悲劇	jn;ra se;db de;bu bz;xf ju;dj
 金色的琴絃	jn;ra se;db de;bu qn;wj xm;sx
 金色的聖誕夜復活霜雪	jn;ra se;db de;bu ug;wk dj;yy ye;wd fu;xf ho;du ud;yx xt;yx
-金色的配方	jn;ra se;db de;bu pz;yj fh;wd
+金色的配方	jn;ra se;db de;bu pz;yj fh;dg
 金色的魔象	jn;ra se;db de;bu mo;gm xd;du
 金色馬賽克	jn;ra se;db ma;ah sl;bb ke;eg
 金色鳶尾花	jn;ra se;db yr;ny wz;um hw;ch
@@ -93894,7 +93894,7 @@ use_preset_vocabulary: false
 針原翼	vf;ju yr;ix yi;yg
 針女	vf;ju nv;aa
 針妙丸	vf;ju mc;nu wj;jd
-針對渴望死亡病症的處方藥	vf;ju dv;ct ke;dh wh;wo si;db wh;da by;bb vg;bv de;bu iu;hi fh;wd yk;cl
+針對渴望死亡病症的處方藥	vf;ju dv;ct ke;dh wh;wo si;db wh;da by;bb vg;bv de;bu iu;hi fh;dg yk;cl
 針巢直市	vf;ju ik;ig vi;uq ui;wj
 針式牆體探測儀	vf;ju ui;gy qd;ph ti;gd tj;fm ce;dz yi;ry
 針目縫	vf;ju mu;aa fg;sf
@@ -95393,8 +95393,8 @@ use_preset_vocabulary: false
 閃光的印記	uj;mr gd;ea de;bu yn;ey ji;yj
 閃光的哈薩維	uj;mr gd;ea de;bu ha;kh sa;ci wz;sv
 閃光的夜襲	uj;mr gd;ea de;bu ye;wd xi;yl
-閃光的彼方	uj;mr gd;ea de;bu bi;xp fh;wd
-閃光的硬幣所指的方向	uj;mr gd;ea de;bu yy;ug bi;jb so;hj vi;fv de;bu fh;wd xd;pk
+閃光的彼方	uj;mr gd;ea de;bu bi;xp fh;dg
+閃光的硬幣所指的方向	uj;mr gd;ea de;bu yy;ug bi;jb so;hj vi;fv de;bu fh;dg xd;pk
 閃光的花結	uj;mr gd;ea de;bu hw;ch jx;sj
 閃光的開始	uj;mr gd;ea de;bu kl;mk ui;nt
 閃光舞	uj;mr gd;ea wu;rf
@@ -95438,7 +95438,7 @@ use_preset_vocabulary: false
 閃耀未來	uj;mr yk;gd wz;ex ll;ad
 閃耀淚光化爲繁星	uj;mr yk;gd lz;dl gd;ea hw;rb wz;vh fj;sm xy;ou
 閃耀爐心	uj;mr yk;gd lu;hl xn;dd
-閃耀的偏方三八面體	uj;mr yk;gd de;bu pm;rb fh;wd sj;aa ba;pd mm;aa ti;gd
+閃耀的偏方三八面體	uj;mr yk;gd de;bu pm;rb fh;dg sj;aa ba;pd mm;aa ti;gd
 閃耀的光芒	uj;mr yk;gd de;bu gd;ea mh;cw
 閃耀的星星	uj;mr yk;gd de;bu xy;ou xy;ou
 閃耀的海邊	uj;mr yk;gd de;bu hl;dm bm;zf
@@ -95544,7 +95544,7 @@ use_preset_vocabulary: false
 開局一把刀裝備全靠撿	kl;mk ju;uk yi;aa ba;fb dk;gp vd;yv bz;ry qr;rw kk;fg jm;fq
 開局一條狗	kl;mk ju;uk yi;aa tc;rt gb;qj
 開局一條鯤	kl;mk ju;uk yi;aa tc;rt kp;yk
-開幕方程式大獎賽	kl;mk mu;jm fh;wd ig;hi ui;gy da;ad jd;qj sl;bb
+開幕方程式大獎賽	kl;mk mu;jm fh;dg ig;hi ui;gy da;ad jd;qj sl;bb
 開幕雷擊	kl;mk mu;jm lz;yt ji;fu
 開往宇宙返程列車	kl;mk wh;xv yu;by vb;by fj;zf ig;hi lx;dd ie;aa
 開心二人組	kl;mk xn;dd er;aa rf;pd zu;sq
@@ -95555,7 +95555,7 @@ use_preset_vocabulary: false
 開心寶貝之開心星星球	kl;mk xn;dd bk;bb bz;ob vi;dd kl;mk xn;dd xy;ou xy;ou qq;wq
 開心寶貝之開心超人	kl;mk xn;dd bk;bb bz;ob vi;dd kl;mk xn;dd ik;zv rf;pd
 開心往前飛	kl;mk xn;dd wh;xv qm;qd fz;ff
-開心方程式	kl;mk xn;dd fh;wd ig;hi ui;gy
+開心方程式	kl;mk xn;dd fh;dg ig;hi ui;gy
 開心日記	kl;mk xn;dd ri;aa ji;yj
 開心果	kl;mk xn;dd go;tm
 開心樹朋友	kl;mk xn;dd uu;mc pg;oo yb;yu
@@ -95743,7 +95743,7 @@ use_preset_vocabulary: false
 關之原瑛	gr;ma vi;dd yr;ix yy;wy
 關亞里亞	gr;ma ya;aa li;aa ya;aa
 關係	gr;ma xi;rx
-關係大於等於方程式	gr;ma xi;rx da;ad yu;fd dg;vs yu;fd fh;wd ig;hi ui;gy
+關係大於等於方程式	gr;ma xi;rx da;ad yu;fd dg;vs yu;fd fh;dg ig;hi ui;gy
 關俊彥	gr;ma jp;rj yj;pi
 關內瑪麗亞太郎	gr;ma nz;kr ma;wm li;ll ya;aa tl;dd lh;el
 關公刀	gr;ma gs;sb dk;gp
@@ -96302,7 +96302,7 @@ use_preset_vocabulary: false
 阿斯蘭薩拉	aa;ek si;jq lj;cj sa;ci la;fl
 阿斯醬	aa;ek si;jq jd;yj
 阿斯頓小真	aa;ek si;jq dp;yt xc;ad vf;uj
-阿方	aa;ek fh;wd
+阿方	aa;ek fh;dg
 阿明阿諾德	aa;ek my;oo aa;ek no;yr de;xx
 阿普薩拉斯三世	aa;ek pu;ob sa;ci la;fl si;jq sj;aa ui;ca
 阿曇磯良	aa;ek tj;oy ji;uj ld;dg
@@ -96443,7 +96443,7 @@ use_preset_vocabulary: false
 阿爾斯的巨獸	aa;ek er;ay si;jq de;bu ju;kk ub;qu
 阿爾斯蘭	aa;ek er;ay si;jq lj;cj
 阿爾斯露西芬督特里希	aa;ek er;ay si;jq lu;yl xi;aa ff;cf du;ou te;ns li;aa xi;ib
-阿爾方球	aa;ek er;ay fh;wd qq;wq
+阿爾方球	aa;ek er;ay fh;dg qq;wq
 阿爾普	aa;ek er;ay pu;ob
 阿爾比恩	aa;ek er;ay bi;bb en;xy
 阿爾法	aa;ek er;ay fa;dq
@@ -97380,7 +97380,7 @@ use_preset_vocabulary: false
 隨身聽	sv;es uf;pp ty;ex
 隨風旅鳥	sv;es fg;ji lv;fp nc;ph
 隨風旅鳥卡組	sv;es fg;ji lv;fp nc;ph ka;ub zu;sq
-隨風的方向	sv;es fg;ji de;bu fh;wd xd;pk
+隨風的方向	sv;es fg;ji de;bu fh;dg xd;pk
 隨風翼	sv;es fg;ji yi;yg
 隨風而行	sv;es fg;ji er;aa xy;xi
 隨風舞月影蘭	sv;es fg;ji wu;rf yt;pa yy;pj lj;cj
@@ -97911,7 +97911,7 @@ use_preset_vocabulary: false
 離人愁	li;vl rf;pd ib;xq
 離兮	li;vl xi;bk
 離別之人們的華爾茲	li;vl bx;dd vi;dd rf;pd mf;rm de;bu hw;ca er;ay zi;cy
-離別之景的彼方	li;vl bx;dd vi;dd jy;oj de;bu bi;xp fh;wd
+離別之景的彼方	li;vl bx;dd vi;dd jy;oj de;bu bi;xp fh;dg
 離別之橋	li;vl bx;dd vi;dd qc;mq
 離別淚	li;vl bx;dd lz;dl
 離別的去向	li;vl bx;dd de;bu qu;ts xd;pk
@@ -98539,7 +98539,7 @@ use_preset_vocabulary: false
 零的執行者	ly;yl de;bu vi;wx xy;xi ve;ol
 零的日常	ly;yl de;bu ri;aa ih;jk
 零的足跡	ly;yl de;bu zu;kv ji;zy
-零的零次方	ly;yl de;bu ly;yl ci;dq fh;wd
+零的零次方	ly;yl de;bu ly;yl ci;dq fh;dg
 零碎的拼圖	ly;yl sv;uz de;bu pn;fb tu;kh
 零秒之依	ly;yl mc;hu vi;dd yi;ry
 零織十六夜	ly;yl vi;sg ui;aa lq;wb ye;wd
@@ -98955,7 +98955,7 @@ use_preset_vocabulary: false
 電氣治療	dm;yd qi;qm vi;dt lc;bl
 電氣看守	dm;yd qi;qm kj;ou ub;bc
 電氣看守者	dm;yd qi;qm kj;ou ub;bc ve;ol
-電氣立方體	dm;yd qi;qm li;da fh;wd ti;gd
+電氣立方體	dm;yd qi;qm li;da fh;dg ti;gd
 電氣羊	dm;yd qi;qm yh;da
 電氣美拉	dm;yd qi;qm mz;dy la;fl
 電氣鑰匙	dm;yd qi;qm yk;jc ui;bu
@@ -99702,7 +99702,7 @@ use_preset_vocabulary: false
 青之嵐	qy;of vi;dd lj;uf
 青之戀	qy;of vi;dd lm;xs
 青之文學	qy;of vi;dd wf;wi xt;zb
-青之此方	qy;of vi;dd ci;vb fh;wd
+青之此方	qy;of vi;dd ci;vb fh;dg
 青之花	qy;of vi;dd hw;ch
 青之蘆葦	qy;of vi;dd lu;cl wz;cw
 青之驅魔師	qy;of vi;dd qu;mq mo;gm ui;vb
@@ -99817,7 +99817,7 @@ use_preset_vocabulary: false
 青春綜合症	qy;of ip;of zs;sz he;rk vg;bv
 青春線	qy;of ip;of xm;sq
 青春罩杯	qy;of ip;of vk;sv bz;mb
-青春與西方的天空	qy;of ip;of yu;ba xi;aa fh;wd de;bu tm;ad ks;xg
+青春與西方的天空	qy;of ip;of yu;ba xi;aa fh;dg de;bu tm;ad ks;xg
 青春色的含羞草	qy;of ip;of se;db de;bu hj;rk xq;yi ck;cz
 青春色的銀荊	qy;of ip;of se;db de;bu yn;jg jy;cx
 青春變形記	qy;of ip;of bm;ws xy;pk ji;yj
@@ -99970,7 +99970,7 @@ use_preset_vocabulary: false
 青色交響	qy;of se;db jc;li xd;yx
 青色冰之城	qy;of se;db by;du vi;dd ig;ti
 青色天馬	qy;of se;db tm;ad ma;ah
-青色樂章夢想的彼方	qy;of se;db yt;my vh;lz mg;cx xd;xx de;bu bi;xp fh;wd
+青色樂章夢想的彼方	qy;of se;db yt;my vh;lz mg;cx xd;xx de;bu bi;xp fh;dg
 青色燈	qy;of se;db dg;hd
 青色眼的巫女	qy;of se;db yj;og de;bu wu;gc nv;aa
 青色眼睛的威光	qy;of se;db yj;og jy;oq de;bu wz;gn gd;ea
@@ -100057,7 +100057,7 @@ use_preset_vocabulary: false
 青龍偃月刀	qy;of ls;lg yj;rn yt;pa dk;gp
 青龍戰鬥核心艦	qy;of ls;lg vj;gd db;wa he;mh xn;dd jm;vj
 靖康之變	jy;lq kh;gl vi;dd bm;ws
-靛藍乘方	dm;qd lj;cj ig;pb fh;wd
+靛藍乘方	dm;qd lj;cj ig;pb fh;dg
 靜候曙光	jy;qv hb;ru uu;ou gd;ea
 靜凜	jy;qv ln;db
 靜名雷姆御折木	jy;qv my;xk lz;yt mu;nm yu;xx ve;fj mu;ad
@@ -100254,7 +100254,7 @@ use_preset_vocabulary: false
 鞍馬玄十郎	an;ga ma;ah xr;wy ui;aa lh;el
 鞍馬禰音	an;ga ma;ah mi;ue yn;lo
 鞏世風	gs;gg ui;ca fg;ji
-鞏大方	gs;gg da;ad fh;wd
+鞏大方	gs;gg da;ad fh;dg
 鞘蕊花	qc;gx rv;cr hw;ch
 鞠原夏生	ju;gj yr;ix xw;wz ug;na
 鞠婧禕	ju;gj jy;nq yi;uw
@@ -100400,7 +100400,7 @@ use_preset_vocabulary: false
 音樂少女	yn;lo yt;my uk;xp nv;aa
 音樂少女手遊	yn;lo yt;my uk;xp nv;aa ub;pa yb;zy
 音樂工廠	yn;lo yt;my gs;aa ih;gi
-音樂方塊	yn;lo yt;my fh;wd ky;tg
+音樂方塊	yn;lo yt;my fh;dg ky;tg
 音樂時間	yn;lo yt;my ui;os jm;mo
 音樂會	yn;lo yt;my hv;ro
 音樂梗	yn;lo yt;my gg;mg
@@ -100455,7 +100455,7 @@ use_preset_vocabulary: false
 音羽香	yn;lo yu;xx xd;ho
 音聲作品	yn;lo ug;eq zo;rv pn;kk
 音色	yn;lo se;db
-音色的彼方	yn;lo se;db de;bu bi;xp fh;wd
+音色的彼方	yn;lo se;db de;bu bi;xp fh;dg
 音色迷人的戀歌	yn;lo se;db mi;zm rf;pd de;bu lm;xs ge;qg
 音街鰻	yn;lo jx;xg mj;ym
 音譯假名	yn;lo yi;yx jw;rj my;xk
@@ -100559,7 +100559,7 @@ use_preset_vocabulary: false
 須彌	xu;py mi;ge
 須彌地區	xu;py mi;ge di;ty qu;kp
 須彌教令院	xu;py mi;ge jc;wx ly;rs yr;ew
-須方直	xu;py fh;wd vi;uq
+須方直	xu;py fh;dg vi;uq
 須王環	xu;py wh;aa hr;wh
 須玖莉	xu;py jq;wj li;cl
 須理出未來	xu;py li;wl iu;aa wz;ex ll;ad
@@ -100733,7 +100733,7 @@ use_preset_vocabulary: false
 願望之花	yr;yy wh;wo vi;dd hw;ch
 願望化作光	yr;yy wh;wo hw;rb zo;rv gd;ea
 願望實現	yr;yy wh;wo ui;bg xm;wj
-願望實現的地方	yr;yy wh;wo ui;bg xm;wj de;bu di;ty fh;wd
+願望實現的地方	yr;yy wh;wo ui;bg xm;wj de;bu di;ty fh;dg
 願望幽靈	yr;yy wh;wo yb;uy ly;wl
 願望水	yr;yy wh;wo uv;ad
 願望的形式	yr;yy wh;wo de;bu xy;pk ui;gy
@@ -100881,7 +100881,7 @@ use_preset_vocabulary: false
 風待草	fg;ji dl;xs ck;cz
 風息	fg;ji xi;xz
 風情客棧的公交車	fg;ji qy;xq ke;bg vj;mj de;bu gs;sb jc;li ie;aa
-風所到達的地方	fg;ji so;hj dk;dv da;zy de;bu di;ty fh;wd
+風所到達的地方	fg;ji so;hj dk;dv da;zy de;bu di;ty fh;dg
 風扇	fg;ji uj;hy
 風拂花	fg;ji fu;ff hw;ch
 風振	fg;ji vf;fi
@@ -100947,7 +100947,7 @@ use_preset_vocabulary: false
 風甜甜	fg;ji tm;ug tm;ug
 風生水起	fg;ji ug;na uv;ad qi;zj
 風町陽歌	fg;ji ty;td yh;ey ge;qg
-風的前方	fg;ji de;bu qm;qd fh;wd
+風的前方	fg;ji de;bu qm;qd fh;dg
 風的去向	fg;ji de;bu qu;ts xd;pk
 風的旋律	fg;ji de;bu xr;fp lv;xy
 風的練習曲	fg;ji de;bu lm;sj xi;by qu;aa
@@ -101742,7 +101742,7 @@ use_preset_vocabulary: false
 馬元義	ma;ah yr;aw yi;yw
 馬克	ma;ah ke;eg
 馬克吐溫	ma;ah ke;eg tu;kt wf;dm
-馬克士威方程組	ma;ah ke;eg ui;aa wz;gn fh;wd ig;hi zu;sq
+馬克士威方程組	ma;ah ke;eg ui;aa wz;gn fh;dg ig;hi zu;sq
 馬克思	ma;ah ke;eg si;xt
 馬克思主義哲學	ma;ah ke;eg si;xt vu;dw yi;yw ve;kv xt;zb
 馬克思佩恩	ma;ah ke;eg si;xt pz;rb en;xy
@@ -102012,8 +102012,8 @@ use_preset_vocabulary: false
 馮嵐	fg;dm lj;uf
 馮志明	fg;dm vi;xu my;oo
 馮提莫	fg;dm ti;fu mo;cd
-馮方	fg;dm fh;wd
-馮方女	fg;dm fh;wd nv;aa
+馮方	fg;dm fh;dg
+馮方女	fg;dm fh;dg nv;aa
 馮曜	fg;dm yk;od
 馮森	fg;dm sf;ml
 馮熙	fg;dm xi;hs
@@ -102529,8 +102529,8 @@ use_preset_vocabulary: false
 高昂的蘭斯洛特	gk;wk ah;oe de;bu lj;cj si;jq lo;dg te;ns
 高晗	gk;wk hj;oh
 高普尼克	gk;wk pu;ob ni;ub ke;eg
-高智能方程式	gk;wk vi;ov ng;sb fh;wd ig;hi ui;gy
-高智能方程式賽車	gk;wk vi;ov ng;sb fh;wd ig;hi ui;gy sl;bb ie;aa
+高智能方程式	gk;wk vi;ov ng;sb fh;dg ig;hi ui;gy
+高智能方程式賽車	gk;wk vi;ov ng;sb fh;dg ig;hi ui;gy sl;bb ie;aa
 高月	gk;wk yt;pa
 高木	gk;wk mu;ad
 高木俊	gk;wk mu;ad jp;rj
@@ -103007,8 +103007,8 @@ use_preset_vocabulary: false
 鬼接	gv;pd jx;fq
 鬼敲月下門	gv;pd qc;pg yt;pa xw;ab mf;aa
 鬼斬	gv;pd vj;ji
-鬼方佳世子	gv;pd fh;wd jw;rg ui;ca zi;aa
-鬼方佳代子	gv;pd fh;wd jw;rg dl;ry zi;aa
+鬼方佳世子	gv;pd fh;dg jw;rg ui;ca zi;aa
+鬼方佳代子	gv;pd fh;dg jw;rg dl;ry zi;aa
 鬼月	gv;pd yt;pa
 鬼束千穗	gv;pd uu;ad qm;pa sv;hh
 鬼柳京介	gv;pd lq;mm jy;wx jx;ra
@@ -103449,12 +103449,12 @@ use_preset_vocabulary: false
 魔救共振擊	mo;gm jq;wq gs;cb vf;fi ji;fu
 魔救卡組	mo;gm jq;wq ka;ub zu;sq
 魔斯拉娘	mo;gm si;jq la;fl nd;nl
-魔方	mo;gm fh;wd
-魔方世界	mo;gm fh;wd ui;ca jx;tj
-魔方大廈	mo;gm fh;wd da;ad ua;gx
-魔方工作室羣	mo;gm fh;wd gs;aa zo;rv ui;bv qp;yj
-魔方的奧祕	mo;gm fh;wd de;bu ao;db mi;ub
-魔方軍用化	mo;gm fh;wd jp;bi ys;kf hw;rb
+魔方	mo;gm fh;dg
+魔方世界	mo;gm fh;dg ui;ca jx;tj
+魔方大廈	mo;gm fh;dg da;ad ua;gx
+魔方工作室羣	mo;gm fh;dg gs;aa zo;rv ui;bv qp;yj
+魔方的奧祕	mo;gm fh;dg de;bu ao;db mi;ub
+魔方軍用化	mo;gm fh;dg jp;bi ys;kf hw;rb
 魔族	mo;gm zu;fu
 魔族之鏈	mo;gm zu;fu vi;dd lm;jl
 魔族的咖喱	mo;gm zu;fu de;bu ga;kj li;kl
@@ -104179,7 +104179,7 @@ use_preset_vocabulary: false
 鳳凰社	fg;na hd;jh ue;ut
 鳳凰神的羽毛	fg;na hd;jh uf;uu de;bu yu;xx mk;pg
 鳳凰級避銃	fg;na hd;jh ji;sj bi;zb is;ji
-鳳凰院凶真	fg;na hd;jh yr;ew xs;ki vf;uj
+鳳凰院凶真	fg;na hd;jh yr;ew xs;ik vf;uj
 鳳凰院千夏	fg;na hd;jh yr;ew qm;pa xw;wz
 鳳千早	fg;na qm;pa zk;ou
 鳳咲夜	fg;na xc;kg ye;wd
@@ -104702,7 +104702,7 @@ use_preset_vocabulary: false
 麥克斯維斯塔潘	ml;lx ke;eg si;jq wz;sv si;jq ta;td pj;df
 麥克斯韋女妖	ml;lx ke;eg si;jq wz;aa nv;aa yk;ny
 麥克斯韋妖	ml;lx ke;eg si;jq wz;aa yk;ny
-麥克斯韋方程組	ml;lx ke;eg si;jq wz;aa fh;wd ig;hi zu;sq
+麥克斯韋方程組	ml;lx ke;eg si;jq wz;aa fh;dg ig;hi zu;sq
 麥克斯韋的惡魔	ml;lx ke;eg si;jq wz;aa de;bu ee;xy mo;gm
 麥克斯馮克里格	ml;lx ke;eg si;jq fg;dm ke;eg li;aa ge;mg
 麥克爾娘	ml;lx ke;eg er;ay nd;nl
@@ -105772,7 +105772,7 @@ use_preset_vocabulary: false
 黑髮妖狐	hz;ha fa;ib yk;ny hu;qg
 黑鬍子汀奇	hz;ha hu;ih zi;aa ty;dd qi;dk
 黑鬚參差	hz;ha xu;ix cf;sp ci;yg
-黑鬚彼方	hz;ha xu;ix bi;xp fh;wd
+黑鬚彼方	hz;ha xu;ix bi;xp fh;dg
 黑鬚淳	hz;ha xu;ix ip;dx
 黑鬚茱香	hz;ha xu;ix vu;cv xd;ho
 黑鬚阿洛瑪	hz;ha xu;ix aa;ek lo;dg ma;wm
@@ -106764,7 +106764,7 @@ use_preset_vocabulary: false
 此地的天空	ci;vb di;ty de;bu tm;ad ks;xg
 霜刃冰牙龍	ud;yx rf;dd by;du ya;ap ls;lg
 奇隆	qi;dk ls;eu
-大陸北方網友	da;ad lu;et bz;ag fh;wd wh;sw yb;yu
+大陸北方網友	da;ad lu;et bz;ag fh;dg wh;sw yb;yu
 深宮曲	uf;dm gs;bl qu;aa
 等級測定	dg;vs ji;sj ce;dz dy;bp
 時光膠囊	ui;os gd;ea jc;ol nh;ay
@@ -106853,7 +106853,7 @@ use_preset_vocabulary: false
 重力索引	vs;pa li;gp so;sb yn;ga
 終會抵達那片蔚藍	vs;sd hv;ro di;fd da;zy na;el pm;pa wz;cw lj;cj
 羊羹	yh;da gg;ym
-四次方動畫	si;aa ci;dq fh;wd ds;lv hw;ya
+四次方動畫	si;aa ci;dq fh;dg ds;lv hw;ya
 在風中飛舞的花	zl;ut fg;ji vs;aa fz;ff wu;rf de;bu hw;ch
 查斯維克圖曼	ia;md si;jq wz;sv ke;eg tu;kh mj;oy
 小薩	xc;ad sa;ci
@@ -106944,7 +106944,7 @@ use_preset_vocabulary: false
 腰無骨	yk;oy wu;rh gu;go
 關於我轉生變成獸人這檔事	gr;ma yu;fd wo;pd vr;iv ug;na bm;ws ig;gg ub;qu rf;pd ve;zy dh;md ui;aa
 鋸齒牙怪文書	ju;jj ii;vk ya;ap gy;xu wf;wi uu;oy
-開始的地方	kl;mk ui;nt de;bu di;ty fh;wd
+開始的地方	kl;mk ui;nt de;bu di;ty fh;dg
 攬星	lj;fl xy;ou
 紅爐	hs;sg lu;hl
 摔角鷹人	uy;fl jc;dy yy;nv rf;pd
@@ -107111,7 +107111,7 @@ use_preset_vocabulary: false
 二十四節氣	er;aa ui;aa si;aa jx;vj qi;qm
 完美小姐她又沒猜到結局	wj;by mz;dy xc;ad jx;nq ta;ny yb;vd mz;du cl;qq dk;dv jx;sj ju;uk
 月夢千年	yt;pa mg;cx qm;pa nm;ra
-矢方美紀	ui;rd fh;wd mz;dy ji;sj
+矢方美紀	ui;rd fh;dg mz;dy ji;sj
 妮莎娜薇琳斯	ni;nn ua;cu na;nn wz;cw ln;wl si;jq
 廖鐵頭	lc;gl tx;jg tb;yd
 萪比	ke;ck bi;bb
@@ -107177,7 +107177,7 @@ use_preset_vocabulary: false
 電擊蜈蚣	dm;yd ji;fu wu;iw gs;ig
 水屬性的魔法師	uv;ad uu;uu xy;xu de;bu mo;gm fa;dq ui;vb
 夜半子太郎	ye;wd bj;bf zi;aa tl;dd lh;el
-衝方丁	is;xv fh;wd dy;aa
+衝方丁	is;xv fh;dg dy;aa
 山田卓	uj;aa tm;aa vo;uo
 七詩無銘	qi;ag ui;ys wu;rh my;jm
 達魯菲亞霏希奈露	da;zy lu;yo fz;cf ya;aa fz;yf xi;ib nl;du lu;yl
@@ -107224,7 +107224,7 @@ use_preset_vocabulary: false
 貝利亞爾	bz;ob li;hd ya;aa er;ay
 阿思翠婭	aa;ek si;xt cv;yz ya;ny
 妖蘭	yk;ny lj;cj
-彼方之光	bi;xp fh;wd vi;dd gd;ea
+彼方之光	bi;xp fh;dg vi;dd gd;ea
 德連	de;xx lm;zi
 兵之律法	by;qb vi;dd lv;xy fa;dq
 風神大運動會	fg;ji uf;uu da;ad yp;zj ds;lv hv;ro
@@ -107584,7 +107584,7 @@ use_preset_vocabulary: false
 高端玩家	gk;wk dr;le wj;wy jw;bu
 霧切美陽	wu;yw qx;dq mz;dy yh;ey
 音樂博物館	yn;lo yt;my bo;uc wu;nw gr;ug
-未來在軌跡之吻的前方	wz;ex ll;ad zl;ut gv;ij ji;zy vi;dd wf;kw de;bu qm;qd fh;wd
+未來在軌跡之吻的前方	wz;ex ll;ad zl;ut gv;ij ji;zy vi;dd wf;kw de;bu qm;qd fh;dg
 未來有你	wz;ex ll;ad yb;ou ni;re
 頭目	tb;yd mu;aa
 在原守人	zl;ut yr;ix ub;bc rf;pd
@@ -108017,7 +108017,7 @@ use_preset_vocabulary: false
 囚於冰中	qq;kr yu;fd by;du vs;aa
 洱剪林	er;de jm;dq ln;mm
 小偷	xc;ad tb;ry
-閩方言	mn;mi fh;wd yj;wk
+閩方言	mn;mi fh;dg yj;wk
 邁克爾阿克洛	ml;zw ke;eg er;ay aa;ek ke;eg lo;dg
 死芒	si;db mh;cw
 舌純	ue;kq ip;st
@@ -108082,7 +108082,7 @@ use_preset_vocabulary: false
 汐蕾	xi;dx lz;cl
 伊理戶由仁	yi;ry li;wl hu;pk yb;aa rf;re
 章魚燒	vh;lz yu;dh uk;hy
-星之彼方	xy;ou vi;dd bi;xp fh;wd
+星之彼方	xy;ou vi;dd bi;xp fh;dg
 劇場短篇	ju;dj ih;ty dr;ud pm;vb
 冠軍	gr;bc jp;bi
 卡呂冬之子	ka;ub lv;kk ds;wd vi;dd zi;aa
@@ -108579,7 +108579,7 @@ use_preset_vocabulary: false
 取景框中的你	qu;ey jy;oj kd;mk vs;aa de;bu ni;re
 莫伊絲特	mo;cd yi;ry si;ss te;ns
 波紋法	bo;dp wf;sw fa;dq
-愛的兔次方	ai;xw de;bu tu;dd ci;dq fh;wd
+愛的兔次方	ai;xw de;bu tu;dd ci;dq fh;dg
 無明	wu;rh my;oo
 津叔	jn;dy uu;yx
 林愛流	ln;mm ai;xw lq;di
@@ -108881,7 +108881,7 @@ use_preset_vocabulary: false
 伊利亞彼得羅夫	yi;ry li;hd ya;aa bi;xp de;xc lo;sv fu;ad
 春藤佳奈	ip;of tg;ct jw;rg nl;du
 決定以自家獨棟建築爲目標當傭兵自由過活	jt;dd dy;bp yi;rd zi;pa jw;bu du;qu ds;md jm;zy vu;vm wz;vh mu;aa bc;mp dh;tk ys;ry by;qb zi;pa yb;aa go;zg ho;du
-遊四方	yb;zy si;aa fh;wd
+遊四方	yb;zy si;aa fh;dg
 雪之女王與冰之城	xt;yx vi;dd nv;aa wh;aa yu;ba by;du vi;dd ig;ti
 行至海岸盡頭	xy;xi vi;tv hl;dm an;ug jn;mh tb;yd
 阿科	aa;ek ke;hd
@@ -108974,7 +108974,7 @@ use_preset_vocabulary: false
 櫻小路茜	yy;my xc;ad lu;zg qm;cx
 斉藤朱夏	qi;we tg;ct vu;pw xw;wz
 侵蝕之劍	qn;ry ui;ui vi;dd jm;dq
-東方心之解束	ds;ad fh;wd xn;dd vi;dd jx;jn uu;ad
+東方心之解束	ds;ad fh;dg xn;dd vi;dd jx;jn uu;ad
 乙己壬庚	yi;aa ji;ag rf;pu gg;gr
 悠閒旅途時光	yb;xw xm;mo lv;fp tu;zy ui;os gd;ea
 女獵手	nv;aa lx;ql ub;pa
@@ -109215,7 +109215,7 @@ use_preset_vocabulary: false
 好比下雨之類	hk;nz bi;bb xw;ab yu;ad vi;dd lz;yl
 綠寶石水花	lv;sl bk;bb ui;kp uv;ad hw;ch
 朱鑠	vu;pw uo;jl
-中國南方航空娘	vs;aa go;kh nj;ua fh;wd hh;vk ks;xg nd;nl
+中國南方航空娘	vs;aa go;kh nj;ua fh;dg hh;vk ks;xg nd;nl
 再聲	zl;aa ug;eq
 空之箱	ks;xg vi;dd xd;vx
 美環花子	mz;dy hr;wh hw;ch zi;aa
@@ -110059,7 +110059,7 @@ use_preset_vocabulary: false
 莉艾拉瑪爾塞莉絲	li;cl ai;ci la;fl ma;wm er;ay sl;tb li;cl si;ss
 淵田久子	yr;da tm;aa jq;pd zi;aa
 我與你結爲夫妻之前	wo;pd yu;ba ni;re jx;sj wz;vh fu;ad qi;na vi;dd qm;qd
-方淳意	fh;wd ip;dx yi;xy
+方淳意	fh;dg ip;dx yi;xy
 黑江百合子	hz;ha jd;dg bl;ab he;rk zi;aa
 超限疾馳	ik;zv xm;eg ji;bu ii;my
 玫詩緹	mz;ww ui;ys ti;su
@@ -110423,7 +110423,7 @@ use_preset_vocabulary: false
 泡沫旋律	pk;db mo;dm xr;fp lv;xy
 超級量子機神王	ik;zv ji;sj ld;ol zi;aa ji;mj uf;uu wh;aa
 渡來明日香	du;dd ll;ad my;oo ri;aa xd;ho
-南方少兒	nj;ua fh;wd uk;xp er;ej
+南方少兒	nj;ua fh;dg uk;xp er;ej
 新美利堅合衆國	xn;jq mz;dy li;hd jm;ty he;rk vs;xd go;kh
 爲夢而戰	wz;vh mg;cx er;aa vj;gd
 歐倩琪	ou;qq qm;rq qi;wq
@@ -110850,7 +110850,7 @@ use_preset_vocabulary: false
 森風子	sf;ml fg;ji zi;aa
 特雷賽	te;ns lz;yt sl;bb
 革命途中	ge;ca my;re tu;zy vs;aa
-近江彼方的母親	jn;zj jd;dg bi;xp fh;wd de;bu mu;vd qn;jq
+近江彼方的母親	jn;zj jd;dg bi;xp fh;dg de;bu mu;vd qn;jq
 回龍馭	hv;kk ls;lg yu;my
 君街空星	jp;ky jx;xg ks;xg xy;ou
 勇者處刑	ys;ly ve;ol iu;hi xy;dk
@@ -110873,7 +110873,7 @@ use_preset_vocabulary: false
 江口夏實	jd;dg kb;aa xw;wz ui;bg
 夏之棲居處	xw;wz vi;dd qi;mq ju;ug iu;hi
 夏夢禾	xw;wz mg;cx he;pd
-同人逼死官方	ts;kk rf;pd bi;zf si;db gr;bg fh;wd
+同人逼死官方	ts;kk rf;pd bi;zf si;db gr;bg fh;dg
 絕狼	jt;sb lh;ql
 斷手	dr;ja ub;pa
 獵鷹電競	lx;ql yy;nv dm;yd jy;jj
@@ -111027,7 +111027,7 @@ use_preset_vocabulary: false
 心血來潮的浪漫	xn;dd xt;pa ll;ad ik;di de;bu lh;dl mj;dm
 岸名茜	an;ug my;xk qm;cx
 望着夏草想念你	wh;wo ve;yo xw;wz ck;cz xd;xx nm;xj ni;re
-土方紅枝	tu;aa fh;wd hs;sg vi;mv
+土方紅枝	tu;aa fh;dg hs;sg vi;mv
 無可言喻	wu;rh ke;dk yj;wk yu;ky
 鬼式溫羅	gv;pd ui;gy wf;dm lo;sv
 異次元的故事	yi;tg ci;dq yr;aw de;bu gu;wg ui;aa
@@ -111196,7 +111196,7 @@ use_preset_vocabulary: false
 萌糸莉雅	mg;cm mi;ad li;cl ya;vy
 冷荼	lg;dl tu;cy
 凪間夢未	vi;jv jm;mo mg;cx wz;ex
-激情的彼方	ji;dj qy;xq de;bu bi;xp fh;wd
+激情的彼方	ji;dj qy;xq de;bu bi;xp fh;dg
 校園音樂會	xc;mj yr;ky yn;lo yt;my hv;ro
 帝國非常規模式單位	di;jb go;kh fz;aa ih;jk gv;fj mo;mm ui;gy dj;kd wz;rl
 文學	wf;wi xt;zb
@@ -111261,7 +111261,7 @@ use_preset_vocabulary: false
 假若存在無曉的永夜	jw;rj ro;cy cp;uz zl;ut wu;rh xc;oy de;bu ys;dd ye;wd
 堀北俊希	ku;tq bz;ag jp;rj xi;ib
 虛擬時空	xu;hy ni;fy ui;os ks;xg
-方便的陪跑友	fh;wd bm;rg de;bu pz;ek pk;zb yb;yu
+方便的陪跑友	fh;dg bm;rg de;bu pz;ek pk;zb yb;yu
 戀愛乃混沌之奴隸也	lm;xs ai;xw nl;pg hp;dk dp;dt vi;dd nu;ny li;lu ye;gg
 巨人族的新娘	ju;kk rf;pd zu;fu de;bu xn;jq nd;nl
 感情信號	gj;xx qy;xq xn;ry hk;hh
@@ -111842,7 +111842,7 @@ use_preset_vocabulary: false
 涼風夏日的約定	ld;dj fg;ji xw;wz ri;aa de;bu yt;su dy;bp
 爆上戰隊	bk;hb uh;aa vj;gd dv;eu
 日曜讚歌	ri;aa yk;od zj;yz ge;qg
-東方錦上京	ds;ad fh;wd jn;jb uh;aa jy;wx
+東方錦上京	ds;ad fh;dg jn;jb uh;aa jy;wx
 賀陽燐羽	he;bj yh;ey ln;hl yu;xx
 記憶縫線	ji;yj yi;xy fg;sf xm;sq
 篠倉	xc;vt ch;rk
@@ -111967,7 +111967,7 @@ use_preset_vocabulary: false
 奴隸之劍	nu;ny li;lu vi;dd jm;dq
 瑪麗穆尼亞	ma;wm li;ll mu;hp ni;ub ya;aa
 九日	jq;py ri;aa
-方淵	fh;wd yr;da
+方淵	fh;dg yr;da
 羽田鷹志	yu;xx tm;aa yy;nv vi;xu
 星希羽	xy;ou xi;ib yu;xx
 愛在萊茵河	ai;xw zl;ut ll;cl yn;cy he;dk
@@ -112742,7 +112742,7 @@ use_preset_vocabulary: false
 極寒國的璃塔	ji;mj hj;bd go;kh de;bu li;wl ta;td
 修伯特	xq;rp bo;rb te;ns
 劉旺	lq;dj wh;ow
-阿方索	aa;ek fh;wd so;sb
+阿方索	aa;ek fh;dg so;sb
 書呆子	uu;oy dl;km zi;aa
 婕德優菲欣迪	jx;nj de;xx yb;rw fz;cf xn;qj di;zy
 瘋狂讚歌	fg;bf kd;qw zj;yz ge;qg
@@ -112863,7 +112863,7 @@ use_preset_vocabulary: false
 花園瑛美	hw;ch yr;ky yy;wy mz;dy
 新木場緋色	xn;jq mu;ad ih;ty fz;sf se;db
 不死鳥總監	bu;ad si;db nc;ph zs;sc jm;mv
-在沖繩喜歡上的女孩方言講得太過令人困擾	zl;ut is;dv ug;sm xi;uk hr;qv uh;aa de;bu nv;aa hl;zh fh;wd yj;wk jd;yg de;xc tl;dd go;zg ly;rs rf;pd kp;km rk;fy
+在沖繩喜歡上的女孩方言講得太過令人困擾	zl;ut is;dv ug;sm xi;uk hr;qv uh;aa de;bu nv;aa hl;zh fh;dg yj;wk jd;yg de;xc tl;dd go;zg ly;rs rf;pd kp;km rk;fy
 回憶的億千萬	hv;kk yi;xy de;bu yi;ry qm;pa wj;cy
 漪漣依舊	yi;dq lm;dl yi;ry jq;cj
 言語宛如你的脈搏	yj;wk yu;yw wj;be ru;nk ni;re de;bu ml;op bo;fc
@@ -113436,7 +113436,7 @@ use_preset_vocabulary: false
 逃出這座監獄	tk;zv iu;aa ve;zy zo;gz jm;mv yu;qq
 星辰祕會	xy;ou if;iy mi;ub hv;ro
 達磨羯摩	da;zy mo;um jx;yh mo;um
-方鶴	fh;wd he;nv
+方鶴	fh;dg he;nv
 百合園聖婭	bl;ab he;rk yr;ky ug;wk ya;ny
 飛蘭	fz;ff lj;cj
 雷耀揚	lz;yt yk;gd yh;fy
@@ -113623,7 +113623,7 @@ use_preset_vocabulary: false
 雙影奇境	ud;vy yy;pj qi;dk jy;tj
 心靈治癒咖啡館	xn;dd ly;wl vi;dt yu;by ka;kj fz;kf gr;ug
 我的青少年機器人時代	wo;pd de;bu qy;of uk;xp nm;ra ji;mj qi;kk rf;pd ui;os dl;ry
-筆跡的彼方	bi;vy ji;zy de;bu bi;xp fh;wd
+筆跡的彼方	bi;vy ji;zy de;bu bi;xp fh;dg
 小桃芙	xc;ad tk;mv fu;cf
 小老師	xc;ad lk;lb ui;vb
 明月塵	my;oo yt;pa if;tl
@@ -113923,7 +113923,7 @@ use_preset_vocabulary: false
 少女樂隊的吶喊	uk;xp nv;aa yt;my dv;eu de;bu na;kn hj;kx
 紅藍編年史	hs;sg lj;cj bm;sb nm;ra ui;ki
 春男兒	ip;of nj;tl er;ej
-方程式賽車	fh;wd ig;hi ui;gy sl;bb ie;aa
+方程式賽車	fh;dg ig;hi ui;gy sl;bb ie;aa
 小程序版曲目	xc;ad ig;hi xu;gy bj;pf qu;aa mu;aa
 斯托馬克公司	si;jq to;fq ma;ah ke;eg gs;sb si;gk
 珂萊塔	ke;wk ll;cl ta;td
@@ -114005,7 +114005,7 @@ use_preset_vocabulary: false
 星涼	xy;ou ld;dj
 陵本凪	ly;el bf;aa vi;jv
 奶龍	nl;nn ls;lg
-約定的地方	yt;su dy;bp de;bu di;ty fh;wd
+約定的地方	yt;su dy;bp de;bu di;ty fh;dg
 淘氣仙星	tk;dt qi;qm xm;ru xy;ou
 鶴見中尉	he;nv jm;oe vs;aa wz;cu
 在違法的邊緣試探	zl;ut wz;zw fa;dq de;bu bm;zf yr;st ui;yu tj;fm
@@ -114181,7 +114181,7 @@ use_preset_vocabulary: false
 此刻	ci;vb ke;dh
 海獺	hl;dm ta;ql
 丁瑤	dy;aa yk;wf
-彼方之歌	bi;xp fh;wd vi;dd ge;qg
+彼方之歌	bi;xp fh;dg vi;dd ge;qg
 飛雷神	fz;ff lz;yt uf;uu
 孔丘	ks;zg qq;pa
 叛逆之星	pj;fb ni;zn vi;dd xy;ou
@@ -114342,7 +114342,7 @@ use_preset_vocabulary: false
 柏青廢人之路	bo;mb qy;of fz;gf rf;pd vi;dd lu;zg
 貝老師	bz;ob lk;lb ui;vb
 行星閃耀之夜	xy;xi xy;ou uj;mr yk;gd vi;dd ye;wd
-東方亂亂流	ds;ad fh;wd lr;gy lr;gy lq;di
+東方亂亂流	ds;ad fh;dg lr;gy lr;gy lq;di
 沉醉刺激	if;dj zv;yz ci;dc ji;dj
 柳婒	lq;mm tj;ny
 宮野芹	gs;bl ye;ly qn;cj
@@ -114520,7 +114520,7 @@ use_preset_vocabulary: false
 飛哥與小佛	fz;ff ge;kd yu;ba xc;ad fu;rf
 驅魔修女	qu;mq mo;gm xq;rp nv;aa
 給逝者的搖籃曲	gz;sh ui;zv ve;ol de;bu yk;ff lj;vj qu;aa
-阿爾方殺球	aa;ek er;ay fh;wd ua;uu qq;wq
+阿爾方殺球	aa;ek er;ay fh;dg ua;uu qq;wq
 香月先生的戀愛時刻	xd;ho yt;pa xm;ne ug;na de;bu lm;xs ai;xw ui;os ke;dh
 泰坦修會	tl;uf tj;td xq;rp hv;ro
 小鳩常悟朗	xc;ad jq;nj ih;jk wu;xw lh;ol
@@ -114558,7 +114558,7 @@ use_preset_vocabulary: false
 拜託啦	bl;uf to;yq la;kl
 喫鼠餅的小虎	ii;kq uu;ju by;ub de;bu xc;ad hu;hj
 這不是我的鄰居	ve;zy bu;ad ui;op wo;pd de;bu ln;el ju;ug
-官方延伸	gr;bg fh;wd yj;zv uf;ru
+官方延伸	gr;bg fh;dg yj;zv uf;ru
 雖然沒能堅持住	sv;vs rj;hq mz;du ng;sb jm;ty ii;fs vu;rv
 溫暖	wf;dm nr;oy
 超超超計算機世紀	ik;zv ik;zv ik;zv ji;yu sr;vc ji;mj ui;ca ji;sj
@@ -114659,7 +114659,7 @@ use_preset_vocabulary: false
 戀人手中四葉草	lm;xs rf;pd ub;pa vs;aa si;aa ye;cm ck;cz
 封陽君	fg;cg yh;ey jp;ky
 蘇蘭特	su;ch lj;cj te;ns
-終結的方式	vs;sd jx;sj de;bu fh;wd ui;gy
+終結的方式	vs;sd jx;sj de;bu fh;dg ui;gy
 戴蒙	dl;gg mg;cm
 王冬	wh;aa ds;wd
 深夜重拳	uf;dm ye;wd vs;pa qr;uf
@@ -115154,7 +115154,7 @@ use_preset_vocabulary: false
 李堯	li;mz yk;tw
 終極軍團	vs;sd ji;mj jp;bi tr;kv
 亞洲動漫節	ya;aa vb;dv ds;lv mj;dm jx;vj
-構想彼方	gb;mg xd;xx bi;xp fh;wd
+構想彼方	gb;mg xd;xx bi;xp fh;dg
 來來	ll;ad ll;ad
 花戰爭	hw;ch vj;gd vg;va
 海倫布朗	hl;dm lp;rl bu;ju lh;ol
@@ -115500,14 +115500,14 @@ use_preset_vocabulary: false
 滴答貝兒	di;dd da;vh bz;ob er;ej
 螢火仲夏夜	yy;ib ho;dd vs;rv xw;wz ye;wd
 康穗	kh;gl sv;hh
-透明的彼方	tb;zx my;oo de;bu bi;xp fh;wd
+透明的彼方	tb;zx my;oo de;bu bi;xp fh;dg
 海老名正孝	hl;dm lk;lb my;xk vg;av xc;zl
 苔絲科特金	tl;ct si;ss ke;hd te;ns jn;ra
 編織如櫻花般美麗的故事	bm;sb vi;sg ru;nk yy;my hw;ch bj;vu mz;dy li;ll de;bu gu;wg ui;aa
 一輩子樂隊	yi;aa bz;if zi;aa yt;my dv;eu
 神經質	uf;uu jy;sg vi;bj
 異界豪俠幻魔傳	yi;tg jx;tj hk;ub xw;rj hr;yg mo;gm ir;rv
-一顆方糖懸滯的時間	yi;aa ke;yg fh;wd th;mt xr;xx vi;dd de;bu ui;os jm;mo
+一顆方糖懸滯的時間	yi;aa ke;yg fh;dg th;mt xr;xx vi;dd de;bu ui;os jm;mo
 因偑	yn;kd fg;rf
 覺醒石像鬼	jt;jb xy;yx ui;kp xd;rx gv;pd
 憨蛋兒	hj;xg dj;ip er;ej
@@ -115690,7 +115690,7 @@ use_preset_vocabulary: false
 金田亮	jn;ra tm;aa ld;wj
 黑化吧	hz;ha hw;rb ba;kb
 花影螢	hw;ch yy;pj yy;ib
-非官方	fz;aa gr;bg fh;wd
+非官方	fz;aa gr;bg fh;dg
 三歲開始做王者	sj;aa sv;vx kl;mk ui;nt zo;rg wh;aa ve;ol
 劉阿	lq;dj aa;ek
 大炮達摩	da;ad pk;hb da;zy mo;um
@@ -115855,7 +115855,7 @@ use_preset_vocabulary: false
 豹富	bk;vu fu;bf
 威拉米特	wz;gn la;fl mi;dd te;ns
 力量焊接	li;gp ld;ol hj;hh jx;fq
-方舟之羽	fh;wd vb;pd vi;dd yu;xx
+方舟之羽	fh;dg vb;pd vi;dd yu;xx
 當羣星交匯	dh;tk qp;yj xy;ou jc;li hv;dv
 茲韋茲多奇卡	zi;cy wz;aa zi;cy do;xx qi;dk ka;ub
 歪原火織	wl;bv yr;ix ho;dd vi;sg
@@ -115910,7 +115910,7 @@ use_preset_vocabulary: false
 天使傑瑞	tm;ad ui;rl jx;rj rv;we
 巔峯之路	dm;ud fg;uf vi;dd lu;zg
 森塔克	sf;ml ta;td ke;eg
-土方紅詩	tu;aa fh;wd hs;sg ui;ys
+土方紅詩	tu;aa fh;dg hs;sg ui;ys
 跨世紀心動	kw;zk ui;ca ji;sj xn;dd ds;lv
 威斯布魯馬林	wz;gn si;jq bu;ju lu;yo ma;ah ln;mm
 萊歐斯圖丁	ll;cl ou;qq si;jq tu;kh dy;aa
@@ -115918,7 +115918,7 @@ use_preset_vocabulary: false
 凋零之物	dc;dv ly;yl vi;dd wu;nw
 積雨城	ji;hz yu;ad ig;ti
 愛黛兒	ai;xw dl;hd er;ej
-雅妮特方提努多米尼克	ya;vy ni;nn te;ns fh;wd ti;fu nu;ln do;xx mi;dd ni;ub ke;eg
+雅妮特方提努多米尼克	ya;vy ni;nn te;ns fh;dg ti;fu nu;ln do;xx mi;dd ni;ub ke;eg
 西川紅錦袍	xi;aa ir;pa hs;sg jn;jb pk;yb
 無法溶解的結晶	wu;rh fa;dq rs;dr jx;jn de;bu jx;sj jy;oo
 地鐵跑酷	di;ty tx;jg pk;zb ku;yg
@@ -116143,7 +116143,7 @@ use_preset_vocabulary: false
 佩克龍	pz;rb ke;eg ls;lg
 淚冠哀歌哈弗妮絲	lz;dl gr;bc ai;wy ge;qg ha;kh fu;aa ni;nn si;ss
 陣亡消息	vf;ei wh;da xc;dx xi;xz
-方石英	fh;wd ui;kp yy;cy
+方石英	fh;dg ui;kp yy;cy
 烈火大王執行鐵木真	lx;hl ho;dd dl;ad wh;aa vi;wx xy;xi tx;jg mu;ad vf;uj
 和睦號	he;hk mu;ot hk;hh
 櫻井隆幸	yy;my jy;aa ls;eu xy;tu
@@ -116214,7 +116214,7 @@ use_preset_vocabulary: false
 空洞之蟲惑魔爪	ks;xg ds;dt vi;dd is;ii ho;xh mo;gm vk;pd
 亞琪娜蘭朵兒	ya;aa qi;wq na;nn lj;cj do;mj er;ej
 銀河眼全裝甲光子龍	yn;jg he;dk yj;og qr;rw vd;yv jw;aa gd;ea zi;aa ls;lg
-敢問路在何方	gj;we wf;mk lu;zg zl;ut he;rk fh;wd
+敢問路在何方	gj;we wf;mk lu;zg zl;ut he;rk fh;dg
 青藍與閃爍	qy;of lj;cj yu;ba uj;mr uo;hl
 初音爬行	iu;yd yn;lo pa;vb xy;xi
 王扶搖	wh;aa fu;ff yk;ff
@@ -116301,7 +116301,7 @@ use_preset_vocabulary: false
 帽子米塔	mk;jm zi;aa mi;dd ta;td
 見習神仙精靈	jm;oe xi;by uf;uu xm;ru jy;mq ly;wl
 曾我翅	cg;ob wo;pd ii;yv
-尚方寶劍	uh;xk fh;wd bk;bb jm;dq
+尚方寶劍	uh;xk fh;dg bk;bb jm;dq
 蜃樓之主	uf;ii lb;ml vi;dd vu;dw
 博歌夢瀾	bo;uc ge;qg mg;cx lj;dl
 讀賣栞	du;ym ml;um kj;mg
@@ -116343,7 +116343,7 @@ use_preset_vocabulary: false
 鎧裂鐮蟹	kl;jq lx;yl lm;jl xx;ij
 韓佳影	hj;wu jw;rg yy;pj
 晉升賽	jn;oa ug;pc sl;bb
-極速方程式	ji;mj su;zu fh;wd ig;hi ui;gy
+極速方程式	ji;mj su;zu fh;dg ig;hi ui;gy
 落空格布林	lo;cl ks;xg ge;mg bu;ju ln;mm
 阿爾卡特	aa;ek er;ay ka;ub te;ns
 賀來穗美	he;bj ll;ad sv;hh mz;dy
@@ -116597,7 +116597,7 @@ use_preset_vocabulary: false
 調換兒	dc;yv hr;fh er;ej
 桃色見頃	tk;mv se;db jm;oe qy;yb
 空氣吞食者	ks;xg qi;qm tp;kt ui;rl ve;ol
-天堂鳥棲停的地方	tm;ad th;tk nc;ph qi;mq ty;rt de;bu di;ty fh;wd
+天堂鳥棲停的地方	tm;ad th;tk nc;ph qi;mq ty;rt de;bu di;ty fh;dg
 世界的絕弦	ui;ca jx;tj de;bu jt;sb xm;gx
 諏訪道彥	zb;yq fh;yf dk;zu yj;pi
 天空依舊	tm;ad ks;xg yi;ry jq;cj
@@ -116887,7 +116887,7 @@ use_preset_vocabulary: false
 何凌霜	he;rk ly;dl ud;yx
 北堂臨風	bz;ag th;tk ln;ik fg;ji
 經典組	jy;sg dm;ba zu;sq
-尋找看不見的你的方法	xp;ck vk;fg kj;ou bu;ad jm;oe de;bu ni;re de;bu fh;wd fa;dq
+尋找看不見的你的方法	xp;ck vk;fg kj;ou bu;ad jm;oe de;bu ni;re de;bu fh;dg fa;dq
 傑森託德	jx;rj sf;ml to;yq de;xx
 裝備組	vd;yv bz;ry zu;sq
 劉衿劉佩	lq;dj jn;yj lq;dj pz;rb
@@ -117226,7 +117226,7 @@ use_preset_vocabulary: false
 奧特旅行	ao;db te;ns lv;fp xy;xi
 歌聲日記	ge;qg ug;eq ri;aa ji;yj
 克修拉	ke;eg xq;rp la;fl
-方艙醫院真神奇	fh;wd ch;vc yi;yu yr;ew vf;uj uf;uu qi;dk
+方艙醫院真神奇	fh;dg ch;vc yi;yu yr;ew vf;uj uf;uu qi;dk
 這本色出演的故事	ve;zy bf;aa se;db iu;aa yj;dy de;bu gu;wg ui;aa
 平岡秀章	py;aa gh;ku xq;hn vh;lz
 八田陽子	ba;pd tm;aa yh;ey zi;aa
@@ -117280,7 +117280,7 @@ use_preset_vocabulary: false
 江南遊記	jd;dg nj;ua yb;zy ji;yj
 恆沙	hg;xa ua;du
 中心位置點	vs;aa xn;dd wz;rl vi;sv dm;hv
-乙女世界的行走方法	yi;aa nv;aa ui;ca jx;tj de;bu xy;xi zb;tv fh;wd fa;dq
+乙女世界的行走方法	yi;aa nv;aa ui;ca jx;tj de;bu xy;xi zb;tv fh;dg fa;dq
 深紅之魂	uf;dm hs;sg vi;dd hp;gy
 蒼月衛人	ch;cc yt;pa wz;xw rf;pd
 昴星團	mk;om xy;ou tr;kv
@@ -117506,7 +117506,7 @@ use_preset_vocabulary: false
 繁星轟鳴響徹之時	fj;sm xy;ou hs;ii my;kn xd;yx ie;xw vi;dd ui;os
 有期徒刑三年級	yb;ou qi;oq tu;xz xy;dk sj;aa nm;ra ji;sj
 自鳴迷宮	zi;pa my;kn mi;zm gs;bl
-方程式同步士	fh;wd ig;hi ui;gy ts;kk bu;vx ui;aa
+方程式同步士	fh;dg ig;hi ui;gy ts;kk bu;vx ui;aa
 獓𤝱	ao;qa ye;qy
 偷摸零	tb;ry mo;fm ly;yl
 猛爆碎龍	mg;qm bk;hb sv;uz ls;lg
@@ -117577,7 +117577,7 @@ use_preset_vocabulary: false
 請扼殺我的薔薇花	qy;yq ee;fe ua;uu wo;pd de;bu qd;ch wz;cw hw;ch
 片桐良一	pm;pa ts;mt ld;dg yi;aa
 鉤者	gb;jj ve;ol
-終結在何方	vs;sd jx;sj zl;ut he;rk fh;wd
+終結在何方	vs;sd jx;sj zl;ut he;rk fh;dg
 試作	ui;yu zo;rv
 忌田詩音	ji;xj tm;aa ui;ys yn;lo
 艾莉莎	ai;ci li;cl ua;cu
@@ -117822,7 +117822,7 @@ use_preset_vocabulary: false
 振奮對手	vf;fi ff;dt dv;ct ub;pa
 雨聲與潮鳴	yu;ad ug;eq yu;ba ik;di my;kn
 精靈紳士	jy;mq ly;wl uf;su ui;aa
-喜歡的沖繩妹說方言	xi;uk hr;qv de;bu is;dv ug;sm mz;nw uo;yd fh;wd yj;wk
+喜歡的沖繩妹說方言	xi;uk hr;qv de;bu is;dv ug;sm mz;nw uo;yd fh;dg yj;wk
 擒龍虎	qn;fq ls;lg hu;hj
 迪斯帕忒耳	di;zy si;jq pa;jb te;xy er;aa
 朧隱夜鳥	ls;ol yn;ej ye;wd nc;ph
@@ -117895,7 +117895,7 @@ use_preset_vocabulary: false
 吉曉茗	ji;ku xc;oy my;cm
 宸堯	if;bi yk;tw
 公園戀情	gs;sb yr;ky lm;xs qy;xq
-幸福的配方	xy;tu fu;uf de;bu pz;yj fh;wd
+幸福的配方	xy;tu fu;uf de;bu pz;yj fh;dg
 彌命	mi;ge my;re
 筋肉魔理沙	jn;vl rb;ad mo;gm li;wl ua;du
 美杜莎戈耳工	mz;dy du;mt ua;cu ge;ad er;aa gs;aa
@@ -118410,7 +118410,7 @@ use_preset_vocabulary: false
 我被浸泡在每一顆水裏	wo;pd bz;yp jn;dy pk;db zl;ut mz;rm yi;aa ke;yg uv;ad li;wy
 控制中心	ks;fk vi;dg vs;aa xn;dd
 我以靈魂注視你的心	wo;pd yi;rd ly;wl hp;gy vu;dv ui;ju ni;re de;bu xn;dd
-向遠方	xd;pk yr;zy fh;wd
+向遠方	xd;pk yr;zy fh;dg
 取扱注意	qu;ey xi;fj vu;dv yi;xy
 阿奈里斯基尼奧內斯	aa;ek nl;du li;aa si;jq ji;tq ni;ub ao;db nz;kr si;jq
 特里諾蘭	te;ns li;aa no;yr lj;cj
@@ -118492,7 +118492,7 @@ use_preset_vocabulary: false
 金色千夜夢舞台	jn;ra se;db qm;pa ye;wd mg;cx wu;rf tl;sk
 所以我登上了天台	so;hj yi;rd wo;pd dg;dd uh;aa le;aa tm;ad tl;sk
 魔法鬥姬芙洛蒂亞	mo;gm fa;dq db;wa ji;ni fu;cf lo;dg di;cd ya;aa
-致彼方的你	vi;wv bi;xp fh;wd de;bu ni;re
+致彼方的你	vi;wv bi;xp fh;dg de;bu ni;re
 離解複合	li;vl jx;jn fu;yf he;rk
 魔女改造計劃	mo;gm nv;aa gl;wj zk;zg ji;yu hw;dh
 假面騎士宗吉斯	jw;rj mm;aa qi;mq ui;aa zs;bu ji;ku si;jq
@@ -118527,7 +118527,7 @@ use_preset_vocabulary: false
 向着陽光	xd;pk ve;yo yh;ey gd;ea
 棗田悠斗	zk;cc tm;aa yb;xw db;du
 假面騎士牙王	jw;rj mm;aa qi;mq ui;aa ya;ap wh;aa
-阿方索亨里克斯	aa;ek fh;wd so;sb hg;wl li;aa ke;eg si;jq
+阿方索亨里克斯	aa;ek fh;dg so;sb hg;wl li;aa ke;eg si;jq
 瑞士制	rv;we ui;aa vi;dg
 取卷泰子	qu;ey jr;ef tl;uf zi;aa
 機偶借金藏	ji;mj ou;ry jx;rx jn;ra ch;cz
@@ -118585,7 +118585,7 @@ use_preset_vocabulary: false
 谷江玲音	gu;bk jd;dg ly;wl yn;lo
 亞當術士	ya;aa dh;tk uu;xu ui;aa
 偶像星願	ou;ry xd;rx xy;ou yr;yy
-邁向岔路口外的前方	ml;zw xd;pk ia;uf lu;zg kb;aa wl;xb de;bu qm;qd fh;wd
+邁向岔路口外的前方	ml;zw xd;pk ia;uf lu;zg kb;aa wl;xb de;bu qm;qd fh;dg
 孤注一擲吧	gu;zg vu;dv yi;aa vi;fv ba;kb
 木下雲母	mu;ad xw;ab yp;yy mu;vd
 獸帶鬥士	ub;qu dl;jb db;wa ui;aa
@@ -118628,7 +118628,7 @@ use_preset_vocabulary: false
 純真醜聞	ip;st vf;uj ib;yg wf;em
 疾病控制與預防中心	ji;bu by;bb ks;fk vi;dg yu;ba yu;yy fh;ef vs;aa xn;dd
 杉山優斗	uj;mp uj;aa yb;rw db;du
-向着前方的光	xd;pk ve;yo qm;qd fh;wd de;bu gd;ea
+向着前方的光	xd;pk ve;yo qm;qd fh;dg de;bu gd;ea
 斯特里奧	si;jq te;ns li;aa ao;db
 決鬥場機制	jt;dd db;wa ih;ty ji;mj vi;dg
 笑面教授	xc;vy mm;aa jc;wx ub;fu
@@ -118703,7 +118703,7 @@ use_preset_vocabulary: false
 你看見了天使在我眼中	ni;re kj;ou jm;oe le;aa tm;ad ui;rl zl;ut wo;pd yj;og vs;aa
 特殊髮型	te;ns uu;dv fa;ib xy;tx
 表象疑問	bc;fy xd;du yi;bp wf;mk
-松方結	ss;mg fh;wd jx;sj
+松方結	ss;mg fh;dg jx;sj
 致來自銀河的你	vi;wv ll;ad zi;pa yn;jg he;dk de;bu ni;re
 戀愛少不了撒嬌	lm;xs ai;xw uk;xp bu;ad lc;aa sa;fs jc;nq
 勇氣大爆發	ys;ly qi;qm da;ad bk;hb fa;du
@@ -118800,7 +118800,7 @@ use_preset_vocabulary: false
 斯圖威格里芬	si;jq tu;kh wz;gn ge;mg li;aa ff;cf
 劇場版世界計劃	ju;dj ih;ty bj;pf ui;ca jx;tj ji;yu hw;dh
 霧周途	wu;yw vb;kt tu;zy
-魔女的製作方法	mo;gm nv;aa de;bu vi;yv zo;rv fh;wd fa;dq
+魔女的製作方法	mo;gm nv;aa de;bu vi;yv zo;rv fh;dg fa;dq
 被拯救了	bz;yp vg;fi jq;wq le;aa
 致我們夢想的舞台	vi;wv wo;pd mf;rm mg;cx xd;xx de;bu wu;rf tl;sk
 與奔向透明夜晚的你的不可見戀愛	yu;ba bf;dc xd;pk tb;zx my;oo ye;wd wj;om de;bu ni;re de;bu bu;ad ke;dk jm;oe lm;xs ai;xw
@@ -118960,7 +118960,7 @@ use_preset_vocabulary: false
 渡邊有加里	du;dd bm;zf yb;ou jw;lk li;aa
 幾田莉拉	ji;yd tm;aa li;cl la;fl
 陽向葵優花	yh;ey xd;pk kv;cg yb;rw hw;ch
-在沖繩喜歡上的女孩子方言講太多太棘手了	zl;ut is;dv ug;sm xi;uk hr;qv uh;aa de;bu nv;aa hl;zh zi;aa fh;wd yj;wk jd;yg tl;dd do;xx tl;dd ji;cc ub;pa le;aa
+在沖繩喜歡上的女孩子方言講太多太棘手了	zl;ut is;dv ug;sm xi;uk hr;qv uh;aa de;bu nv;aa hl;zh zi;aa fh;dg yj;wk jd;yg tl;dd do;xx tl;dd ji;cc ub;pa le;aa
 黑檀皇后的蘋果	hz;ha tj;md hd;bw hb;pk de;bu py;cp go;tm
 土御門麗香	tu;aa yu;xx mf;aa li;ll xd;ho
 湯姆馬沃羅里德爾	th;dy mu;nm ma;ah wo;dy lo;sv li;aa de;xx er;ay
@@ -119031,7 +119031,7 @@ use_preset_vocabulary: false
 疾風王亞歷山大	ji;bu fg;ji wh;aa ya;aa li;iv uj;aa da;ad
 芙蕾伽馮貝爾谷里斯	fu;cf lz;cl ga;rj fg;dm bz;ob er;ay gu;bk li;aa si;jq
 不是夢想還能是什麼	bu;ad ui;op mg;cx xd;xx hl;zh ng;sb ui;op uf;ru me;my
-三方面談	sj;aa fh;wd mm;aa tj;yy
+三方面談	sj;aa fh;dg mm;aa tj;yy
 御中知求	yu;xx vs;aa vi;ku qq;ad
 縫製的華爾茲	fg;sf vi;yv de;bu hw;ca er;ay zi;cy
 獸龍種	ub;qu ls;lg vs;hv
@@ -119259,7 +119259,7 @@ use_preset_vocabulary: false
 佔據面具	vj;rv ju;fj mm;aa ju;ba
 史里烏	ui;ki li;aa wu;ph
 伊萬里楠乃	yi;ry wj;cy li;aa nj;mn nl;pg
-去向任何地方	qu;ts xd;pk rf;rr he;rk di;ty fh;wd
+去向任何地方	qu;ts xd;pk rf;rr he;rk di;ty fh;dg
 森田力斗	sf;ml tm;aa li;gp db;du
 最後的法老	zv;oq hb;xw de;bu fa;dq lk;lb
 轉生後想要在田園過慢生活	vr;iv ug;na hb;xw xd;xx yk;xn zl;ut tm;aa yr;ky go;zg mj;xm ug;na ho;du
@@ -119332,7 +119332,7 @@ use_preset_vocabulary: false
 幻覺來了臥槽	hr;yg jt;jb ll;ad le;aa wo;ir ck;mc
 髮間飾與心上花	fa;ib jm;mo ui;uj yu;ba xn;dd uh;aa hw;ch
 㚻向	ji;nt xd;pk
-東方幻存神籤	ds;ad fh;wd hr;yg cp;uz uf;uu qm;vg
+東方幻存神籤	ds;ad fh;dg hr;yg cp;uz uf;uu qm;vg
 直谷隆	vi;uq gu;bk ls;eu
 醜陋	ib;yg lb;ea
 櫻雲	yy;my yp;yy
@@ -119354,7 +119354,7 @@ use_preset_vocabulary: false
 打什麼東西不費力氣又舒服呢	da;fd uf;ru me;my ds;ad xi;aa bu;ad fz;bf li;gp qi;qm yb;vd uu;yu fu;oy ne;kn
 向光輝靜候的明天	xd;pk gd;ea hv;gj jy;qv hb;ru de;bu my;oo tm;ad
 聲音太小了真的很抱歉	ug;eq yn;lo tl;dd xc;ad le;aa vf;uj de;bu hf;xg bk;fb qm;qj
-對多方面自我犧牲或稱爲愛的行動的反思	dv;ct do;xx fh;wd mm;aa zi;pa wo;pd xi;nx ug;nu ho;gk ig;hr wz;vh ai;xw de;bu xy;xi ds;lv de;bu fj;py si;xt
+對多方面自我犧牲或稱爲愛的行動的反思	dv;ct do;xx fh;dg mm;aa zi;pa wo;pd xi;nx ug;nu ho;gk ig;hr wz;vh ai;xw de;bu xy;xi ds;lv de;bu fj;py si;xt
 休伯特亞歷山大克萊希	xq;rm bo;rb te;ns ya;aa li;iv uj;aa da;ad ke;eg ll;cl xi;ib
 步雲書局	bu;vx yp;yy uu;oy ju;uk
 給你如花一樣美麗我戀愛了	gz;sh ni;re ru;nk hw;ch yi;aa yh;my mz;dy li;ll wo;pd lm;xs ai;xw le;aa
@@ -119680,7 +119680,7 @@ use_preset_vocabulary: false
 杜坦	du;mt tj;td
 大人氣的孩子	da;ad rf;pd qi;qm de;bu hl;zh zi;aa
 第十六章	di;vp ui;aa lq;wb vh;lz
-淚的配方	lz;dl de;bu pz;yj fh;wd
+淚的配方	lz;dl de;bu pz;yj fh;dg
 凌烈	ly;dl lx;hl
 怪誕	gy;xu dj;yy
 迷路的孩子山中神隱奇譚	mi;zm lu;zg de;bu hl;zh zi;aa uj;aa vs;aa uf;uu yn;ej qi;dk tj;yt
@@ -119938,7 +119938,7 @@ use_preset_vocabulary: false
 櫻井美代	yy;my jy;aa mz;dy dl;ry
 真實夜琦	vf;uj ui;bg ye;wd qi;wq
 百眼魔君	bl;ab yj;og mo;gm jp;ky
-黃金的彼方	hd;cb jn;ra de;bu bi;xp fh;wd
+黃金的彼方	hd;cb jn;ra de;bu bi;xp fh;dg
 威遠式炮擊型	wz;gn yr;zy ui;gy pk;hb ji;fu xy;tx
 威遠式空擊型	wz;gn yr;zy ui;gy ks;xg ji;fu xy;tx
 妙主九命貓	mc;nu vu;dw jq;py my;re mk;vm
@@ -119998,7 +119998,7 @@ use_preset_vocabulary: false
 夢千里	mg;cx qm;pa li;aa
 假面變換	jw;rj mm;aa bm;ws hr;fh
 五十嵐珠里亞	wu;aa ui;aa lj;uf vu;wv li;aa ya;aa
-後方之水	hb;xw fh;wd vi;dd uv;ad
+後方之水	hb;xw fh;dg vi;dd uv;ad
 艾爾弗里吉斯	ai;ci er;ay fu;aa li;aa ji;ku si;jq
 技術性調整	ji;fv uu;xu xy;xu tc;yv vg;vi
 華生你突破了盲點	hw;ca ug;na ni;re tu;xq po;up le;aa mh;ow dm;hv
@@ -120038,7 +120038,7 @@ use_preset_vocabulary: false
 種族改變	vs;hv zu;fu gl;wj bm;ws
 宋雲祥	ss;bm yp;yy xd;uy
 星布谷地	xy;ou bu;ju gu;bk di;ty
-處方籤	iu;hi fh;wd qm;vg
+處方籤	iu;hi fh;dg qm;vg
 假面騎士月讀	jw;rj mm;aa qi;mq ui;aa yt;pa du;ym
 炫狂小隊	xr;hx kd;qw xc;ad dv;eu
 想成爲怪獸	xd;xx ig;gg wz;vh gy;xu ub;qu
@@ -120496,7 +120496,7 @@ use_preset_vocabulary: false
 戰鬥前夜	vj;gd db;wa qm;qd ye;wd
 變身綜合徵	bm;ws uf;pp zs;sz he;rk vg;xw
 超限鬥神	ik;zv xm;eg db;wa uf;uu
-兩種方法	ld;ar vs;hv fh;wd fa;dq
+兩種方法	ld;ar vs;hv fh;dg fa;dq
 巴特潘賽里諾斯	ba;ag te;ns pj;df sl;bb li;aa no;yr si;jq
 家長控制	jw;bu vh;ad ks;fk vi;dg
 往日種種	wh;xv ri;aa vs;hv vs;hv
@@ -120543,7 +120543,7 @@ use_preset_vocabulary: false
 棉花娃娃	mm;mb hw;ch wa;ng wa;ng
 若天將曉	ro;cy tm;ad jd;pc xc;oy
 安心時刻	an;bn xn;dd ui;os ke;dh
-音樂魔方	yn;lo yt;my mo;gm fh;wd
+音樂魔方	yn;lo yt;my mo;gm fh;dg
 工亡	gs;aa wh;da
 索菲圖絲	so;sb fz;cf tu;kh si;ss
 諾頓的白晝	no;yr dp;yt de;bu bl;pa vb;yd
@@ -120691,7 +120691,7 @@ use_preset_vocabulary: false
 庫珀花環	ku;gi po;wb hw;ch hr;wh
 金剛鎧甲	jn;ra gh;dg kl;jq jw;aa
 沙亞特	ua;du ya;aa te;ns
-莊方宜	vd;cv fh;wd yi;bq
+莊方宜	vd;cv fh;dg yi;bq
 偉哥	wz;rw ge;kd
 欺詐遊戲	qi;qq va;yv yb;zy xi;gd
 聲痕	ug;eq hf;bg
@@ -121027,7 +121027,7 @@ use_preset_vocabulary: false
 元老魚人	yr;aw lk;lb yu;dh rf;pd
 愛芮	ai;xw rv;cn
 莉琪露	li;cl qi;wq lu;yl
-北方哨歌	bz;ag fh;wd uk;kx ge;qg
+北方哨歌	bz;ag fh;dg uk;kx ge;qg
 直到夢不再是夢的那一天	vi;uq dk;dv mg;cx bu;ad zl;aa ui;op mg;cx de;bu na;el yi;aa tm;ad
 暗潮將映的黎明	an;oy ik;di jd;pc yy;oy de;bu li;hu my;oo
 新撰組	xn;jq vr;fx zu;sq
@@ -121225,7 +121225,7 @@ use_preset_vocabulary: false
 先行公約	xm;ne xy;xi gs;sb yt;su
 安宅切	an;bn vl;bq qx;dq
 諦天鑑	di;yd tm;ad jm;jj
-方州	fh;wd vb;id
+方州	fh;dg vb;id
 元流之子	yr;aw lq;di vi;dd zi;aa
 嘔吐物胡蘿蔔	ou;kq tu;kt wu;nw hu;og lo;cl bo;cf
 大洋彼岸的傳承者	da;ad yh;dy bi;xp an;ug de;bu ir;rv ig;ad ve;ol
@@ -121518,7 +121518,7 @@ use_preset_vocabulary: false
 眠月	mm;om yt;pa
 化膿性鏈球菌	hw;rb ns;on xy;xu lm;jl qq;wq jp;ch
 撒古特	sa;fs gu;uk te;ns
-樂鳴東方	le;my my;kn ds;ad fh;wd
+樂鳴東方	le;my my;kn ds;ad fh;dg
 柊忠雄	vs;md vs;xv xs;vh
 鈴狐冥牙	ly;jl hu;qg my;bl ya;ap
 鳳心奈	fg;na xn;dd nl;du
@@ -122022,7 +122022,7 @@ use_preset_vocabulary: false
 亞歷山大布斯	ya;aa li;iv uj;aa da;ad bu;ju si;jq
 鼠系	uu;ju xi;ps
 歡樂鬥地主	hr;qv le;my db;wa di;ty vu;dw
-片方的祈願	pm;pa fh;wd de;bu qi;uj yr;yy
+片方的祈願	pm;pa fh;dg de;bu qi;uj yr;yy
 廣庭溪斗	gd;gh ty;gt xi;dx db;du
 因爲相逢了	yn;kd wz;vh xd;mo fg;zf le;aa
 動物系	ds;lv wu;nw xi;ps
@@ -122094,7 +122094,7 @@ use_preset_vocabulary: false
 用婚禮的吻	ys;kf hp;nh li;ud de;bu wf;kw
 蘭的主題曲	lj;cj de;bu vu;dw ti;uy qu;aa
 少許的勇氣	uk;xp xu;yw de;bu ys;ly qi;qm
-終結彼方的黑暗	vs;sd jx;sj bi;xp fh;wd de;bu hz;ha an;oy
+終結彼方的黑暗	vs;sd jx;sj bi;xp fh;dg de;bu hz;ha an;oy
 戀獄	lm;xs yu;qq
 安閒領主的愉快領地防衛	an;bn xm;mo ly;yl vu;dw de;bu yu;xy ky;xd ly;yl di;ty fh;ef wz;xw
 糕怪日常	gk;mg gy;xu ri;aa ih;jk
@@ -122176,7 +122176,7 @@ use_preset_vocabulary: false
 下北篇	xw;ab bz;ag pm;vb
 沒有日期的墓碑	mz;du yb;ou ri;aa qi;oq de;bu mu;tm bz;ub
 釘釘棒暴力團的日常	dy;jd dy;jd bh;mf bk;ou li;gp tr;kv de;bu ri;aa ih;jk
-夢想的彼方	mg;cx xd;xx de;bu bi;xp fh;wd
+夢想的彼方	mg;cx xd;xx de;bu bi;xp fh;dg
 因爲想成爲網絡配信者的女朋友	yn;kd wz;vh xd;xx ig;gg wz;vh wh;sw lo;sg pz;yj xn;ry ve;ol de;bu nv;aa pg;oo yb;yu
 大份	da;ad ff;rf
 玻璃維亞	bo;wp li;wl wz;sv ya;aa
@@ -122319,7 +122319,7 @@ use_preset_vocabulary: false
 變女	bm;ws nv;aa
 正在解明的愛	vg;av zl;ut jx;jn my;oo de;bu ai;xw
 他能在當天免於一死嗎	ta;ry ng;sb zl;ut dh;tk tm;ad mm;de yu;fd yi;aa si;db ma;km
-成爲小說家的方法	ig;gg wz;vh xc;ad uo;yd jw;bu de;bu fh;wd fa;dq
+成爲小說家的方法	ig;gg wz;vh xc;ad uo;yd jw;bu de;bu fh;dg fa;dq
 多彩田園曲	do;xx cl;pc tm;aa yr;ky qu;aa
 小職員異世界佛心企業初體驗	xc;ad vi;eg yr;kb yi;tg ui;ca jx;tj fu;rf xn;dd qi;rv ye;yl iu;yd ti;gd yj;mq
 梅時露霽書	mz;mm ui;os lu;yl ji;yq uu;oy
@@ -122344,7 +122344,7 @@ use_preset_vocabulary: false
 的世界自由過活	de;bu ui;ca jx;tj zi;pa yb;aa go;zg ho;du
 基沃託斯晄輪大祭	ji;tq wo;dy to;yq si;jq hd;og lp;il da;ad ji;uy
 転結	vr;iy jx;sj
-在與你相伴的地方	zl;ut yu;ba ni;re xd;mo bj;rb de;bu di;ty fh;wd
+在與你相伴的地方	zl;ut yu;ba ni;re xd;mo bj;rb de;bu di;ty fh;dg
 龍姬混	ls;lg ji;ni hp;dk
 歡迎來到銘治館	hr;qv yy;ze ll;ad dk;dv my;jm vi;dt gr;ug
 地下室迷宮	di;ty xw;ab ui;bv mi;zm gs;bl
@@ -122569,7 +122569,7 @@ use_preset_vocabulary: false
 同居計劃	ts;kk ju;ug ji;yu hw;dh
 一秒之後	yi;aa mc;hu vi;dd hb;xw
 魔王將征服世界	mo;gm wh;aa jd;pc vg;xv fu;oy ui;ca jx;tj
-向着蒼之彼方	xd;pk ve;yo ch;cc vi;dd bi;xp fh;wd
+向着蒼之彼方	xd;pk ve;yo ch;cc vi;dd bi;xp fh;dg
 棒球的玩法及其歷史	bh;mf qq;wq de;bu wj;wy fa;dq ji;nd qi;ba li;iv ui;ki
 通向夢之銀河	ts;zy xd;pk mg;cx vi;dd yn;jg he;dk
 疾風的去向	ji;bu fg;ji de;bu qu;ts xd;pk
@@ -122664,7 +122664,7 @@ use_preset_vocabulary: false
 劍問長生	jm;dq wf;mk ih;ad ug;na
 利瓦伊豐塔那	li;hd wa;ad yi;ry fg;df ta;td na;el
 暗夜追緝者	an;oy ye;wd vv;zv ji;se ve;ol
-魔法的正確使用方法	mo;gm fa;dq de;bu vg;av qt;uv ui;rl ys;kf fh;wd fa;dq
+魔法的正確使用方法	mo;gm fa;dq de;bu vg;av qt;uv ui;rl ys;kf fh;dg fa;dq
 無燼魂王	wu;rh jn;hj hp;gy wh;aa
 年年對對	nm;ra nm;ra dv;ct dv;ct
 大家一起鏘鏘	da;ad jw;bu yi;aa qi;zj qd;jj qd;jj
@@ -122716,7 +122716,7 @@ use_preset_vocabulary: false
 靈魂護送船	ly;wl hp;gy hu;yh ss;zg ir;vk
 潘掌櫃	pj;df vh;uk gv;mg
 篠田渚王也	xc;vt tm;aa vu;dv wh;aa ye;gg
-成爲朋友的地方	ig;gg wz;vh pg;oo yb;yu de;bu di;ty fh;wd
+成爲朋友的地方	ig;gg wz;vh pg;oo yb;yu de;bu di;ty fh;dg
 黑黑的白描	hz;ha hz;ha de;bu bl;pa mc;fm
 涅普露	nx;dn pu;ob lu;yl
 心理性謎題	xn;dd li;wl xy;xu mi;ym ti;uy
@@ -122872,7 +122872,7 @@ use_preset_vocabulary: false
 露姆莉亞	lu;yl mu;nm li;cl ya;aa
 薇羅尼卡格雷本奇科瓦	wz;cw lo;sv ni;ub ka;ub ge;mg lz;yt bf;aa qi;dk ke;hd wa;ad
 不是情歌	bu;ad ui;op qy;xq ge;qg
-方塊論破霧島學院	fh;wd ky;tg lp;yl po;up wu;yw dk;nu xt;zb yr;ew
+方塊論破霧島學院	fh;dg ky;tg lp;yl po;up wu;yw dk;nu xt;zb yr;ew
 送別	ss;zg bx;dd
 索瑪	so;sb ma;wm
 人緣好	rf;pd yr;st hk;nz
@@ -122999,7 +122999,7 @@ use_preset_vocabulary: false
 生薑蛋包飯	ug;na jd;cj dj;ip bk;gs fj;uf
 詹姆斯華萊士	vj;yb mu;nm si;jq hw;ca ll;cl ui;aa
 篠川文香	xc;vt ir;pa wf;wi xd;ho
-官方賬號	gr;bg fh;wd vh;bi hk;hh
+官方賬號	gr;bg fh;dg vh;bi hk;hh
 不虐待我的繼母與繼姐	bu;ad nt;ha dl;xs wo;pd de;bu ji;sy mu;vd yu;ba ji;sy jx;nq
 亥班	hl;wr bj;dw
 槍客	qd;mc ke;bg
@@ -123008,7 +123008,7 @@ use_preset_vocabulary: false
 秋篠姬香	qq;hh xc;vt ji;ni xd;ho
 田沼要	tm;aa vk;dv yk;xn
 驚天雷	jy;mj tm;ad lz;yt
-方清雪	fh;wd qy;dq xt;yx
+方清雪	fh;dg qy;dq xt;yx
 四花繚亂之靈使	si;aa hw;ch lc;sl lr;gy vi;dd ly;wl ui;rl
 野蠻的獸人之國如何燒燬和平的精靈之國	ye;ly mj;is de;bu ub;qu rf;pd vi;dd go;kh ru;nk he;rk uk;hy hv;hh he;hk py;aa de;bu jy;mq ly;wl vi;dd go;kh
 市川香菜	ui;wj ir;pa xd;ho cl;cc
@@ -123094,7 +123094,7 @@ use_preset_vocabulary: false
 開心	kl;mk xn;dd
 阿爾法藍寶石	aa;ek er;ay fa;dq lj;cj bk;bb ui;kp
 叫吧	jc;kj ba;kb
-遠方的櫻	yr;zy fh;wd de;bu yy;my
+遠方的櫻	yr;zy fh;dg de;bu yy;my
 柊篠婭	vs;md xc;vt ya;ny
 貧窮貴公子	pn;bf qs;xg gv;bg gs;sb zi;aa
 秋月信彥	qq;hh yt;pa xn;ry yj;pi
@@ -123312,7 +123312,7 @@ use_preset_vocabulary: false
 獸化奇遇	ub;qu hw;rb qi;dk yu;zy
 新加坡航空	xn;jq jw;lk po;tp hh;vk ks;xg
 飛鐮	fz;ff lm;jl
-方寒	fh;wd hj;bd
+方寒	fh;dg hj;bd
 啓程的早晨	qi;kw ig;hi de;bu zk;ou if;oi
 大賢者利多爾的時間逆行	da;ad xm;by ve;ol li;hd do;xx er;ay de;bu ui;os jm;mo ni;zn xy;xi
 孤火	gu;zg ho;dd
@@ -123332,7 +123332,7 @@ use_preset_vocabulary: false
 花瓣哀歌	hw;ch bj;gx ai;wy ge;qg
 鐵花飛	tx;jg hw;ch fz;ff
 張順飛	vh;gi up;yi fz;ff
-敵方	di;wd fh;wd
+敵方	di;wd fh;dg
 阿秩	aa;ek vi;hu
 錦唐	jn;jb th;gk
 蒼南會館	ch;cc nj;ua hv;ro gr;ug
@@ -123749,7 +123749,7 @@ use_preset_vocabulary: false
 律師先生別打了	lv;xy ui;vb xm;ne ug;na bx;dd da;fd le;aa
 松井誠一郎	ss;mg jy;aa ig;yi yi;aa lh;el
 希里歐斯	xi;ib li;aa ou;qq si;jq
-致身處比任何地方都更遙遠的你	vi;wv uf;pp iu;hi bi;bb rf;rr he;rk di;ty fh;wd db;ev gg;ad yk;zf yr;zy de;bu ni;re
+致身處比任何地方都更遙遠的你	vi;wv uf;pp iu;hi bi;bb rf;rr he;rk di;ty fh;dg db;ev gg;ad yk;zf yr;zy de;bu ni;re
 大致時間順序	da;ad vi;wv ui;os jm;mo up;yi xu;gy
 武鬥家	wu;vy db;wa jw;bu
 亞空間戰鬥	ya;aa ks;xg jm;mo vj;gd db;wa
@@ -123802,7 +123802,7 @@ use_preset_vocabulary: false
 燕雲十六聲	yj;ch yp;yy ui;aa lq;wb ug;eq
 遮單眼發	ve;zu dj;kd yj;og fa;du
 聖百合餅乾	ug;wk bl;ab he;rk by;ub gj;uq
-處方簽	iu;hi fh;wd qm;vq
+處方簽	iu;hi fh;dg qm;vq
 宛如向陽之處	wj;be ru;nk xd;pk yh;ey vi;dd iu;hi
 美女與野獸的最後之戀	mz;dy nv;aa yu;ba ye;ly ub;qu de;bu zv;oq hb;xw vi;dd lm;xs
 壞掉了啊	hy;th dc;fv le;aa aa;ka
@@ -123927,7 +123927,7 @@ use_preset_vocabulary: false
 當代生存圖	dh;tk dl;ry ug;na cp;uz tu;kh
 戈侖石人	ge;ad lp;rc ui;kp rf;pd
 斷光之努亞達	dr;ja gd;ea vi;dd nu;ln ya;aa da;zy
-離星星最近的地方	li;vl xy;ou xy;ou zv;oq jn;zj de;bu di;ty fh;wd
+離星星最近的地方	li;vl xy;ou xy;ou zv;oq jn;zj de;bu di;ty fh;dg
 淨天	jy;dv tm;ad
 能量躍遷者	ng;sb ld;ol yt;zd qm;zs ve;ol
 終焉彗星蘭	vs;sd yj;vh hv;fx xy;ou lj;cj
@@ -124055,7 +124055,7 @@ use_preset_vocabulary: false
 妖精劍希爾文	yk;ny jy;mq jm;dq xi;ib er;ay wf;wi
 錦箏嘆	jn;jb vg;vv tj;kh
 輕弦	qy;ig xm;gx
-世界的行走方式	ui;ca jx;tj de;bu xy;xi zb;tv fh;wd ui;gy
+世界的行走方式	ui;ca jx;tj de;bu xy;xi zb;tv fh;dg ui;gy
 幻塔索斯	hr;yg ta;td so;sb si;jq
 黎明審判	li;hu my;oo uf;bf pj;db
 賽蕾莉亞	sl;bb lz;cl li;cl ya;aa
@@ -124096,7 +124096,7 @@ use_preset_vocabulary: false
 幻海獵手	hr;yg hl;dm lx;ql ub;pa
 芳臣	fh;cf if;aa
 寒霜之雨	hj;bd ud;yx vi;dd yu;ad
-歌方月乃	ge;qg fh;wd yt;pa nl;pg
+歌方月乃	ge;qg fh;dg yt;pa nl;pg
 明朝	my;oo ik;ou
 吸能太刀	xi;kj ng;sb tl;dd dk;gp
 恆霜之斯卡蒂	hg;xa ud;yx vi;dd si;jq ka;ub di;cd
@@ -124174,7 +124174,7 @@ use_preset_vocabulary: false
 咻咻	xq;kx xq;kx
 大結局篇	da;ad jx;sj ju;uk pm;vb
 影鵺	yy;pj ye;ny
-光的收集方法	gd;ea de;bu ub;wj ji;vm fh;wd fa;dq
+光的收集方法	gd;ea de;bu ub;wj ji;vm fh;dg fa;dq
 星環漩渦	xy;ou hr;wh xr;dx wo;dg
 柯少峯	ke;mk uk;xp fg;uf
 遊騎兵腕甲	yb;zy qi;mq by;qb wj;ow jw;aa
@@ -124579,7 +124579,7 @@ use_preset_vocabulary: false
 雷克薩	lz;yt ke;eg sa;ci
 黑澤乙女	hz;ha ze;dx yi;aa nv;aa
 謬因	mq;yl yn;kd
-東方不敗亞洲尊者	ds;ad fh;wd bu;ad bl;wb ya;aa vb;dv zp;cq ve;ol
+東方不敗亞洲尊者	ds;ad fh;dg bu;ad bl;wb ya;aa vb;dv zp;cq ve;ol
 神之眼點亮灰色世界	uf;uu vi;dd yj;og dm;hv ld;wj hv;hu se;db ui;ca jx;tj
 夜貓三姐妹	ye;wd mk;vm sj;aa jx;nq mz;nw
 風白羽	fg;ji bl;pa yu;xx
@@ -124975,7 +124975,7 @@ use_preset_vocabulary: false
 美型妖精大混戰	mz;dy xy;tx yk;ny jy;mq da;ad hp;dk vj;gd
 高宮宗一郎	gk;wk gs;bl zs;bu yi;aa lh;el
 裸腿	lo;yg tv;ot
-比天空更湛藍的地方	bi;bb tm;ad ks;xg gg;ad vj;du lj;cj de;bu di;ty fh;wd
+比天空更湛藍的地方	bi;bb tm;ad ks;xg gg;ad vj;du lj;cj de;bu di;ty fh;dg
 亓麟	qi;aq ln;ll
 魔力枯竭的黑暗精靈	mo;gm li;gp ku;mg jx;lh de;bu hz;ha an;oy jy;mq ly;wl
 奧黛塔	ao;db dl;hd ta;td
@@ -125048,7 +125048,7 @@ use_preset_vocabulary: false
 古手梨花的父親	gu;uk ub;pa li;ml hw;ch de;bu fu;pd qn;jq
 回憶千層酥	hv;kk yi;xy qm;pa cg;uc su;yh
 鬼武者	gv;pd wu;vy ve;ol
-方清薇	fh;wd qy;dq wz;cw
+方清薇	fh;dg qy;dq wz;cw
 葵祭	kv;cg ji;uy
 原劍空	yr;ix jm;dq ks;xg
 地元最高	di;ty yr;aw zv;oq gk;wk
@@ -125090,7 +125090,7 @@ use_preset_vocabulary: false
 外務籌策局	wl;xb wu;mw ib;vu ce;vc ju;uk
 古川漣	gu;uk ir;pa lm;dl
 角醒獵人歐米茄號角	jc;dy xy;yx lx;ql rf;pd ou;qq mi;dd jw;cj hk;hh jc;dy
-中國東方航空	vs;aa go;kh ds;ad fh;wd hh;vk ks;xg
+中國東方航空	vs;aa go;kh ds;ad fh;dg hh;vk ks;xg
 巨大女英雄	ju;kk da;ad nv;aa yy;cy xs;vh
 我的同學是諸葛雙雙	wo;pd de;bu ts;kk xt;zb ui;op vu;yv ge;ch ud;vy ud;vy
 家長指引	jw;bu vh;ad vi;fv yn;ga
@@ -125256,7 +125256,7 @@ use_preset_vocabulary: false
 白渡小詠	bl;pa du;dd xc;ad ys;yy
 上古龍	uh;aa gu;uk ls;lg
 茜柊一朗	qm;cx vs;md yi;aa lh;ol
-花丸方程式	hw;ch wj;jd fh;wd ig;hi ui;gy
+花丸方程式	hw;ch wj;jd fh;dg ig;hi ui;gy
 金奕鳴	jn;ra yi;dy my;kn
 無花果煙	wu;rh hw;ch go;tm yj;ht
 永恆星	ys;dd hg;xa xy;ou
@@ -125521,7 +125521,7 @@ use_preset_vocabulary: false
 騷混出	sk;mz hp;dk iu;aa
 漫畫貓	mj;dm hw;ya mk;vm
 普蕾茜亞泰斯特羅莎	pu;ob lz;cl qm;cx ya;aa tl;uf si;jq te;ns lo;sv ua;cu
-方糖	fh;wd th;mt
+方糖	fh;dg th;mt
 橋本喵	qc;mq bf;aa mc;km
 弱井豆豆子	ro;gd jy;aa db;aa db;aa zi;aa
 電影偵探	dm;yd yy;pj vf;rv tj;fm
@@ -125722,7 +125722,7 @@ use_preset_vocabulary: false
 祝部浩也	vu;ux bu;ek hk;dg ye;gg
 甲賀伊緒	jw;aa he;bj yi;ry xu;sv
 元敘事	yr;aw xu;wy ui;aa
-方舟	fh;wd vb;pd
+方舟	fh;dg vb;pd
 加庫瑪	jw;lk ku;gi ma;wm
 新島瑠菜	xn;jq dk;nu lq;wl cl;cc
 琉璃祭	lq;wi li;wl ji;uy
@@ -126088,7 +126088,7 @@ use_preset_vocabulary: false
 金清佳	jn;ra qy;dq jw;rg
 扎菲拉	va;fg fz;cf la;fl
 鄭在成	vg;ed zl;ut ig;gg
-陶德方古	tk;et de;xx fh;wd gu;uk
+陶德方古	tk;et de;xx fh;dg gu;uk
 辛勃	xn;lu bo;lb
 笑美餅	xc;vy mz;dy by;ub
 愛爾蘭航空	ai;xw er;ay lj;cj hh;vk ks;xg
@@ -126476,7 +126476,7 @@ use_preset_vocabulary: false
 好像拿錯了女主劇本	hk;nz xd;rx na;uh co;jx le;aa nv;aa vu;dw ju;dj bf;aa
 水原明鐘	uv;ad yr;ix my;oo vs;jt
 假面騎士夢現	jw;rj mm;aa qi;mq ui;aa mg;cx xm;wj
-與你一起醒來的若干方法	yu;ba ni;re yi;aa qi;zj xy;yx ll;ad de;bu ro;cy gj;aa fh;wd fa;dq
+與你一起醒來的若干方法	yu;ba ni;re yi;aa qi;zj xy;yx ll;ad de;bu ro;cy gj;aa fh;dg fa;dq
 漫威鬥魂	mj;dm wz;gn db;wa hp;gy
 除了你別無所求	iu;ey le;aa ni;re bx;dd wu;rh so;hj qq;ad
 佐谷霞巳不能沒有你	zo;rz gu;bk xw;yj si;ag bu;ad ng;sb mz;du yb;ou ni;re
@@ -126622,7 +126622,7 @@ use_preset_vocabulary: false
 這真是美妙的魔法	ve;zy vf;uj ui;op mz;dy mc;nu de;bu mo;gm fa;dq
 墮落天國	do;to lo;cl tm;ad go;kh
 米瑞爾	mi;dd rv;we er;ay
-南方龍之介	nj;ua fh;wd ls;lg vi;dd jx;ra
+南方龍之介	nj;ua fh;dg ls;lg vi;dd jx;ra
 怪獸勳章	gy;xu ub;qu xp;lh vh;lz
 長畑克也	vh;ad tm;ht ke;eg ye;gg
 劉海川	lq;dj hl;dm ir;pa
@@ -126708,7 +126708,7 @@ use_preset_vocabulary: false
 黑暗洛普斯	hz;ha an;oy lo;dg pu;ob si;jq
 望鄉	wh;wo xd;el
 隱身草	yn;ej uf;pp ck;cz
-秦宣四方	qn;hf xr;bg si;aa fh;wd
+秦宣四方	qn;hf xr;bg si;aa fh;dg
 旋轉不止	xr;fp vr;iv bu;ad vi;aa
 大寒	da;ad hj;bd
 吹笛子的女孩	iv;kq di;vy zi;aa de;bu nv;aa hl;zh
@@ -126818,7 +126818,7 @@ use_preset_vocabulary: false
 十萬伏特	ui;aa wj;cy fu;rq te;ns
 故紙浮生	gu;wg vi;su fu;df ug;na
 半族	bj;bf zu;fu
-官方比賽一覽	gr;bg fh;wd bi;bb sl;bb yi;aa lj;jl
+官方比賽一覽	gr;bg fh;dg bi;bb sl;bb yi;aa lj;jl
 高田清美	gk;wk tm;aa qy;dq mz;dy
 羅曼卡拉克斯	lo;sv mj;oy ka;ub la;fl ke;eg si;jq
 兒玉柚	er;ej yu;wd yb;my
@@ -126834,7 +126834,7 @@ use_preset_vocabulary: false
 鎮朝睚眥	vf;jv ik;ou ya;oy zi;oc
 只有一點點	vi;kb yb;ou yi;aa dm;hv dm;hv
 梅拉妮卡彭	mz;mm la;fl ni;nn ka;ub pg;pd
-枚方初音	mz;mw fh;wd iu;yd yn;lo
+枚方初音	mz;mw fh;dg iu;yd yn;lo
 神鳴	uf;uu my;kn
 往事難言	wh;xv ui;aa nj;vh yj;wk
 夏井耀祖	xw;wz jy;aa yk;gd zu;uq
@@ -126951,7 +126951,7 @@ use_preset_vocabulary: false
 四葉繼承篇	si;aa ye;cm ji;sy ig;ad pm;vb
 社美胡	ue;ut mz;dy hu;og
 中性裝甲	vs;aa xy;xu vd;yv jw;aa
-四方山翼	si;aa fh;wd uj;aa yi;yg
+四方山翼	si;aa fh;dg uj;aa yi;yg
 有象無象	yb;ou xd;du wu;rh xd;du
 古城愛莉	gu;uk ig;ti ai;xw li;cl
 逃避現實二人組	tk;zv bi;zb xm;wj ui;bg er;aa rf;pd zu;sq
@@ -127013,7 +127013,7 @@ use_preset_vocabulary: false
 閃電鏈	uj;mr dm;yd lm;jl
 十二支同盟	ui;aa er;aa vi;uy ts;kk mg;mm
 滿開	mj;dr kl;mk
-敵方單位	di;wd fh;wd dj;kd wz;rl
+敵方單位	di;wd fh;dg dj;kd wz;rl
 快樂結局水生動物	ky;xd le;my jx;sj ju;uk uv;ad ug;na ds;lv wu;nw
 經理女孩悠悠日常	jy;sg li;wl nv;aa hl;zh yb;xw yb;xw ri;aa ih;jk
 遊靈野幽子	yb;zy ly;wl ye;ly yb;uy zi;aa
@@ -127048,7 +127048,7 @@ use_preset_vocabulary: false
 月兒升	yt;pa er;ej ug;pc
 超分辨率的破壞活動	ik;zv ff;bd bm;dx lv;wu de;bu po;up hy;th ho;du ds;lv
 烏托邦幸福論	wu;ph to;fq bh;ef xy;tu fu;uf lp;yl
-人立方	rf;pd li;da fh;wd
+人立方	rf;pd li;da fh;dg
 於黎明前夕	yu;fd li;hu my;oo qm;qd xi;pd
 予明日的葉箋	yu;sa my;oo ri;aa de;bu ye;cm jm;vj
 磷粉蛇槍	ln;ul ff;mf ue;it qd;mc
@@ -127149,7 +127149,7 @@ use_preset_vocabulary: false
 後台	hb;xw tl;sk
 周子瑜	vb;kt zi;aa yu;wy
 感覺像是喝了很烈的酒一樣	gj;xx jt;jb xd;rx ui;op he;kh le;aa hf;xg lx;hl de;bu jq;dy yi;aa yh;my
-前進的方向是超銀河	qm;qd jn;zv de;bu fh;wd xd;pk ui;op ik;zv yn;jg he;dk
+前進的方向是超銀河	qm;qd jn;zv de;bu fh;dg xd;pk ui;op ik;zv yn;jg he;dk
 拉普大人藝人化計劃	la;fl pu;ob da;ad rf;pd yi;cy rf;pd hw;rb ji;yu hw;dh
 新里杏珠	xn;jq li;aa xy;mk vu;wv
 簡凍僵了	jm;vj ds;dd jd;rj le;aa
