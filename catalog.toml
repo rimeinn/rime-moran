@@ -28,11 +28,11 @@ params.variant = { default = "hant", values = ["hant", "hans"] }
 [recipes.full]
 name = "全量安裝 (含所有數據，包括定製版 prelude)"
 dependencies = [
-  "moran-{variant}:full",
   "octagram-{variant}",
   "bopomofo",
   "cangjie",
   "stroke",
+  "moran-{variant}:full", # 排在最後，某些官方方案會引入官方 prelude
 ]
 params.variant = { default = "hant", values = ["hant", "hans"] }
 
