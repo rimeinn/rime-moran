@@ -1,9 +1,10 @@
 -- moran_english.lua
 --
--- Version: 0.3.8
+-- Version: 0.3.9
 -- Author:  ksqsf
 -- License: GPLv3
 --
+-- 0.3.9: Capitalize every space-separated word, not just the first one.
 -- 0.3.8: WordCreator now offers capitalized and allcaps spellings if
 --        the input contains no capital letters.
 -- 0.3.7: Capitalizer now upcase the entire word if input is all caps,
@@ -68,6 +69,16 @@ local function match_case_ignoring_spaces(a, b)
         a, b = b, a
     end
     return a == b:sub(1, #a)
+end
+
+-- | Capitalize the first letter of every space-separated word in @s.
+-- | Other letters are left untouched.
+--
+-- @param s str
+-- @return str
+local function capitalize_words(s)
+    s = s:gsub("^%l", string.upper):gsub(" %l", string.upper)
+    return s
 end
 
 -- | A fast check on the first byte of the string.
@@ -176,7 +187,7 @@ function Capitalizer.func(t_input, env)
     --   being proper): the candidate should be fixed to be all caps.
     --
     -- * when I is exact, i.e., not fuzzy: match the case exactly, but
-    --   only fix the first letter.
+    --   only fix the first letter of each word.
     for c in iter do
         if #c.text == 0 then
             yield(c)
@@ -190,7 +201,7 @@ function Capitalizer.func(t_input, env)
             local fixed_text = c.text:upper()
             yield(ShadowCandidate(c, "english", fixed_text, "", true))
         elseif input_only_first_cap then
-            local fixed_text = input:sub(1,1) .. c.text:sub(2,-1)
+            local fixed_text = capitalize_words(c.text)
             yield(ShadowCandidate(c, "english", fixed_text, "", true))
         end
     end
@@ -265,7 +276,7 @@ function WordCreator.func(t_input, env)
         local word = input:gsub(env.trigger .. "$", "", 1):gsub("/", " ")
         yield(make_word_cand(env, seg, word, auto_trigger))
         if not is_proper(word) then
-            yield(make_word_cand(env, seg, word:gsub("^%l", string.upper), auto_trigger))
+            yield(make_word_cand(env, seg, capitalize_words(word), auto_trigger))
             yield(make_word_cand(env, seg, word:upper(), auto_trigger))
         end
     end
