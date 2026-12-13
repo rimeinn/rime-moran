@@ -1,10 +1,15 @@
 [recipe]
 id = "rime-moran"
 dependencies = [
-  "octagram-hant",
-  "bopomofo",
-  "cangjie",
-  "stroke",
+  "./common",
+  "./lib",
+  "./emoji",
+  "./orthography",
+  "./components/hybrid",
+  "./components/aux",
+  "./components/fixed",
+  "./components/english",
+  "./components/japanese",
 ]
 
 [install]

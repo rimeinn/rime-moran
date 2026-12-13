@@ -1,6 +1,8 @@
 [recipe]
 id = "moran"
 dependencies = [
+  "../../lib",
+  "../../components/english/",
   "../sentence",
   "../fixed",
 ]
