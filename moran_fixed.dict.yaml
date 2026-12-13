@@ -4,7 +4,7 @@
 
 ---
 name: moran_fixed
-version: "20261206"
+version: "20261213"
 sort: by_weight
 columns:
   - text
@@ -23667,6 +23667,8 @@ F盤	fpj
 高考試題	gkut
 高數	gkuu
 港口設施	gkuu
+高刷	gkuw
+搞耍	gkuw
 篙	gkv
 公開招標	gkvb
 告狀	gkvd
@@ -84788,6 +84790,8 @@ U盤	upj
 上無片瓦	uwpw
 商務培訓	uwpx
 刷屏	uwpy
+刷漆	uwqi
+耍起	uwqi
 史無前例	uwql
 耍錢	uwqm
 捨我其誰	uwqu
@@ -110863,6 +110867,7 @@ WiFi	wifi
 有一個朋友	yygy
 廮	yygy
 熒	yyh
+營	yyh
 影后	yyhb
 熒	yyhb
 伊于胡底	yyhd
@@ -110879,7 +110884,6 @@ WiFi	wifi
 英豪	yyhk
 嬰孩	yyhl
 瀛海	yyhl
-營	yyh
 依樣畫葫蘆	yyhl
 鶯	yyhn
 嫈	yyhn
