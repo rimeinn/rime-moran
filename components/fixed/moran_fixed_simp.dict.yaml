@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261206"
+version: "20261213"
 sort: original
 columns:
   - text
@@ -22960,6 +22960,8 @@ F盘	fpj
 高考试题	gkut
 高数	gkuu
 港口设施	gkuu
+高刷	gkuw
+搞耍	gkuw
 篙	gkv
 公开招标	gkvb
 告状	gkvd
@@ -82486,6 +82488,8 @@ U盘	upj
 上无片瓦	uwpw
 商务培训	uwpx
 刷屏	uwpy
+刷漆	uwqi
+耍起	uwqi
 史无前例	uwql
 耍钱	uwqm
 舍我其谁	uwqu
@@ -109853,6 +109857,7 @@ U盘	upj
 左开右闭	zkyb
 遭殃	zkyh
 早已	zkyi
+造诣	zkyi
 造谣	zkyk
 左看右看	zkyk
 噪音	zkyn

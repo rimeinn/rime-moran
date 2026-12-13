@@ -10,7 +10,7 @@
 
 ---
 name: moran.base
-version: "20261124"
+version: "20261213"
 sort: by_weight
 columns:
   - text
@@ -670828,6 +670828,8 @@ columns:
 豇豆花葉病毒組	gh;dg db;aa hw;ch ye;cm by;bb du;fm zu;sq	1
 味醂	wz;kw ln;yl	1
 爾輩	er;ay bz;if	20
+解良	xx;jn ld;dg	1
+解良	hl;jn ld;dg	1
 
 #+ ext
 阿爾博里奧	aa;ek er;ay bo;uc li;aa ao;db	0
