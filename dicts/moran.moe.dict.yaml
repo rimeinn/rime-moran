@@ -4,11 +4,11 @@
 # https://github.com/outloudvi/mw2fcitx
 # 原詞典釋出到公共域，本詞典亦釋出到公共域發佈
 
-# Upstream version: 20261024
+# Upstream version: 20261211
 
 ---
 name: moran.moe
-version: "20261204"
+version: "20261213"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -127207,3 +127207,753 @@ use_preset_vocabulary: false
 麪包屑	mm;mm bk;gs xx;ux
 東雲久住	ds;ad yp;yy jq;pd vu;rv
 力竭了	li;gp jx;lh le;aa
+氧恐龍	yh;qy ks;xg ls;lg
+國度	go;kh du;gy
+吉拉斯	ji;ku la;fl si;jq
+海的那邊是敵人	hl;dm de;bu na;el bm;zf ui;op di;wd rf;pd
+天神山音葵	tm;ad uf;uu uj;aa yn;lo kv;cg
+像花束一樣的告別	xd;rx hw;ch uu;ad yi;aa yh;my de;bu gk;kn bx;dd
+埃爾納	ai;tu er;ay na;sn
+冬月小春	ds;wd yt;pa xc;ad ip;of
+顧星海	gu;yg xy;ou hl;dm
+超級超級超級熱	ik;zv ji;sj ik;zv ji;sj ik;zv ji;sj re;hv
+紅眼羅曼	hs;sg yj;og lo;sv mj;oy
+十年之約	ui;aa nm;ra vi;dd yt;su
+拉鉤上吊	la;fl gb;jj uh;aa dc;kj
+娜芙瑞特凱麥特	na;nn fu;cf rv;we te;ns kl;jq ml;lx te;ns
+貓之目優花不可言說	mk;vm vi;dd mu;aa yb;rw hw;ch bu;ad ke;dk yj;wk uo;yd
+華園美愛	hw;ca yr;ky mz;dy ai;xw
+華露露	hw;ca lu;yl lu;yl
+因果戲	yn;kd go;tm xi;gd
+深角友惠	uf;dm jc;dy yb;yu hv;xh
+九死必有一生路	jq;py si;db bi;dd yb;ou yi;aa ug;na lu;zg
+伽拉泰亞的下午茶	ga;rj la;fl tl;uf ya;aa de;bu xw;ab wu;ru ia;cm
+滑坡	hw;dg po;tp
+梅娜塔	mz;mm na;nn ta;td
+戀愛是個騙子	lm;xs ai;xw ui;op ge;rg pm;mb zi;aa
+惑星直列	ho;xh xy;ou vi;uq lx;dd
+心靈窺探者	xn;dd ly;wl kv;xg tj;fm ve;ol
+左右鞋子不同	zo;ug yb;ku xx;gg zi;aa bu;ad ts;kk
+楯佑一	dp;md yb;ry yi;aa
+再次生活在悲傷世界	zl;aa ci;dq ug;na ho;du zl;ut bz;xf uh;ry ui;ca jx;tj
+天空與海洋與其類	tm;ad ks;xg yu;ba hl;dm yh;dy yu;ba qi;ba lz;yl
+新世界的天空	xn;jq ui;ca jx;tj de;bu tm;ad ks;xg
+自轉	zi;pa vr;iv
+啊啊神明大人您啊	aa;ka aa;ka uf;uu my;oo da;ad rf;pd nn;xn aa;ka
+贗品玩偶	yj;bn pn;kk wj;wy ou;ry
+快住手	ky;xd vu;rv ub;pa
+鐵鏽的女王機兵	tx;jg xq;js de;bu nv;aa wh;aa ji;mj by;qb
+玖門宗馬	jq;wj mf;aa zs;bu ma;ah
+如夢心境	ru;nk mg;cx xn;dd jy;tj
+北岡那之	bz;ag gh;ku na;el vi;dd
+班恩的巡守鄉	bj;dw en;xy de;bu xp;zi ub;bc xd;el
+風雪刀客	fg;ji xt;yx dk;gp ke;bg
+高山百合子	gk;wk uj;aa bl;ab he;rk zi;aa
+曾凡可玉	cg;ob fj;jd ke;dk yu;wd
+世點彩	ui;ca dm;hv cl;pc
+焰獄魔人	yj;hj yu;qq mo;gm rf;pd
+我們的回合	wo;pd mf;rm de;bu hv;kk he;rk
+永恆的慶典日	ys;dd hg;xa de;bu qy;gw dm;ba ri;aa
+砍柴佬	kj;uq il;mc lk;rl
+泰龍羅素	tl;uf ls;lg lo;sv su;sf
+黑崎信	hz;ha qi;uq xn;ry
+中之森文子	vs;aa vi;dd sf;ml wf;wi zi;aa
+別孤立我	bx;dd gu;zg li;da wo;pd
+斐恩	fz;wf en;xy
+查克奧特曼	ia;md ke;eg ao;db te;ns mj;oy
+迷茫即光芒	mi;zm mh;cw ji;eg gd;ea mh;cw
+你是最棒的	ni;re ui;op zv;oq bh;mf de;bu
+奈奇的大冒險	nl;du qi;dk de;bu da;ad mk;oo xm;eq
+邪惡小鬼和被引導的勇者	xx;ey ee;xy xc;ad gv;pd he;hk bz;yp yn;ga dk;cd de;bu ys;ly ve;ol
+長出翅膀的理由	vh;ad iu;aa ii;yv bh;op de;bu li;wl yb;aa
+機關	ji;mj gr;ma
+婦人啓門	fu;nj rf;pd qi;kw mf;aa
+圖愛兔	tu;kh ai;xw tu;dd
+超力戰隊王連者	ik;zv li;gp vj;gd dv;eu wh;aa lm;zi ve;ol
+魔血劍姬	mo;gm xt;pa jm;dq ji;ni
+國泰航空	go;kh tl;uf hh;vk ks;xg
+神崎柊	uf;uu qi;uq vs;md
+八十島虎鮫	ba;pd ui;aa dk;nu hu;hj jc;yj
+溫柔魔法的用途	wf;dm rb;mm mo;gm fa;dq de;bu ys;kf tu;zy
+露米埃爾	lu;yl mi;dd ai;tu er;ay
+曳爾沐	ye;ap er;ay mu;dm
+須藤絢深	xu;py tg;ct xr;sx uf;dm
+直播雜談話題	vi;uq bo;ff za;vm tj;yy hw;yu ti;uy
+蕭秋子	xc;cs qq;hh zi;aa
+神的恐怖主義	uf;uu de;bu ks;xg bu;xb vu;dw yi;yw
+鍵結	jm;jj jx;sj
+都田和志	db;ev tm;aa he;hk vi;xu
+未竟之書	wz;ex jy;le vi;dd uu;oy
+帶本姑娘去凡塵吧	dl;jb bf;aa gu;ng nd;nl qu;ts fj;jd if;tl ba;kb
+美聯航打人事件	mz;dy lm;ea hh;vk da;fd rf;pd ui;aa jm;rn
+艾瑪弗斯特	ai;ci ma;wm fu;aa si;jq te;ns
+金肥玉肉	jn;ra fz;ob yu;wd rb;ad
+銀摩竭	yn;jg mo;um jx;lh
+陸雪琪	lu;et xt;yx qi;wq
+達妮卡	da;zy ni;nn ka;ub
+氫恐龍	qy;qg ks;xg ls;lg
+毛茸茸即正義	mk;pg rs;ce rs;ce ji;eg vg;av yi;yw
+出版編輯	iu;aa bj;pf bm;sb ji;ie
+星炬不熄	xy;ou ju;hj bu;ad xi;hx
+金吉兒	jn;ra ji;ku er;ej
+光之石礫	gd;ea vi;dd ui;kp li;ul
+以我之名	yi;rd wo;pd vi;dd my;xk
+條件勝利卡	tc;rt jm;rn ug;lf li;hd ka;ub
+王逸晨	wh;aa yi;zt if;oi
+不喫不行啊	bu;ad ii;kq bu;ad xy;xi aa;ka
+川澄櫻翔	ir;pa ig;dd yy;my xd;yy
+茉理大小姐	mo;cm li;wl da;ad xc;ad jx;nq
+埃爾芙	ai;tu er;ay fu;cf
+海蕾	hl;dm lz;cl
+二木艾莉娜	er;aa mu;ad ai;ci li;cl na;nn
+寶牌寶牌傳說	bk;bb pl;pb bk;bb pl;pb ir;rv uo;yd
+陽戈	yh;ey ge;ad
+明晰記憶	my;oo xi;ox ji;yj yi;xy
+奧特次元卡片	ao;db te;ns ci;dq yr;aw ka;ub pm;pa
+極樂歡愉緣日和	ji;mj le;my hr;qv yu;xy yr;st ri;aa he;hk
+爲月亮與太陽獻上祝福	wz;vh yt;pa ld;wj yu;ba tl;dd yh;ey xm;qg uh;aa vu;ux fu;uf
+金闕	jn;ra qt;mj
+魔王驅動器	mo;gm wh;aa qu;mq ds;lv qi;kk
+艾達的幻境	ai;ci da;zy de;bu hr;yg jy;tj
+鴇羽巧海	bk;nu yu;xx qc;gk hl;dm
+恆久的宇宙	hg;xa jq;pd de;bu yu;by vb;by
+天馬航空	tm;ad ma;ah hh;vk ks;xg
+德沃夏克	de;xx wo;dy xw;wz ke;eg
+黑井多飛岡	hz;ha jy;aa do;xx fz;ff gh;ku
+霧非	wu;yw fz;aa
+壞女人	hy;th nv;aa rf;pd
+先進醫療和魔法沒兩樣	xm;ne jn;zv yi;yu lc;bl he;hk mo;gm fa;dq mz;du ld;ar yh;my
+肥貓多思	fz;ob mk;vm do;xx si;xt
+籠夢禍津神	ls;vl mg;cx ho;ug jn;dy uf;uu
+荼蘼	tu;cy mi;cm
+聖希婭德	ug;wk xi;ib ya;ny de;xx
+哭泣的惡魔	ku;kq qi;dl de;bu ee;xy mo;gm
+戀祝星七	lm;xs vu;ux xy;ou qi;ag
+露娜與色慾的孤島	lu;yl na;nn yu;ba se;db yu;xy de;bu gu;zg dk;nu
+花崎瑪芙爾	hw;ch qi;uq ma;wm fu;cf er;ay
+夢紅樓	mg;cx hs;sg lb;ml
+好喜歡親親	hk;nz xi;uk hr;qv qn;jq qn;jq
+冬青屏障	ds;wd qy;of py;ub vh;ev
+塔吉多	ta;td ji;ku do;xx
+超常	ik;zv ih;jk
+瑪莉娜	ma;wm li;cl na;nn
+就這樣就好	jq;yj ve;zy yh;my jq;yj hk;nz
+左上角直升機定律	zo;ug uh;aa jc;dy vi;uq ug;pc ji;mj dy;bp lv;xy
+妮絲維奇	ni;nn si;ss wz;sv qi;dk
+龍宮寺心葉	ls;lg gs;bl si;ct xn;dd ye;cm
+嫉惡箭	ji;nj ee;xy jm;vq
+佩斯塔	pz;rb si;jq ta;td
+行鈴	xy;xi ly;jl
+創意咖啡店物語	id;dc yi;xy ka;kj fz;kf dm;gv wu;nw yu;yw
+異世界魔法少女	yi;tg ui;ca jx;tj mo;gm fa;dq uk;xp nv;aa
+千萬丈塔踏破錄	qm;pa wj;cy vh;ad ta;td ta;zt po;up lu;jl
+雷彭博	lz;yt pg;pd bo;uc
+伊東雛子	yi;ry ds;ad iu;vc zi;aa
+愁醴	ib;xq li;yd
+黑龍義犬	hz;ha ls;lg yi;yw qr;dd
+愛敬由紀子	ai;xw jy;wg yb;aa ji;sj zi;aa
+梵醺兒	fj;mf xp;yx er;ej
+姬之崎櫻子今天依然惹人憐愛	ji;ni vi;dd qi;uq yy;my zi;aa jn;ra tm;ad yi;ry rj;hq re;xr rf;pd lm;xl ai;xw
+海倫娜的詩篇	hl;dm lp;rl na;nn de;bu ui;ys pm;vb
+畢業家族	bi;aa ye;yl jw;bu zu;fu
+青春汽水	qy;of ip;of qi;dq uv;ad
+西芙莉雅晨風塔蘭黛林	xi;aa fu;cf li;cl ya;vy if;oi fg;ji ta;td lj;cj dl;hd ln;mm
+得快點逃纔行	de;xc ky;xd dm;hv tk;zv cl;si xy;xi
+珀塞特	po;wb sl;tb te;ns
+米龍二代	mi;dd ls;lg er;aa dl;ry
+蕭未影	xc;cs wz;ex yy;pj
+敦澤誠	dp;wx ze;dx ig;yi
+神話驅動器	uf;uu hw;yu qu;mq ds;lv qi;kk
+雨色回憶	yu;ad se;db hv;kk yi;xy
+躍然世界	yt;zd rj;hq ui;ca jx;tj
+佩吉奧古斯塔	pz;rb ji;ku ao;db gu;uk si;jq ta;td
+火宴	ho;dd yj;bn
+食夢貘與惡夢之子	ui;rl mg;cx mo;vm yu;ba ee;xy mg;cx vi;dd zi;aa
+綺華唯	qi;sq hw;ca wz;kv
+鬧春宵	nk;du ip;of xc;bx
+瑪蓮必勝	ma;wm lm;cl bi;dd ug;lf
+莉貝雷利奧	li;cl bz;ob lz;yt li;hd ao;db
+尊貴領域	zp;cq gv;bg ly;yl yu;th
+讓鯊魚開心的時間	rh;yx ua;yu yu;dh kl;mk xn;dd de;bu ui;os jm;mo
+加勃拉	jw;lk bo;lb la;fl
+伏僵塔黃	fu;rq jd;rj ta;td hd;cb
+禍魂朧夜	ho;ug hp;gy ls;ol ye;wd
+青木辰子	qy;of mu;ad if;iy zi;aa
+赫德嘉	he;ii de;xx jw;uj
+一點都不可愛	yi;aa dm;hv db;ev bu;ad ke;dk ai;xw
+米米諾	mi;dd mi;dd no;yr
+田中實	tm;aa vs;aa ui;bg
+朱厭	vu;pw yj;iq
+屬於我色彩閃耀的日子	uu;uu yu;fd wo;pd se;db cl;pc uj;mr yk;gd de;bu ri;aa zi;aa
+夢幻模擬戰手遊	mg;cx hr;yg mo;mm ni;fy vj;gd ub;pa yb;zy
+灰島銀華	hv;hu dk;nu yn;jg hw;ca
+第三次勝機	di;vp sj;aa ci;dq ug;lf ji;mj
+菲萊城	fz;cf ll;cl ig;ti
+總羽湊	zs;sc yu;xx cb;dz
+伊東悠人	yi;ry ds;ad yb;xw rf;pd
+維珍大西洋航空	wz;sv vf;wp da;ad xi;aa yh;dy hh;vk ks;xg
+五十嵐色葉	wu;aa ui;aa lj;uf se;db ye;cm
+薇奧拉諾倫	wz;cw ao;db la;fl no;yr lp;rl
+小野正利	xc;ad ye;ly vg;av li;hd
+月季院	yt;pa ji;hz yr;ew
+雪妖女	xt;yx yk;ny nv;aa
+極室	ji;mj ui;bv
+職業棒球之魂	vi;eg ye;yl bh;mf qq;wq vi;dd hp;gy
+妮可羅賓	ni;nn ke;dk lo;sv bn;bb
+海千	hl;dm qm;pa
+舊夢凋零的百合	jq;cj mg;cx dc;dv ly;yl de;bu bl;ab he;rk
+基利	ji;tq li;hd
+貓是貓的貓	mk;vm ui;op mk;vm de;bu mk;vm
+小金萌智子	xc;ad jn;ra mg;cm vi;ov zi;aa
+戀愛細胞	lm;xs ai;xw xi;st bk;ob
+怪獸鑰匙	gy;xu ub;qu yk;jc ui;bu
+職業球團	vi;eg ye;yl qq;wq tr;kv
+龍繪	ls;lg hv;sh
+網槍	wh;sw qd;mc
+優葉	yb;rw ye;cm
+阿狼彼得	aa;ek lh;ql bi;xp de;xc
+小小的故事	xc;ad xc;ad de;bu gu;wg ui;aa
+吸金磁	xi;kj jn;ra ci;uz
+花木優香	hw;ch mu;ad yb;rw xd;ho
+八重山吹機關	ba;pd is;pa uj;aa iv;kq ji;mj gr;ma
+圓滿家庭的人妻被女兒的朋友迷得神魂顛倒的故事	yr;ky mj;dr jw;bu ty;gt de;bu rf;pd qi;na bz;yp nv;aa er;ej de;bu pg;oo yb;yu mi;zm de;xc uf;uu hp;gy dm;yv dk;rd de;bu gu;wg ui;aa
+因爲我啊	yn;kd wz;vh wo;pd aa;ka
+早晨的歌	zk;ou if;oi de;bu ge;qg
+斷續	dr;ja xu;sm
+青園瀨奈	qy;of yr;ky ll;dl nl;du
+凱姆爾人	kl;jq mu;nm er;ay rf;pd
+野村道子	ye;ly cp;mc dk;zu zi;aa
+百鬼夜王	bl;ab gv;pd ye;wd wh;aa
+低電量女孩	di;rd dm;yd ld;ol nv;aa hl;zh
+酒匂雫	jq;dy xs;gb na;yx
+夏之雨	xw;wz vi;dd yu;ad
+緹莉婭	ti;su li;cl ya;ny
+星光相匯午夜派對	xy;ou gd;ea xd;mo hv;dv wu;ru ye;wd pl;dp dv;ct
+瑞生優菜	rv;we ug;na yb;rw cl;cc
+反照即悖論	fj;py vk;hv ji;eg bz;xb lp;yl
+變身電器街	bm;ws uf;pp dm;yd qi;kk jx;xg
+譬如我	pi;yb ru;nk wo;pd
+羅頓	lo;sv dp;yt
+妮夏	ni;nn xw;wz
+將棋第一	jd;pc qi;mq di;vp yi;aa
+阿琳	aa;ek ln;wl
+變身女主角	bm;ws uf;pp nv;aa vu;dw jt;dy
+精英	jy;mq yy;cy
+時貞	ui;os vf;bb
+矢間文歌	ui;rd jm;mo wf;wi ge;qg
+和尾守積美希共度奇幻日常	he;hk wz;um ub;bc ji;hz mz;dy xi;ib gs;cb du;gy qi;dk hr;yg ri;aa ih;jk
+護妻	hu;yh qi;na
+小魚機	xc;ad yu;dh ji;mj
+真央君與魅魔女僕	vf;uj yh;ad jp;ky yu;ba mz;gw mo;gm nv;aa pu;rp
+黑暗格麗喬奧特曼	hz;ha an;oy ge;mg li;ll qc;ph ao;db te;ns mj;oy
+赤坂君	ii;tb bj;tf jp;ky
+暗影豌豆射手	an;oy yy;pj wj;dw db;aa ue;cu ub;pa
+定玄	dy;bp xr;wy
+總有一天大家一起實現	zs;sc yb;ou yi;aa tm;ad da;ad jw;bu yi;aa qi;zj ui;bg xm;wj
+追尋	vv;zv xp;ck
+常青樹	ih;jk qy;of uu;mc
+碎花	sv;uz hw;ch
+古坂未依	gu;uk bj;tf wz;ex yi;ry
+溫格拉克	wf;dm ge;mg la;fl ke;eg
+希多拉	xi;ib do;xx la;fl
+木星在相戀	mu;ad xy;ou zl;ut xd;mo lm;xs
+王者萬象棋	wh;aa ve;ol wj;cy xd;du qi;mq
+忌日桑	ji;xj ri;aa sh;mr
+大話西遊聯動	da;ad hw;yu xi;aa yb;zy lm;ea ds;lv
+完全無缺的點子	wj;by qr;rw wu;rh qt;fd de;bu dm;hv zi;aa
+星悅航空	xy;ou yt;xx hh;vk ks;xg
+臀擊	tp;od ji;fu
+肖特朗海頓	xc;xo te;ns lh;ol hl;dm dp;yt
+羣青日和	qp;yj qy;of ri;aa he;hk
+唯獨不會選擇你	wz;kv du;qu bu;ad hv;ro xr;zx ze;fx ni;re
+新田和彥	xn;jq tm;aa he;hk yj;pi
+玄全	xr;wy qr;rw
+鎖暝	so;jb my;om
+默爾索的母親	mo;hq er;ay so;sb de;bu mu;vd qn;jq
+敵我	di;wd wo;pd
+吉野妮可	ji;ku ye;ly ni;nn ke;dk
+機械	ji;mj xx;mj
+三幻魔殉教者	sj;aa hr;yg mo;gm xp;dx jc;wx ve;ol
+赤紅魔王	ii;tb hs;sg mo;gm wh;aa
+小木	xc;ad mu;ad
+地獄槍	di;ty yu;qq qd;mc
+愛洛雯	ai;xw lo;dg wf;yw
+暴風爆矢槍	bk;ou fg;ji bk;hb ui;rd qd;mc
+雷志成	lz;yt vi;xu ig;gg
+屠夫不虛浮	tu;uv fu;ad bu;ad xu;hy fu;df
+時間跳躍的你來自昨日	ui;os jm;mo tc;zv yt;zd de;bu ni;re ll;ad zi;pa zo;ov ri;aa
+火流星	ho;dd lq;di xy;ou
+休伊	xq;rm yi;ry
+飛翠	fz;ff cv;yz
+覗怪	si;js gy;xu
+和泉環那	he;hk qr;ub hr;wh na;el
+循環戰役	xp;xd hr;wh vj;gd yi;xu
+休琪赫蒙德	xq;rm qi;wq he;ii mg;cm de;xx
+玄翎謠	xr;wy ly;yl yk;yf
+重要參考人偵探	vs;pa yk;xn cj;sp kk;lk rf;pd vf;rv tj;fm
+高野零	gk;wk ye;ly ly;yl
+祥子家的晚餐	xd;uy zi;aa jw;bu de;bu wj;om cj;uy
+筒井光	ts;vt jy;aa gd;ea
+迷況指漱	mi;zm kd;dx vi;fv uu;dq
+烏撒	wu;ph sa;fs
+本多啓吾	bf;aa do;xx qi;kw wu;kw
+櫻井詩央	yy;my jy;aa ui;ys yh;ad
+尾久崎晶	wz;um jq;pd qi;uq jy;oo
+志真木乃香	vi;xu vf;uj mu;ad nl;pg xd;ho
+糖果子彈	th;mt go;tm zi;aa dj;gd
+望月琉璃	wh;wo yt;pa lq;wi li;wl
+奧特聖者緹雅	ao;db te;ns ug;wk ve;ol ti;su ya;vy
+呆瓜小賊	dl;km gw;pd xc;ad zz;br
+茂木朝	mk;cw mu;ad ik;ou
+傑森杜瓦	jx;rj sf;ml du;mt wa;ad
+冥卡	my;bl ka;ub
+鬼斬客	gv;pd vj;ji ke;bg
+呂壹	lv;kk yi;ud
+空野驅	ks;xg ye;ly qu;mq
+說教	uo;yd jc;wx
+摸魚事務所	mo;fm yu;dh ui;aa wu;mw so;hj
+伊吹橙真	yi;ry iv;kq ig;md vf;uj
+勇氣的振翅信號	ys;ly qi;qm de;bu vf;fi ii;yv xn;ry hk;hh
+瓊杵	qs;ww iu;mw
+貓咪拯救世界	mk;vm mi;km vg;fi jq;wq ui;ca jx;tj
+未被蟲蝕	wz;ex bz;yp is;ii ui;ui
+夢色追隨者	mg;cx se;db vv;zv sv;es ve;ol
+手繩	ub;pa ug;sm
+虎先生	hu;hj xm;ne ug;na
+老根頭	lk;lb gf;mg tb;yd
+藤壺	tg;ct hu;ua
+菈比	la;cl bi;bb
+黛蕾拉	dl;hd lz;cl la;fl
+仁木安娜	rf;re mu;ad an;bn na;nn
+紅魔族的優點	hs;sg mo;gm zu;fu de;bu yb;rw dm;hv
+天道光	tm;ad dk;zu gd;ea
+妮特	ni;nn te;ns
+卡歐斯奧特曼	ka;ub ou;qq si;jq ao;db te;ns mj;oy
+棋盤	qi;mq pj;mb
+董家軍集合	ds;cv jw;bu jp;bi ji;vm he;rk
+娜卡朗博曼	na;nn ka;ub lh;ol bo;uc mj;oy
+特洛伊工業	te;ns lo;dg yi;ry gs;aa ye;yl
+三幻魔操世者	sj;aa hr;yg mo;gm ck;fz ui;ca ve;ol
+大頭釘部隊	da;ad tb;yd dy;jd bu;ek dv;eu
+貪心地收下聖誕夜的禮物	tj;bj xn;dd di;ty ub;wj xw;ab ug;wk dj;yy ye;wd de;bu li;ud wu;nw
+蓋爾蘭提斯	gl;ch er;ay lj;cj ti;fu si;jq
+當鋪千金的珠寶盒	dh;tk pu;jf qm;pa jn;ra de;bu vu;wv bk;bb he;mh
+越冰船	yt;zy by;du ir;vk
+尾道文彌	wz;um dk;zu wf;wi mi;ge
+再世權臣	zl;aa ui;ca qr;mv if;aa
+魔法少女推活中	mo;gm fa;dq uk;xp nv;aa tv;fv ho;du vs;aa
+虛擬女僕	xu;hy ni;fy nv;aa pu;rp
+藤宮凜音	tg;ct gs;bl ln;db yn;lo
+阿西歐	aa;ek xi;aa ou;qq
+李師師	li;mz ui;vb ui;vb
+艾琳娜	ai;ci ln;wl na;nn
+貝絲奧特曼	bz;ob si;ss ao;db te;ns mj;oy
+同好	ts;kk hk;nz
+羅寇	lo;sv kb;bp
+愛莉莎西亞斯	ai;xw li;cl ua;cu xi;aa ya;aa si;jq
+青白歌謠大戰	qy;of bl;pa ge;qg yk;yf da;ad vj;gd
+香頌	xd;ho ss;yg
+米龍一代	mi;dd ls;lg yi;aa dl;ry
+備受虐待的歌姬聖女被救過一命的王子殿下溺愛	bz;ry ub;vy nt;ha dl;xs de;bu ge;qg ji;ni ug;wk nv;aa bz;yp jq;wq go;zg yi;aa my;re de;bu wh;aa zi;aa dm;ug xw;ab ni;dr ai;xw
+網手槍	wh;sw ub;pa qd;mc
+釉中月	yb;py vs;aa yt;pa
+直到明天	vi;uq dk;dv my;oo tm;ad
+伊勢新十郎	yi;ry ui;lv xn;jq ui;aa lh;el
+敗犬賦格	bl;wb qr;dd fu;bw ge;mg
+傑克皇	jx;rj ke;eg hd;bw
+南佳凜	nj;ua jw;rg ln;db
+安雅諾琳	an;bn ya;vy no;yr ln;wl
+獸之理	ub;qu vi;dd li;wl
+蘭香子	lj;cj xd;ho zi;aa
+傑拉斯	jx;rj la;fl si;jq
+高橋美空	gk;wk qc;mq mz;dy ks;xg
+羅伊的多重敘事	lo;sv yi;ry de;bu do;xx vs;pa xu;wy ui;aa
+瑪莉亞貝爾	ma;wm li;cl ya;aa bz;ob er;ay
+羅迪亞之翼	lo;sv di;zy ya;aa vi;dd yi;yg
+冢原麻衣子	vs;bd yr;ix ma;gl yi;dd zi;aa
+小鯨	xc;ad jy;yj
+甜心治療師	tm;ug xn;dd vi;dt lc;bl ui;vb
+澀井丸拓男	se;ds jy;aa wj;jd to;fu nj;tl
+田中繪琳	tm;aa vs;aa hv;sh ln;wl
+輻射卡賓槍	fu;if ue;cu ka;ub bn;bb qd;mc
+芙蕾德莉卡古恩希爾德	fu;cf lz;cl de;xx li;cl ka;ub gu;uk en;xy xi;ib er;ay de;xx
+聽光擺佈的猜拳	ty;ex gd;ea bl;fb bu;rb de;bu cl;qq qr;uf
+拉烏爾巴蒂斯塔	la;fl wu;ph er;ay ba;ag di;cd si;jq ta;td
+懷舊經典版卡	hy;xh jq;cj jy;sg dm;ba bj;pf ka;ub
+耀眼的勇氣	yk;gd yj;og de;bu ys;ly qi;qm
+山師芽吹	uj;aa ui;vb ya;cy iv;kq
+酒鬼女神的酒詭	jq;dy gv;pd nv;aa uf;uu de;bu jq;dy gv;yw
+早倉舞衣	zk;ou ch;rk wu;rf yi;dd
+藍原瑞穗	lj;cj yr;ix rv;we sv;hh
+暗之力	an;oy vi;dd li;gp
+艾塢	ai;ci wu;tw
+極限戰場	ji;mj xm;eg vj;gd ih;ty
+仲村創	vs;rv cp;mc id;dc
+陳美迪	if;ed mz;dy di;zy
+工藤真實	gs;aa tg;ct vf;uj ui;bg
+斬騎	vj;ji qi;mq
+柏田日和	bl;mb tm;aa ri;aa he;hk
+若是化作星辰	ro;cy ui;op hw;rb zo;rv xy;ou if;iy
+初旬	iu;yd xp;go
+豪威爾	hk;ub wz;gn er;ay
+幻界	hr;yg jx;tj
+澳洲航空	ao;da vb;dv hh;vk ks;xg
+童貞	ts;ll vf;bb
+電弧步槍	dm;yd hu;gg bu;vx qd;mc
+屬於我的童話	uu;uu yu;fd wo;pd de;bu ts;ll hw;yu
+北原鏡華	bz;ag yr;ix jy;jj hw;ca
+漫畫章節	mj;dm hw;ya vh;lz jx;vj
+埃米爾的樊籠	ai;tu mi;dd er;ay de;bu fj;dm ls;vl
+超輕水合龍	ik;zv qy;ig uv;ad he;rk ls;lg
+埃隆	ai;tu ls;eu
+未來的足跡	wz;ex ll;ad de;bu zu;kv ji;zy
+辛刻萊德沃夏克	xn;lu ke;dh ll;cl de;xx wo;dy xw;wz ke;eg
+加賀美陸	jw;lk he;bj mz;dy lu;et
+辭青	ci;xy qy;of
+矢式百春	ui;rd ui;gy bl;ab ip;of
+露臀	lu;yl tp;od
+地獄燃燒者	di;ty yu;qq rj;hr uk;hy ve;ol
+千問大小姐	qm;pa wf;mk da;ad xc;ad jx;nq
+米婭雷克斯	mi;dd ya;ny lz;yt ke;eg si;jq
+黑影衛兵	hz;ha yy;pj wz;xw by;qb
+不可思議的風	bu;ad ke;dk si;xt yi;yy de;bu fg;ji
+異病偵探	yi;tg by;bb vf;rv tj;fm
+自動槍	zi;pa ds;lv qd;mc
+花千笑	hw;ch qm;pa xc;vy
+宮澤翠	gs;bl ze;dx cv;yz
+佐倉井真響	zo;rz ch;rk jy;aa vf;uj xd;yx
+如果成語是一羣喵	ru;nk go;tm ig;gg yu;yw ui;op yi;aa qp;yj mc;km
+葉有燈	ye;cm yb;ou dg;hd
+赤沼蓮	ii;tb vk;dv lm;cl
+忒拉拉	te;xy la;fl la;fl
+阿噓	aa;ek xu;kx
+上巳節	uh;aa si;ag jx;vj
+前代	qm;qd dl;ry
+魚丸	yu;dh wj;jd
+幽靈列車	yb;uy ly;wl lx;dd ie;aa
+肱二頭肌	gs;oh er;aa tb;yd ji;oj
+暗影莢蘭	an;oy yy;pj jw;cj lj;cj
+繭森結	jm;ci sf;ml jx;sj
+塞琪	sl;tb qi;wq
+多巴胺	do;xx ba;ag an;oa
+迎羽織	yy;ze yu;xx vi;sg
+金晴	jn;ra qy;oq
+約瑟夫的永恆園	yt;su se;wb fu;ad de;bu ys;dd hg;xa yr;ky
+特殊含義名字	te;ns uu;dv hj;rk yi;yw my;xk zi;bz
+宮木南美	gs;bl mu;ad nj;ua mz;dy
+痛苦摯愛	ts;by ku;cg vi;uv ai;xw
+晨星與海	if;oi xy;ou yu;ba hl;dm
+阮燕語	rr;ey yj;ch yu;yw
+西八兔子	xi;aa ba;pd tu;dd zi;aa
+獻給因悲傷而失眠的夜晚	xm;qg gz;sh yn;kd bz;xf uh;ry er;aa ui;pf mm;om de;bu ye;wd wj;om
+魔法騎士	mo;gm fa;dq qi;mq ui;aa
+村田綾香	cp;mc tm;aa ly;sl xd;ho
+早生	zk;ou ug;na
+布魯頓	bu;ju lu;yo dp;yt
+斯泰茜	si;jq tl;uf qm;cx
+永恆摯契	ys;dd hg;xa vi;uv qi;dd
+冰浦永遠	by;du pu;df ys;dd yr;zy
+千問娘	qm;pa wf;mk nd;nl
+高倉胡桃	gk;wk ch;rk hu;og tk;mv
+樂桃航空	le;my tk;mv hh;vk ks;xg
+絲薇蒂	si;ss wz;cw di;cd
+聯盟扶貧委員會	lm;ea mg;mm fu;ff pn;bf wz;hn yr;kb hv;ro
+姜雅賢	jd;ny ya;vy xm;by
+黃靜秀	hd;cb jy;qv xq;hn
+末永香乃	mo;ad ys;dd xd;ho nl;pg
+絲卡蕾特	si;ss ka;ub lz;cl te;ns
+真是無情	vf;uj ui;op wu;rh qy;xq
+瑞亞	rv;we ya;aa
+維吉	wz;sv ji;ku
+中村聰	vs;aa cp;mc cs;ec
+強德拉	qd;gi de;xx la;fl
+倪玉娟	ni;re yu;wd jr;no
+淚之河	lz;dl vi;dd he;dk
+知柔	vi;ku rb;mm
+點亮奇遇時刻	dm;hv ld;wj qi;dk yu;zy ui;os ke;dh
+搞半天原來要自己拼	gk;fg bj;bf tm;ad yr;ix ll;ad yk;xn zi;pa ji;ag pn;fb
+草莓王子	ck;cz mz;cm wh;aa zi;aa
+地獄處刑者	di;ty yu;qq iu;hi xy;dk ve;ol
+妮娜王	ni;nn na;nn wh;aa
+隨緣姐弟	sv;es yr;st jx;nq di;bp
+菅野一	jm;cg ye;ly yi;aa
+以諾	yi;rd no;yr
+斯夫拉	si;jq fu;ad la;fl
+裝作人的小孩	vd;yv zo;rv rf;pd de;bu xc;ad hl;zh
+八奈見乘兒	ba;pd nl;du jm;oe ig;pb er;ej
+喬納森布洛	qc;ph na;sn sf;ml bu;ju lo;dg
+不可思議	bu;ad ke;dk si;xt yi;yy
+安倍彩野夏	an;bn bz;rk cl;pc ye;ly xw;wz
+絕對會的	jt;sb dv;ct hv;ro de;bu
+炎禮	yj;hh li;ud
+伊德	yi;ry de;xx
+熱力學溫度娘	re;hv li;gp xt;zb wf;dm du;gy nd;nl
+阿芙蘿	aa;ek fu;cf lo;cl
+可可西蒙	ke;dk ke;dk xi;aa mg;cm
+追釵奇緣	vv;zv il;ji qi;dk yr;st
+夢限大健身部	mg;cx xm;eg da;ad jm;rj uf;pp bu;ek
+池端隆史	ii;dy dr;le ls;eu ui;ki
+皮納塔和我	pi;ad na;sn ta;td he;hk wo;pd
+砝碼	fa;uq ma;um
+百目鬼劍	bl;ab mu;aa gv;pd jm;dq
+文字化化	wf;wi zi;bz hw;rb hw;rb
+奧爾嘉弗拉基米羅夫娜捷列什科娃	ao;db er;ay jw;uj fu;aa la;fl ji;tq mi;dd lo;sv fu;ad na;nn jx;fj lx;dd uf;ru ke;hd wa;ng
+依然能聽見微弱的歌聲	yi;ry rj;hq ng;sb ty;ex jm;oe wz;xw ro;gd de;bu ge;qg ug;eq
+桶屋	ts;my wu;uv
+內特	nz;kr te;ns
+結城奈緒	jx;sj ig;ti nl;du xu;sv
+羅莎曼德	lo;sv ua;cu mj;oy de;xx
+絕對主角	jt;sb dv;ct vu;dw jt;dy
+他化自在天魔咒	ta;ry hw;rb zi;pa zl;ut tm;ad mo;gm vb;kj
+化爲夏日	hw;rb wz;vh xw;wz ri;aa
+森本美千代	sf;ml bf;aa mz;dy qm;pa dl;ry
+小田杏樹	xc;ad tm;aa xy;mk uu;mc
+加賀美結	jw;lk he;bj mz;dy jx;sj
+露西婭卡米諾斯	lu;yl xi;aa ya;ny ka;ub mi;dd no;yr si;jq
+漆黑的豹戰士	qi;dq hz;ha de;bu bk;vu vj;gd ui;aa
+不要說這些讓叔叔覺得自己很老的話	bu;ad yk;xn uo;yd ve;zy xx;ec rh;yx uu;yx uu;yx jt;jb de;xc zi;pa ji;ag hf;xg lk;lb de;bu hw;yu
+智械危機	vi;ov xx;mj wz;de ji;mj
+九龍	jq;py ls;lg
+張悌	vh;gi ti;xd
+成爲公主的條件	ig;gg wz;vh gs;sb vu;dw de;bu tc;rt jm;rn
+魔男伊奇	mo;gm nj;tl yi;ry qi;dk
+追尋星辰	vv;zv xp;ck xy;ou if;iy
+月玲瓏配音社	yt;pa ly;wl ls;wl pz;yj yn;lo ue;ut
+少女之劍	uk;xp nv;aa vi;dd jm;dq
+鐵火超廚神	tx;jg ho;dd ik;zv iu;gc uf;uu
+太陽與月亮的輪舞曲	tl;dd yh;ey yu;ba yt;pa ld;wj de;bu lp;il wu;rf qu;aa
+若槻兼吉	ro;cy gv;mg jm;qd ji;ku
+用理論武裝	ys;kf li;wl lp;yl wu;vy vd;yv
+三是無應神	sj;aa ui;op wu;rh yy;xv uf;uu
+貝亞	bz;ob ya;aa
+篠岡美沙	xc;vt gh;ku mz;dy ua;du
+美國聯合航空	mz;dy go;kh lm;ea he;rk hh;vk ks;xg
+完美勁敵	wj;by mz;dy jy;lg di;wd
+哥爾頓	ge;kd er;ay dp;yt
+山明	uj;aa my;oo
+熊非熊	xs;hn fz;aa xs;hn
+怪獸次元卡片	gy;xu ub;qu ci;dq yr;aw ka;ub pm;pa
+可琳斯娜德沃夏克	ke;dk ln;wl si;jq na;nn de;xx wo;dy xw;wz ke;eg
+麗麗艾	li;ll li;ll ai;ci
+橘櫻	ju;mk yy;my
+塔拉西蒙	ta;td la;fl xi;aa mg;cm
+南井巴	nj;ua jy;aa ba;ag
+樂蒂	le;my di;cd
+情之華	qy;xq vi;dd hw;ca
+強迫	qd;gi po;zb
+切札	qx;dq va;mg
+美膳佳來	mz;dy uj;ou jw;rg ll;ad
+開水工作室	kl;mk uv;ad gs;aa zo;rv ui;bv
+偏分	pm;rb ff;bd
+屬性反斥作用	uu;uu xy;xu fj;py ii;jd zo;rv ys;kf
+海堂綿	hl;dm th;tk mm;sb
+伊院知莉	yi;ry yr;ew vi;ku li;cl
+汐月星語工作室	xi;dx yt;pa xy;ou yu;yw gs;aa zo;rv ui;bv
+村重結月	cp;mc vs;pa jx;sj yt;pa
+秋音棠	qq;hh yn;lo th;mk
+友繪瑪格麗特	yb;yu hv;sh ma;wm ge;mg li;ll te;ns
+小純	xc;ad ip;st
+遼寧娘	lc;zl ny;bd nd;nl
+神自摸	uf;uu zi;pa mo;fm
+險棋	xm;eq qi;mq
+菲律賓航空	fz;cf lv;xy bn;bb hh;vk ks;xg
+仙化靈龍	xm;ru hw;rb ly;wl ls;lg
+與辣妹的不期而遇	yu;ba la;xu mz;nw de;bu bu;ad qi;oq er;aa yu;zy
+澪奈賈妮絲	ly;dl nl;du jw;bx ni;nn si;ss
+在某處再會吧	zl;ut mb;mg iu;hi zl;aa hv;ro ba;kb
+月旅	yt;pa lv;fp
+夜與藍	ye;wd yu;ba lj;cj
+技能形態	ji;fv ng;sb xy;pk tl;xn
+不再生	bu;ad zl;aa ug;na
+美麗的終焉	mz;dy li;ll de;bu vs;sd yj;vh
+魔法少女黑貓	mo;gm fa;dq uk;xp nv;aa hz;ha mk;vm
+文藝真	wf;wi yi;cy vf;uj
+哼着歌的好日子	hg;kh ve;yo ge;qg de;bu hk;nz ri;aa zi;aa
+白坂陽花梨	bl;pa bj;tf yh;ey hw;ch li;ml
+和田京介	he;hk tm;aa jy;wx jx;ra
+某隻貓	mb;mg vi;vy mk;vm
+多洛茜	do;xx lo;dg qm;cx
+古來醫生	gu;uk ll;ad yi;yu ug;na
+日暮茜	ri;aa mu;om qm;cx
+艾妮絲	ai;ci ni;nn si;ss
+中埜音緒	vs;aa ye;tl yn;lo xu;sv
+塗山小玉	tu;tt uj;aa xc;ad yu;wd
+大天狗高天鐵羽	da;ad tm;ad gb;qj gk;wk tm;ad tx;jg yu;xx
+修修寶	xq;rp xq;rp bk;bb
+白夜奏曲	bl;pa ye;wd zb;tf qu;aa
+池田勝	ii;dy tm;aa ug;lf
+爲每一位將軍的勢不可擋	wz;vh mz;rm yi;aa wz;rl jd;pc jp;bi de;bu ui;lv bu;ad ke;dk dh;fd
+數碼寶貝樂源重啓	uu;wl ma;um bk;bb bz;ob le;my yr;dy is;pa qi;kw
+出目川仁	iu;aa mu;aa ir;pa rf;re
+星軌消逝之夜	xy;ou gv;ij xc;dx ui;zv vi;dd ye;wd
+伊藤梨果子	yi;ry tg;ct li;ml go;tm zi;aa
+黑暗艾克斯奧特曼	hz;ha an;oy ai;ci ke;eg si;jq ao;db te;ns mj;oy
+模因生物	mo;mm yn;kd ug;na wu;nw
+創傷	id;dc uh;ry
+小父內涼葉	xc;ad fu;pd nz;kr ld;dj ye;cm
+真名瀨日和	vf;uj my;xk ll;dl ri;aa he;hk
+擾亂王者的棋局	rk;fy lr;gy wh;aa ve;ol de;bu qi;mq ju;uk
+伊斐克	yi;ry fz;wf ke;eg
+美袋命	mz;dy dl;yd my;re
+未來的常磐莊吾	wz;ex ll;ad de;bu ih;jk pj;ub vd;cv wu;kw
+領袖	ly;yl xq;yy
+齊藤雄一	qi;we tg;ct xs;vh yi;aa
+光幕之夏	gd;ea mu;jm vi;dd xw;wz
+世界黎明與半熟仙境	ui;ca jx;tj li;hu my;oo yu;ba bj;bf uu;hu xm;ru jy;tj
+勝利超越之鑰	ug;lf li;hd ik;zv yt;zy vi;dd yk;jc
+彌賽亞引擎	mi;ge sl;bb ya;aa yn;ga qy;uj
+卡邦克魯	ka;ub bh;ef ke;eg lu;yo
+卡拉卡斯	ka;ub la;fl ka;ub si;jq
+韓多兒	hj;wu do;xx er;ej
+陳美咪	if;ed mz;dy mi;km
+感嘆之夢	gj;xx tj;kh vi;dd mg;cx
+茵特格拉	yn;cy te;ns ge;mg la;fl
+解解悶	jx;jn jx;jn mf;mx
+有推無退的愛戀	yb;ou tv;fv wu;rh tv;zg de;bu ai;xw lm;xs
+鏡匠	jy;jj jd;kj
+誰聽	uv;yv ty;ex
+水之江梅	uv;ad vi;dd jd;dg mz;mm
+歌樂妖怪阿羅羅	ge;qg le;my yk;ny gy;xu aa;ek lo;sv lo;sv
+加油加油好朋友	jw;lk yb;dy jw;lk yb;dy hk;nz pg;oo yb;yu
+金時琴子	jn;ra ui;os qn;wj zi;aa
+小刻	xc;ad ke;dh
+娜由塔	na;nn yb;aa ta;td
+鐵血總帥	tx;jg xt;pa zs;sc uy;jv
+馬來西亞航空	ma;ah ll;ad xi;aa ya;aa hh;vk ks;xg
+滅魂	mx;dh hp;gy
+迪士尼閃耀之星	di;zy ui;aa ni;ub uj;mr yk;gd vi;dd xy;ou
+埃米爾貝努瓦	ai;tu mi;dd er;ay bz;ob nu;ln wa;ad
+瑪格那斯威格	ma;wm ge;mg na;el si;jq wz;gn ge;mg
+渺小的我們	mc;dm xc;ad de;bu wo;pd mf;rm
+烏利迪姆	wu;ph li;hd di;zy mu;nm
+衆人拜月	vs;xd rf;pd bl;uf yt;pa
+蒸汽姬	vg;hv qi;dq ji;ni
+盧佛	lu;hm fu;rf
+日常與地球的畫框	ri;aa ih;jk yu;ba di;ty qq;wq de;bu hw;ya kd;mk
+東正教	ds;ad vg;av jc;wx
+華押葛	hw;ca ya;fj ge;ch
+三宅將平	sj;aa vl;bq jd;pc py;aa
+五毒太保	wu;aa du;fm tl;dd bk;rd
+環保恐怖分子	hr;wh bk;rd ks;xg bu;xb ff;bd zi;aa
+星臨者	xy;ou ln;ik ve;ol
+永無鄉假日	ys;dd wu;rh xd;el jw;rj ri;aa
+奪寶獵人	do;dc bk;bb lx;ql rf;pd
+魔藤	mo;gm tg;ct
+次級聯賽	ci;dq ji;sj lm;ea sl;bb
+通往王國之路	ts;zy wh;xv wh;aa go;kh vi;dd lu;zg
+瘋狂水世界	fg;bf kd;qw uv;ad ui;ca jx;tj
+特別救濟委員會	te;ns bx;dd jq;wq ji;dq wz;hn yr;kb hv;ro
+加西虎之助	jw;lk xi;aa hu;hj vi;dd vu;lq
+無論如何都要愛我喵	wu;rh lp;yl ru;nk he;rk db;ev yk;xn ai;xw wo;pd mc;km
+冰淇淋魔法	by;du qi;dq ln;dl mo;gm fa;dq
+小曼	xc;ad mj;oy
+青島刃	qy;of dk;nu rf;dd
+鈴普拉特	ly;jl pu;ob la;fl te;ns
+艾琳娜漢諾威	ai;ci ln;wl na;nn hj;dh no;yr wz;gn
+童霈	ts;ll pz;yp
+院瀨見蒂娜	yr;ew ll;dl jm;oe di;cd na;nn
+捷星日本航空	jx;fj xy;ou ri;aa bf;aa hh;vk ks;xg
+不要綻離啊	bu;ad yk;xn vj;sd li;vl aa;ka
+紫輪美音	zi;sc lp;il mz;dy yn;lo
+雨宮光的愛之深處	yu;ad gs;bl gd;ea de;bu ai;xw vi;dd uf;dm iu;hi
+我家貓貓是女僕	wo;pd jw;bu mk;vm mk;vm ui;op nv;aa pu;rp
+沒熱度的愛	mz;du re;hv du;gy de;bu ai;xw
+蘇溪東吳	su;ch xi;dx ds;ad wu;kd
+饕餮記	tk;uh tx;ut ji;yj
+梁淵	ld;md yr;da
+歐克託帕莉妮婭露塔可可	ou;qq ke;eg to;yq pa;jb li;cl ni;nn ya;ny lu;yl ta;td ke;dk ke;dk
+卡爾漢普頓	ka;ub er;ay hj;dh pu;ob dp;yt
+瀧野智	ls;dl ye;ly vi;ov
+司諾	si;gk no;yr
+清木清	qy;dq mu;ad qy;dq
+餓龍少女的專屬騎士	ee;uw ls;lg uk;xp nv;aa de;bu vr;ac uu;uu qi;mq ui;aa
+小蘑菇	xc;ad mo;cm gu;cg
+性壓抑	xy;xu ya;ty yi;fe
+骰子龍門	tb;gu zi;aa ls;lg mf;aa
+法夕黛	fa;dq xi;pd dl;hd
+墊腳石	dm;tv jc;oq ui;kp
+依蓮娜芙蕾姆	yi;ry lm;cl na;nn fu;cf lz;cl mu;nm
+職業類型	vi;eg ye;yl lz;yl xy;tx
+軌道前方也是今日天空	gv;ij dk;zu qm;qd fh;dg ye;gg ui;op jn;ra ri;aa tm;ad ks;xg
+奇幻迷宮	qi;dk hr;yg mi;zm gs;bl
+情熱主義	qy;xq re;hv vu;dw yi;yw
+蔽膝	bi;cb xi;oq
+心動跳躍	xn;dd ds;lv tc;zv yt;zd
+宇宙兄弟	yu;by vb;by xs;ke di;bp
+高村夕	gk;wk cp;mc xi;pd
+建宮齋字	jm;zy gs;bl vl;qx zi;bz
+橘涼楓	ju;mk ld;dj fg;mf
+替身池	ti;of uf;pp ii;dy
+林莉榭	ln;mm li;cl xx;mu
+凱菲爾	kl;jq fz;cf er;ay
+一一	yi;aa yi;aa
+思凱	si;xt kl;jq
+黑暗捷德奧特曼	hz;ha an;oy jx;fj de;xx ao;db te;ns mj;oy
+閃堂電	uj;mr th;tk dm;yd
+法斯塔夫	fa;dq si;jq ta;td fu;ad
+魔法效果之劍	mo;gm fa;dq xc;wj go;tm vi;dd jm;dq
+真誠未滿	vf;uj ig;yi wz;ex mj;dr
+伊維特	yi;ry wz;sv te;ns
+奇靈	qi;dk ly;wl
+姬野二三	ji;ni ye;ly er;aa sj;aa
+謎團	mi;ym tr;kv
+餘味	yu;uy wz;kw
+這一刻鐘	ve;zy yi;aa ke;dh vs;jt
+星星不願入睡	xy;ou xy;ou bu;ad yr;yy ru;pd uv;oi
+不然我就要喜歡上你了啊	bu;ad rj;hq wo;pd jq;yj yk;xn xi;uk hr;qv uh;aa ni;re le;aa aa;ka
+白之少女與黑之鍊金術師	bl;pa vi;dd uk;xp nv;aa yu;ba hz;ha vi;dd lm;jj jn;ra uu;xu ui;vb
+吉和樹里	ji;ku he;hk uu;mc li;aa
+賽幾傳說	sl;bb ji;yd ir;rv uo;yd
+這裏是萊里	ve;zy li;wy ui;op ll;cl li;aa
+勞里哈波寧	lk;lb li;aa ha;kh bo;dp ny;bd
+向着光之海	xd;pk ve;yo gd;ea vi;dd hl;dm
+就在這裏	jq;yj zl;ut ve;zy li;wy
+拜託了心靈感應	bl;uf to;yq le;aa xn;dd ly;wl gj;xx yy;xv
+利用女人感情這種事我做不到	li;hd ys;kf nv;aa rf;pd gj;xx qy;xq ve;zy vs;hv ui;aa wo;pd zo;rg bu;ad dk;dv
+致我最愛的你	vi;wv wo;pd zv;oq ai;xw de;bu ni;re
+阮咸	rr;ey xm;kg
+埃勒里奎因冒險史	ai;tu lz;lg li;aa kv;dg yn;kd mk;oo xm;eq ui;ki
+雲林院麗良	yp;yy ln;mm yr;ew li;ll ld;dg
+富士爆發	fu;bf ui;aa bk;hb fa;du
+吾野伊萬里	wu;kw ye;ly yi;ry wj;cy li;aa
+增殖的庫里波	zg;tc vi;dv de;bu ku;gi li;aa bo;dp
+發條	fa;du tc;rt
+圓的幾何學	yr;ky de;bu ji;yd he;rk xt;zb
+世界計劃限時開放曲目	ui;ca jx;tj ji;yu hw;dh xm;eg ui;os kl;mk fh;wf qu;aa mu;aa
+天才發明小千金超強的領地改革	tm;ad cl;ap fa;du my;oo xc;ad qm;pa jn;ra ik;zv qd;gi de;bu ly;yl di;ty gl;wj ge;ca
+田向結月	tm;aa xd;pk jx;sj yt;pa
+雲類鷲真奈美	yp;yy lz;yl jq;nj vf;uj nl;du mz;dy
+什麼	uf;ru me;my
+再見了月亮姐姐	zl;aa jm;oe le;aa yt;pa ld;wj jx;nq jx;nq
+雲沛	yp;yy pz;df
+幹員一覽	gj;ug yr;kb yi;aa lj;jl
+真是繞了好大一圈啊	vf;uj ui;op rk;sy le;aa hk;nz da;ad yi;aa qr;kj aa;ka
+土豆花製作組	tu;aa db;aa hw;ch vi;yv zo;rv zu;sq
+餘白之秋	yu;uy bl;pa vi;dd qq;hh
+鰻的鬧鐘	mj;ym de;bu nk;du vs;jt
+對決全球種小鬼	dv;ct jt;dd qr;rw qq;wq vs;hv xc;ad gv;pd
+深優古里亞	uf;dm yb;rw gu;uk li;aa ya;aa
+定製浪漫	dy;bp vi;yv lh;dl mj;dm
+石野亞里沙	ui;kp ye;ly ya;aa li;aa ua;du
+戰術用語	vj;gd uu;xu ys;kf yu;yw
+御芽河阿烏魯	yu;xx ya;cy he;dk aa;ek wu;ph lu;yo
+雲燦	yp;yy cj;hc
+八雲由里花	ba;pd yp;yy yb;aa li;aa hw;ch
+忘記了也沒關係	wh;xw ji;yj le;aa ye;gg mz;du gr;ma xi;rx
+致持續描繪的你	vi;wv ii;fs xu;sm mc;fm hv;sh de;bu ni;re
+雲煙過雨	yp;yy yj;ht go;zg yu;ad
+無法割捨的祈願	wu;rh fa;dq ge;dh ue;fu de;bu qi;uj yr;yy
+一夜之後	yi;aa ye;wd vi;dd hb;xw
+千術	qm;pa uu;xu
+爲了這惹人憐愛的聲音	wz;vh le;aa ve;zy re;xr rf;pd lm;xl ai;xw de;bu ug;eq yn;lo
+松尾	ss;mg wz;um
+神裝戰隊御臨者雅典娜黃	uf;uu vd;yv vj;gd dv;eu yu;xx ln;ik ve;ol ya;vy dm;ba na;nn hd;cb
+丑三	ib;aa sj;aa
+在月夜的庭院裏	zl;ut yt;pa ye;wd de;bu ty;gt yr;ew li;wy
+松鼠一一	ss;mg uu;ju yi;aa yi;aa
+家裏毛茸茸的柴犬靈	jw;bu li;wy mk;pg rs;ce rs;ce de;bu il;mc qr;dd ly;wl
+人生少不了戀愛	rf;pd ug;na uk;xp bu;ad lc;aa lm;xs ai;xw
+花形繩結髮飾	hw;ch xy;pk ug;sm jx;sj fa;ib ui;uj
+畫面中與另一端的你	hw;ya mm;aa vs;aa yu;ba ly;kl yi;aa dr;le de;bu ni;re
+日向朔公	ri;aa xd;pk uo;on gs;sb
+雨後晴女	yu;ad hb;xw qy;oq nv;aa
