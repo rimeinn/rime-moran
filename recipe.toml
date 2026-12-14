@@ -6,7 +6,7 @@ dependencies = [
   "./emoji",
   "./orthography",
   "./components/hybrid",
-  "./components/aux",
+  "./components/fushai",
   "./components/fixed",
   "./components/english",
   "./components/japanese",

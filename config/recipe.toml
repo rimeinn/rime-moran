@@ -1,8 +1,11 @@
 [recipe]
 id = "full"
 dependencies = [
+  "../components/fixed",
+  "../components/sentence",
   "../components/hybrid",
-  "../components/aux",
+  "../components/fushai",
+  "../components/english",
   "../components/japanese",
   "./prelude",
   "./frontend/squirrel",
