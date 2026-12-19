@@ -10,7 +10,7 @@
 
 ---
 name: moran.base
-version: "20261213"
+version: "20261215"
 sort: by_weight
 columns:
   - text
@@ -202056,6 +202056,7 @@ columns:
 粗糠	cu;mq kh;mk	1
 粗粮	cu;mq ld;ml	1185
 粗粝	cu;mq li;ml	200
+粗砺	cu;mq li;ul	300
 粗纱	cu;mq ua;su	3
 粗纺	cu;mq fh;sf	7
 粗细	cu;mq xi;st	1762

@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261213"
+version: "20261219"
 sort: original
 columns:
   - text
@@ -81060,8 +81060,8 @@ U盘	upj
 说起来容易做起来难	uqln
 盛气凌人	uqlr
 恃强凌弱	uqlr
-失去理智	uqlv
 身强力壮	uqlv
+失去理智	uqlv
 失去联系	uqlx
 失去理性	uqlx
 失去目标	uqmb

@@ -4,7 +4,7 @@
 
 ---
 name: moran_fixed
-version: "20261213"
+version: "20261219"
 sort: by_weight
 columns:
   - text
@@ -83342,8 +83342,8 @@ U盤	upj
 說起來容易做起來難	uqln
 盛氣凌人	uqlr
 恃強凌弱	uqlr
-失去理智	uqlv
 身強力壯	uqlv
+失去理智	uqlv
 失去聯繫	uqlx
 失去理性	uqlx
 失去目標	uqmb
