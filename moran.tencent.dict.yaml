@@ -9,7 +9,7 @@
 
 ---
 name: moran.tencent
-version: "20261124"
+version: "20261222"
 sort: by_weight
 columns:
   - text
@@ -34743,7 +34743,6 @@ columns:
 东源村	ds;ad yr;dy cp;mc	0
 东溪镇	ds;ad xi;dx vf;jv	0
 东滨路	ds;ad bn;db lu;zg	0
-东濠涌	ds;ad hk;dh ys;dy	0
 东瀛人	ds;ad yy;dy rf;pd	0
 东瀛宝马	ds;ad yy;dy bk;by ma;aa	0
 东瀛战神	ds;ad yy;dy vj;gv uf;uu	0
@@ -154995,7 +154994,6 @@ columns:
 南拳王	nj;ua qr;uf wh;aa	0
 南支槽	nj;ua vi;uy ck;mc	0
 南收费站	nj;ua ub;wj fz;bf vj;lv	0
-南斗星	nj;ua db;du xy;ou	0
 南斗星君	nj;ua db;du xy;ou jp;ky	0
 南新专线	nj;ua xn;jq vr;ad xm;sj	0
 南新制药	nj;ua xn;jq vi;dg yk;cy	0
@@ -207836,7 +207834,6 @@ columns:
 埃沃定制	ai;tu wo;dy dy;bp vi;dg	0
 埃特板	ai;tu te;ns bj;mf	0
 埃瑞克	ai;tu rv;we ke;eg	1
-埃瑟里奇	ai;tu se;wb li;aa qi;dk	0
 埃瓦尔	ai;tu wa;ad er;dx	0
 埃米利奥	ai;tu mi;dd li;hd ao;dm	0
 埃米特	ai;tu mi;dd te;ns	0
@@ -403969,7 +403966,6 @@ columns:
 李扶舟	li;mz fu;ff vb;pd	0
 李承之	li;mz ig;ad vi;dd	0
 李承干	li;mz ig;ad gj;aa	0
-李承干	li;mz ig;ad gj;aa	0
 李承德	li;mz ig;ad de;xx	0
 李承志	li;mz ig;ad vi;xu	1
 李承恕	li;mz ig;ad uu;xr	0
@@ -426913,7 +426909,6 @@ columns:
 毕雯珺	bi;bu wf;yw jp;wj	1
 毕飞宇	bi;bu fz;yd yu;by	1
 毗卢殿	pi;tb lu;bu dm;ug	1
-毗婆尸	pi;tb po;nb ui;ap	0
 毗婆舍那	pi;tb po;nb ue;ru na;el	0
 毗沙门天	pi;tb ua;du mf;dg tm;ad	0
 毗舍童子	pi;tb ue;ru ts;ll zi;aa	0
@@ -529327,7 +529322,6 @@ columns:
 签不签	qm;va bu;ad qm;va	1
 签个到	qm;va ge;ra dk;dv	0
 签个名吧	qm;va ge;ra my;xk ba;kb	0
-签个字	qm;va ge;ra zi;bz	100
 签公司	qm;va gs;sb si;gk	0
 签到人数	qm;va dk;dv rf;pd uu;wl	0
 签到任务	qm;va dk;dv rf;rr wu;wl	0
@@ -579549,7 +579543,6 @@ columns:
 荔枝果肉	li;cl vi;mv go;tm rb;ad	0
 荔枝沟	li;cl vi;mv gb;dg	0
 荔枝湾	li;cl vi;mv wj;dw	1
-荔枝湾涌	li;cl vi;mv wj;dw ys;dy	0
 荔枝病	li;cl vi;mv by;bb	0
 荔枝皮	li;cl vi;mv pi;ad	0
 荔枝直播	li;cl vi;mv vi;uq bo;ff	0
@@ -648347,7 +648340,6 @@ columns:
 里维埃拉	li;aa wz;sv ai;tu la;fl	0
 里耶卡	li;aa ye;ee ka;ub	0
 里耶古城	li;aa ye;ee gu;uk ig;ti	0
-里耶秦简	li;aa ye;ee qn;hf jm;vj	0
 里耶镇	li;aa ye;ee vf;jv	0
 里脊肉片	li;aa ji;od rb;ad pm;pa	0
 里若木	li;aa ro;cy mu;ad	0

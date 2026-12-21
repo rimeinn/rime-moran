@@ -10,7 +10,7 @@
 
 ---
 name: moran.base
-version: "20261215"
+version: "20261222"
 sort: by_weight
 columns:
   - text
@@ -39647,7 +39647,6 @@ columns:
 创痛	id;dc ts;by	44
 创税	id;dc uv;hd	9
 创稿	id;dc gk;hg	0
-创获	id;dc ho;cq	5
 创立	id;dc li;da	4044
 创立人	id;dc li;da rf;pd	28
 创立出	id;dc li;da iu;aa	11
@@ -51467,7 +51466,6 @@ columns:
 合不拢	he;rk bu;ad ls;fl	1
 合不拢嘴	he;rk bu;ad ls;fl zv;kj	101
 合不着	he;rk bu;ad vk;yo	1
-合并	he;rk by;bk	9371
 合久必分	he;rk jq;pd bi;dd ff;bd	101
 合乎	he;rk hu;pa	731
 合乎逻辑	he;rk hu;pa lo;zl ji;ie	196
@@ -51581,7 +51579,6 @@ columns:
 合川区	he;rk ir;pa qu;ki	1
 合川市	he;rk ir;pa ui;wj	1
 合卺	he;rk jn;ei	14
-合并	he;rk by;bk	9371
 合度	he;rk du;gy	38
 合式	he;rk ui;gy	7
 合弦	he;rk xm;gx	1
@@ -69527,7 +69524,6 @@ columns:
 大做	da;ad zo;rg	1
 大做文章	da;ad zo;rg wf;wi vh;lz	181
 大家伙	da;ad jw;bu ho;rh	739
-大家伙儿	da;ad jw;bu ho;rh er;pg	110
 大传	da;ad ir;rv	1
 大传统	da;ad ir;rv ts;si	1
 大伤	da;ad uh;rl	447
@@ -72275,8 +72271,6 @@ columns:
 天庭饱满	tm;ad ty;gt bk;ub mj;dl	14
 天厨	tm;ad iu;ic	0
 天弓	tm;ad gs;vg	18
-天后	tm;ad hb;pk	3353
-天后宫	tm;ad hb;pk gs;bl	40
 天从人愿	tm;ad cs;rr rf;pd yr;xy	1
 天德	tm;ad de;xx	31
 天心	tm;ad xn;dd	1
@@ -76967,7 +76961,6 @@ columns:
 姜金龙	jd;ny jn;ra ls;ad	1
 姜锡柱	jd;ny xi;jy vu;mv	1
 姜凤君	jd;ny fg;jy jp;ky	1
-姜黄	jd;ny hd;cb	159
 姝姝	uu;nv uu;nv	0
 姝丽	uu;nv li;ad	1
 姣好	jc;nj hk;nz	185
@@ -83724,7 +83717,6 @@ columns:
 宠遇	is;bl yu;zy	5
 宠锡	is;bl xi;jy	0
 宝中之宝	bk;by vs;aa vi;dd bk;by	2
-宝丰	bk;by fg;aa	1
 宝位	bk;by wz;rl	1
 宝来	bk;by ll;am	477
 宝倌	bk;by gr;rg	0
@@ -93939,7 +93931,6 @@ columns:
 干群	gj;aa qp;yj	3
 干群关系	gj;aa qp;yj gr;qd xi;ps	14
 干蛊	gj;aa gu;im	1
-干证	gj;aa vg;yv	1
 干警	gj;aa jy;yj	109
 干买卖	gj;aa ml;at ml;um	1
 干起	gj;aa qi;zj	424
@@ -100392,7 +100383,6 @@ columns:
 征兵站	vg;xv by;qb vj;lv	1
 征到	vg;xv dk;dv	1
 征募	vg;xv mu;lm	36
-征勦	vg;xv ik;li	0
 征友	vg;xv yb;yu	35
 征友栏	vg;xv yb;yu lj;ml	1
 征召	vg;xv vk;kd	370
@@ -109402,7 +109392,6 @@ columns:
 战略轰炸	vj;gv lt;tg hs;iu va;hv	1
 战略轰炸机	vj;gv lt;tg hs;iu va;hv ji;mj	1
 战略部署	vj;gv lt;tg bu;ek uu;sv	142
-战略防御倡议	vj;gv lt;tg fh;ef yu;xx ih;ri yi;yy	1
 战神	vj;gv uf;uu	2938
 战祸	vj;gv ho;ug	41
 战祸连年	vj;gv ho;ug lm;zi nm;ra	0
@@ -130744,7 +130733,6 @@ columns:
 断简残编	dr;ja jm;vj cj;dj bm;sb	1
 断粮	dr;ja ld;ml	268
 断纸余墨	dr;ja vi;su yu;rb mo;th	0
-断纸余墨	dr;ja vi;su yu;rb mo;th	0
 断弦	dr;ja xm;gx	36
 断结	dr;ja jx;sj	0
 断绝	dr;ja jt;ss	829
@@ -142261,7 +142249,6 @@ columns:
 松萝	ss;mg lo;cl	34
 松萝共倚	ss;mg lo;cl gs;cb yi;rq	1
 松蛋	ss;mg dj;ip	1
-松蛋包	ss;mg dj;ip bk;gs	0
 松赞干布	ss;mg zj;bx gj;aa bu;ju	227
 松赞干布陵	ss;mg zj;bx gj;aa bu;ju ly;el	1
 松辽	ss;mg lc;zl	11
@@ -143423,7 +143410,6 @@ columns:
 查抄	ia;md ik;fu	48
 查拳	ia;md qr;uf	1
 查捕	ia;md bu;ff	0
-查卷	ia;md jr;ef	1
 查探	ia;md tj;fm	45
 查收	ia;md ub;wj	129
 查明	ia;md my;oo	645
@@ -147105,7 +147091,6 @@ columns:
 梁架	ld;md jw;mj	1
 梁柱	ld;md vu;mv	98
 梁栋	ld;md ds;md	1
-梁龙	ld;md ls;ad	80
 楼上	lb;ml uh;aa	9856
 楼上住户	lb;ml uh;aa vu;rv hu;dp	1
 楼上楼下	lb;ml uh;aa lb;ml xw;ab	245
@@ -150731,7 +150716,6 @@ columns:
 历历如绘	li;il li;il ru;nk hv;sh	1
 历历落落	li;il li;il lo;cl lo;cl	1
 历沴	li;il li;dp	0
-历法	li;il fa;dq	3430
 历澜	li;il lj;dl	1
 历物之意	li;il wu;nw vi;dd yi;xy	1
 历尽	li;il jn;id	293
@@ -196860,7 +196844,6 @@ columns:
 穀旦	gu;uh dj;oa	1
 穀梁	gu;uh ld;md	1
 穀梁传	gu;uh ld;md ir;rv	1
-谷歌	gu;bk ge;qg	11581
 谷壳	gu;bk ke;uj	24
 谷氨酰胺	gu;bk an;qa xm;yx an;oa	90
 谷氨酸	gu;bk an;qa sr;yj	222
@@ -224812,7 +224795,6 @@ columns:
 菲德尔	fz;cf de;xx er;dx	1
 菲戈	fz;cf ge;ad	262
 菲才寡学	fz;cf cl;ap gw;bf xt;zb	1
-菲舍尔	fz;cf ue;ru er;dx	43
 菲敬	fz;cf jy;wg	1
 菲斯	fz;cf si;jq	1
 菲材	fz;cf cl;mc	0
@@ -227598,21 +227580,16 @@ columns:
 藁城县	gk;cm ig;ti xm;sq	1
 藁本	gk;cm bf;aa	5
 藁草	gk;cm ck;cz	1
-借代	jx;rx dl;ry	64
 借以	jx;rx yi;rd	316
 借助	jx;rx vu;lq	9827
 借助于	jx;rx vu;lq yu;aa	459
 借卉	jx;rx hv;cu	1
 借口	jx;rx kb;aa	4402
-借喻	jx;rx yu;ky	36
 借寇兵	jx;rx kb;bp by;qb	1
 借寇兵赍盗粮	jx;rx kb;bp by;qb ji;bb dk;mc ld;ml	1
 借手	jx;rx ub;pa	1
-借据	jx;rx ju;fj	94
 借故	jx;rx gu;wg	92
 借故推辞	jx;rx gu;wg tv;fv ci;ux	1
-借方	jx;rx fh;dg	312
-借条	jx;rx tc;wm	724
 借槁	jx;rx gk;mg	0
 借机	jx;rx ji;mj	941
 借此	jx;rx ci;vb	2311
@@ -227627,7 +227604,6 @@ columns:
 藉藉	ji;cj ji;cj	1
 藉藉无名	ji;cj ji;cj wu;ag my;xk	1
 借词	jx;rx ci;ys	291
-借读	jx;rx du;ym	40
 借资	jx;rx zi;bc	1
 借资挹注	jx;rx zi;bc yi;fb vu;dv	0
 藉酒浇愁	ji;cj jq;dy jc;dy ib;xq	1
@@ -232790,7 +232766,6 @@ columns:
 里屋	li;aa wu;uv	134
 里层	li;aa cg;uy	104
 里带	li;aa dl;jb	156
-里干事	li;aa gj;aa ui;aa	1
 里廉	li;aa lm;gj	1
 里弦	li;aa xm;gx	1
 里急	li;aa ji;xi	0
@@ -233594,7 +233569,6 @@ columns:
 复查	fu;wo ia;md	2972
 复核	fu;wo he;mh	556
 复检	fu;wo jm;ma	233
-复次	fu;wo ci;dq	12
 复殖吸虫	fu;wo vi;dv xi;kj is;ad	1
 复殖目	fu;wo vi;dv mu;aa	1
 复比	fu;wo bi;bb	1
@@ -237005,7 +236979,6 @@ columns:
 托人情	to;fq rf;pd qy;xq	1
 托付	to;fq fu;rc	609
 托付给	to;fq fu;rc gz;sh	407
-托克逊	to;fq ke;eg xp;zs	11
 托克逊县	to;fq ke;eg xp;zs xm;sq	2
 托儿所	to;fq er;pg so;hj	144
 托化	to;fq hw;rb	0
@@ -237059,7 +237032,7 @@ columns:
 托钵	to;fq bo;jb	5
 托门子	to;fq mf;dg zi;aa	1
 托附	to;fq fu;ef	1
-托雷斯	to;fq lz;yt si;jq	1
+托雷斯	to;fq lz;yt si;jq	629
 托食	to;fq ui;rl	0
 记上	ji;yj uh;aa	135
 记上来	ji;yj uh;aa ll;am	1
@@ -261689,7 +261662,6 @@ columns:
 酝酿出	yp;yy nd;yl iu;aa	1
 酝酿着	yp;yy nd;yl ve;yo	95
 醡浆草	va;yv jd;ux ck;cz	1
-糖厂	th;mt ih;ap	45
 糖类	th;mt lz;md	842
 醪糟	lk;yl zk;mc	124
 医事	yi;ku ui;aa	1
@@ -264002,8 +263974,7 @@ columns:
 巨献	ju;kk xm;qn	17
 巨祥	ju;kk xd;uy	1
 巨细	ju;kk xi;st	120
-巨细胞病毒	ju;kk xi;st bk;ob by;bb du;fm	59
-巨细胞病毒视网膜炎	ju;kk xi;st bk;ob by;bb du;fm ui;ju wh;ki mo;om yj;hh	1
+巨细胞病毒视网膜炎	ju;kk xi;st bk;ob by;bb du;fm ui;ju wh;ki mo;om yj;hh	2
 巨细靡遗	ju;kk xi;st mi;fm yi;zg	36
 巨舰	ju;kk jm;vj	116
 钜万	ju;jj wj;ag	1
@@ -266140,7 +266111,6 @@ columns:
 钟太	vs;jv tl;dd	1
 钟山	vs;jv uj;aa	1
 钟山区	vs;jv uj;aa qu;ki	1
-钟山县	vs;jv uj;aa xm;sq	1
 钟左右	vs;jv zo;ug yb;ku	1
 钟差	vs;jv ia;yg	1
 钟座	vs;jv zo;gz	1
@@ -271926,7 +271896,6 @@ columns:
 阳极射线	yh;eo ji;mj ue;cu xm;sj	1
 阳极板	yh;eo ji;mj bj;mf	1
 阳极泥	yh;eo ji;mj ni;dn	1
-阳历	yh;eo li;il	1461
 阳气	yh;eo qi;py	1310
 阳江	yh;eo jd;dg	105
 阳江市	yh;eo jd;dg ui;wj	19
@@ -282599,7 +282568,6 @@ columns:
 余膏剩馥	yu;rb gk;og ug;di fu;xf	1
 余兴	yu;rb xy;ba	8
 余兴节目	yu;rb xy;ba jx;ce mu;aa	11
-余华	yu;rb hw;uh	893
 余万	yu;rb wj;ag	1
 余万元	yu;rb wj;ag yr;aw	1
 余蓄	yu;rb xu;ci	1
@@ -313984,7 +313952,6 @@ columns:
 复方感冒灵颗粒	fu;wo fh;dg gj;xx mk;oo ly;hx ke;yg li;ml	1
 复方骨肽注射液	fu;wo fh;dg gu;go tl;ot vu;dv ue;cu ye;dy	1
 复方磺胺甲恶唑	fu;wo fh;dg hd;uh an;oa jw;aa ee;xy zo;kz	1
-复方磺胺甲恶唑	fu;wo fh;dg hd;uh an;oa jw;aa ee;xy zo;kz	1
 复方红豆杉胶囊	fu;wo fh;dg hs;sg db;aa uj;mp jc;oj nh;ay	1
 复方茶碱麻黄碱	fu;wo fh;dg ia;cm jm;ux ma;gl hd;cb jm;ux	1
 复方虫草口服液	fu;wo fh;dg is;ad ck;cz kb;aa fu;oy ye;dy	1
@@ -341346,7 +341313,6 @@ columns:
 景秀中学	jy;oj xq;hn vs;aa xt;zb	1
 景阳胡同	jy;oj yh;eo hu;og ts;kk	1
 景园小区	jy;oj yr;ky xc;ad qu;ki	1
-景岳全书	jy;oj yt;uq qr;rw uu;ad	20
 景芳东五区	jy;oj fh;cf ds;ad wu;aa qu;ki	1
 景区居委会	jy;oj qu;ki ju;ug wz;hn hv;ry	1
 景芝三盖饼	jy;oj vi;cv sj;aa gl;my by;ub	1
@@ -371375,7 +371341,6 @@ columns:
 孙庚	sp;zx gg;gr	1
 孙刚	sp;zx gh;dg	3
 孙淦	sp;zx gj;dj	1
-孙干	sp;zx gj;aa	1
 孙高	sp;zx gk;wk	1
 孙观	sp;zx gr;jy	16
 孙恭	sp;zx gs;xg	1
@@ -417515,7 +417480,6 @@ columns:
 岳扎乡	yt;uq va;fg xd;ap	1
 岳张集	yt;uq vh;gi ji;vm	1
 岳寨村	yt;uq vl;mb cp;mc	1
-岳武穆	yt;uq wu;vy mu;hp	59
 岳圩镇	yt;uq wz;ty vf;jv	0
 岳溪村	yt;uq xi;dx cp;mc	1
 岳阳道	yt;uq yh;eo dk;zu	1
@@ -418273,7 +418237,6 @@ columns:
 郁金香化石	yu;ey jn;ra xd;ho hw;rb ui;kp	1
 郁金香蓟马	yu;ey jn;ra xd;ho ji;cd ma;aa	1
 郁金银屑片	yu;ey jn;ra yn;jg xx;ux pm;pa	1
-郁郁不得志	yu;ey yu;ey bu;ad de;xc vi;xu	228
 郁郁何所为	yu;ey yu;ey he;rk so;hj wz;dd	1
 郁郁涧底松	yu;ey yu;ey jm;dj di;gd ss;mg	2
 郁孤台下清江水	yu;ey gu;zg tl;sk xw;ab qy;dq jd;dg uv;ad	3
@@ -419036,7 +418999,6 @@ columns:
 应慈	yy;ga ci;xz	1
 应仁	yy;ga rf;re	1
 应山	yy;ga uj;aa	5
-应采儿	yy;ga cl;vm er;pg	49
 应城县	yy;ga ig;ti xm;sq	1
 应昌街	yy;ga ih;oo jx;xg	1
 应急办	yy;ga ji;xi bj;lb	6
@@ -741187,7 +741149,6 @@ columns:
 发帖量	fa;ay tx;jv ld;ol	22
 发头风	fa;ay tb;dd fg;ji	0
 发秃齿豁	fa;ay tu;hj ii;vk ho;gh	0
-发脱口齿	fa;ay to;od kb;aa ii;vk	1
 发外网	fa;ay wl;xb wh;ki	1
 法外行凶	fa;dq wl;xb xy;xi xs;ik	0
 发完红包	fa;ay wj;by hs;sg bk;gs	0
@@ -801077,7 +801038,6 @@ columns:
 据网友反馈	ju;fj wh;ki yb;yu fj;py kv;ug	3
 据网友提供	ju;fj wh;ki yb;yu ti;fu gs;rg	0
 巨无霸超值套餐	ju;kk wu;ag ba;yo ik;zv vi;rv tk;di cj;uy	0
-巨细胞病毒视网膜炎	ju;kk xi;st bk;ob by;bb du;fm ui;ju wh;ki mo;om yj;hh	2
 据险固守	ju;fj xm;ea gu;kg ub;bc	2
 据小编的了解	ju;fj xc;ad bm;sb de;bu lc;aa jx;jn	0
 据小编了解	ju;fj xc;ad bm;sb lc;aa jx;jn	7
@@ -813518,7 +813478,6 @@ columns:
 李尔里德	li;mz er;dx li;aa de;xx	0
 立方公里	li;da fh;dg gs;sb li;aa	38
 里弗赛德	li;aa fu;aa sl;bb de;xx	0
-里干事	li;aa gj;aa ui;aa	0
 里港乡	li;aa gh;dx xd;ap	0
 利古里亚	li;hd gu;uk li;aa ya;ay	26
 里花水	li;aa hw;ch uv;ad	0
@@ -911297,7 +911256,6 @@ columns:
 托勒尔	to;fq le;lg er;dx	2
 托勒密王	to;fq le;lg mi;ub wh;aa	0
 托勒密王朝	to;fq le;lg mi;ub wh;aa ik;ou	87
-托雷斯	to;fq lz;yt si;jq	629
 托雷特	to;fq lz;yt te;ns	10
 托里拆利	to;fq li;aa il;fi li;hd	9
 脱离地面	to;od li;ws di;ty mm;aa	14
@@ -922370,8 +922328,6 @@ columns:
 我最终才发现	wo;pd zv;oq vs;sd cl;ap fa;ay xm;wj	0
 我坐后面	wo;pd zo;tc hb;pk mm;aa	7
 五一出游	wu;aa yi;aa iu;aa yb;dz	8
-无厘头式	wu;ag li;il tb;dd ui;gy	0
-无厘头式的	wu;ag li;il tb;dd ui;gy de;bu	4
 乌龟壳里	wu;pa gv;dd ke;uj li;aa	1
 勿里洞岛	wu;gp li;aa ds;dt dk;nu	0
 吴里克	wu;kt li;aa ke;eg	0
@@ -959789,7 +959745,6 @@ columns:
 一段一段地发给	yi;aa dr;ud yi;aa dr;ud de;ty fa;ay gz;sh	0
 一段一段地发送	yi;aa dr;ud yi;aa dr;ud de;ty fa;ay ss;zg	0
 一对关系	yi;aa dv;cy gr;qd xi;ps	3
-一对一斗牛	yi;aa dv;cy yi;aa db;du nq;pa	1
 亦对于	yi;wb dv;cy yu;aa	0
 已对于	yi;vg dv;cy yu;aa	0
 一顿不吃	yi;aa dp;yt bu;ad ii;kq	12
@@ -960170,7 +960125,6 @@ columns:
 乙酸盐	yi;aa sr;yj yj;mb	6
 一塌涂地	yi;aa ta;ty tu;dy di;ty	7
 一台空调	yi;aa tl;sk ks;xg tc;yv	46
-异苔同岑	yi;cs tl;ct ts;kk cf;uj	0
 一套策划	yi;aa tk;di ce;vc hw;dg	0
 一套体系	yi;aa tk;di ti;rb xi;ps	146
 一套系统	yi;aa tk;di xi;ps ts;si	308
