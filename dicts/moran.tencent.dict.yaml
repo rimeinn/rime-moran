@@ -9,7 +9,7 @@
 
 ---
 name: moran.tencent
-version: "20261124"
+version: "20261222"
 sort: by_weight
 columns:
   - text
@@ -10158,7 +10158,7 @@ columns:
 丁怡銘	dy;aa yi;xt my;jm	0
 丁戊奇荒	dy;aa wu;gp qi;dk hd;ci	1
 丁成銘	dy;aa ig;gg my;jm	0
-丁託列託	dy;aa to;yq lx;dd to;yq	0
+丁托列托	dy;aa to;fq lx;dd to;fq	0
 丁承宗	dy;aa ig;ad zs;bu	0
 丁敏君	dy;aa mn;wm jp;ky	1
 丁教授	dy;aa jc;wx ub;fu	0
@@ -17324,7 +17324,7 @@ columns:
 上海所	uh;aa hl;dm so;hj	0
 上海手機	uh;aa hl;dm ub;pa ji;mj	0
 上海手錶	uh;aa hl;dm ub;pa bc;jb	0
-上海託福	uh;aa hl;dm to;yq fu;uf	0
+上海托福	uh;aa hl;dm to;fq fu;uf	0
 上海技術	uh;aa hl;dm ji;fv uu;xu	0
 上海投資	uh;aa hl;dm tb;fu zi;bc	0
 上海報	uh;aa hl;dm bk;ex	0
@@ -25803,7 +25803,7 @@ columns:
 不是房子	bu;ad ui;op fh;hf zi;aa	0
 不是手	bu;ad ui;op ub;pa	0
 不是手機	bu;ad ui;op ub;pa ji;mj	0
-不是託	bu;ad ui;op to;yq	0
+不是托	bu;ad ui;op to;fq	0
 不是批評	bu;ad ui;op pi;fb py;yp	0
 不是技巧	bu;ad ui;op ji;fv qc;gk	0
 不是技術	bu;ad ui;op ji;fv uu;xu	0
@@ -34743,7 +34743,6 @@ columns:
 東源村	ds;ad yr;dy cp;mc	0
 東溪鎮	ds;ad xi;dx vf;jv	0
 東濱路	ds;ad bn;db lu;zg	0
-東濠湧	ds;ad hk;dh ys;dy	0
 東瀛人	ds;ad yy;dy rf;pd	0
 東瀛寶馬	ds;ad yy;dy bk;bb ma;ah	0
 東瀛戰神	ds;ad yy;dy vj;gd uf;uu	0
@@ -48625,7 +48624,7 @@ columns:
 烏元春	wu;ph yr;aw ip;of	0
 烏先生	wu;ph xm;ne ug;na	0
 烏克蘭語	wu;ph ke;eg lj;cj yu;yw	1
-烏克斯託	wu;ph ke;eg si;jq to;yq	0
+烏克斯托	wu;ph ke;eg si;jq to;fq	0
 烏克甲	wu;ph ke;eg jw;aa	0
 烏克超	wu;ph ke;eg ik;zv	0
 烏蘭烏德	wu;ph lj;cj wu;ph de;xx	1
@@ -71666,7 +71665,7 @@ columns:
 企業端	qi;rv ye;yl dr;le	0
 企業第一	qi;rv ye;yl di;vp yi;aa	0
 企業策略	qi;rv ye;yl ce;vc lt;tg	0
-企業籤	qi;rv ye;yl qm;vg	0
+企業簽	qi;rv ye;yl qm;vq	0
 企業簽名	qi;rv ye;yl qm;vq my;xk	0
 企業簽約	qi;rv ye;yl qm;vq yt;su	0
 企業簡稱	qi;rv ye;yl jm;vj ig;hr	0
@@ -99027,7 +99026,7 @@ columns:
 克羅爾	ke;eg lo;sv er;ay	12
 克羅尼	ke;eg lo;sv ni;ub	0
 克羅心	ke;eg lo;sv xn;dd	0
-克羅託內	ke;eg lo;sv to;yq nz;kr	1
+克羅托內	ke;eg lo;sv to;fq nz;kr	1
 克羅斯比	ke;eg lo;sv si;jq bi;bb	1
 克羅格	ke;eg lo;sv ge;mg	1
 克羅澤	ke;eg lo;sv ze;dx	1
@@ -102455,7 +102454,7 @@ columns:
 全是幸福	qr;rw ui;op xy;tu fu;uf	0
 全是廢話	qr;rw ui;op fz;gf hw;yu	0
 全是戲	qr;rw ui;op xi;gd	0
-全是託	qr;rw ui;op to;yq	0
+全是托	qr;rw ui;op to;fq	0
 全是扯淡	qr;rw ui;op ie;fv dj;dy	0
 全是水	qr;rw ui;op uv;ad	0
 全是汗	qr;rw ui;op hj;dg	0
@@ -109044,7 +109043,7 @@ columns:
 共享項目	gs;cb xd;wz xd;gy mu;aa	0
 共價結合	gs;cb jw;rj jx;sj he;rk	0
 共保體	gs;cb bk;rd ti;gd	0
-共債共籤	gs;cb vl;rz gs;cb qm;vg	0
+共債共簽	gs;cb vl;rz gs;cb qm;vq	0
 共克時堅	gs;cb ke;eg ui;os jm;ty	0
 共克難關	gs;cb ke;eg nj;vh gr;ma	0
 共六人	gs;cb lq;wb rf;pd	1
@@ -109957,7 +109956,7 @@ columns:
 關於手機	gr;ma yu;fd ub;pa ji;mj	0
 關於手錶	gr;ma yu;fd ub;pa bc;jb	0
 關於打造	gr;ma yu;fd da;fd zk;zg	0
-關於託福	gr;ma yu;fd to;yq fu;uf	0
+關於托福	gr;ma yu;fd to;fq fu;uf	0
 關於扶貧	gr;ma yu;fd fu;ff pn;bf	0
 關於承諾	gr;ma yu;fd ig;ad no;yr	0
 關於技術	gr;ma yu;fd ji;fv uu;xu	0
@@ -154988,15 +154987,14 @@ columns:
 南懷仁	nj;ua hy;xh rf;re	1
 南怡島	nj;ua yi;xt dk;nu	1
 南慕容	nj;ua mu;xm rs;bg	1
-南託街道	nj;ua to;yq jx;xg dk;zu	0
+南托街道	nj;ua to;fq jx;xg dk;zu	0
 南報網	nj;ua bk;ex wh;sw	0
 南拒馬河	nj;ua ju;fj ma;ah he;dk	0
 南拳北腿	nj;ua qr;uf bz;ag tv;ot	0
 南拳王	nj;ua qr;uf wh;aa	0
 南支槽	nj;ua vi;uy ck;mc	0
 南收費站	nj;ua ub;wj fz;bf vj;lv	0
-南鬥星	nj;ua db;wa xy;ou	0
-南鬥星君	nj;ua db;wa xy;ou jp;ky	0
+南斗星君	nj;ua db;du xy;ou jp;ky	0
 南新專線	nj;ua xn;jq vr;ac xm;sq	0
 南新制藥	nj;ua xn;jq vi;dg yk;cl	0
 南新村	nj;ua xn;jq cp;mc	0
@@ -156267,7 +156265,7 @@ columns:
 卡塔爾人	ka;ub ta;td er;ay rf;pd	1
 卡塔爾聯	ka;ub ta;td er;ay lm;ea	0
 卡塔尼	ka;ub ta;td ni;ub	0
-卡塔庫慄	ka;ub ta;td ku;gi li;xl	0
+卡塔庫栗	ka;ub ta;td ku;gi li;mx	0
 卡塔庫裏	ka;ub ta;td ku;gi li;wy	0
 卡塔海灘	ka;ub ta;td hl;dm tj;dn	0
 卡塔琳娜	ka;ub ta;td ln;wl na;nn	0
@@ -156435,7 +156433,7 @@ columns:
 卡普一	ka;ub pu;ob yi;aa	1
 卡普蘭	ka;ub pu;ob lj;cj	1
 卡普爾	ka;ub pu;ob er;ay	1
-卡普託	ka;ub pu;ob to;yq	0
+卡普托	ka;ub pu;ob to;fq	0
 卡普里	ka;ub pu;ob li;aa	1
 卡普里島	ka;ub pu;ob li;aa dk;nu	0
 卡曼瑟	ka;ub mj;oy se;wb	0
@@ -180873,7 +180871,7 @@ columns:
 吉安府	ji;ku an;bn fu;gf	0
 吉安物流	ji;ku an;bn wu;nw lq;di	0
 吉安西站	ji;ku an;bn xi;aa vj;lv	0
-吉爾伯託	ji;ku er;ay bo;rb to;yq	13
+吉爾伯托	ji;ku er;ay bo;rb to;fq	13
 吉爾吉特	ji;ku er;ay ji;ku te;ns	0
 吉爾德	ji;ku er;ay de;xx	1
 吉爾摩	ji;ku er;ay mo;um	1
@@ -183819,7 +183817,7 @@ columns:
 向上吧	xd;pk uh;aa ba;kb	0
 向上對接	xd;pk uh;aa dv;ct jx;fq	0
 向上延伸	xd;pk uh;aa yj;zv uf;ru	0
-向上託	xd;pk uh;aa to;yq	0
+向上托	xd;pk uh;aa to;fq	0
 向上報告	xd;pk uh;aa bk;ex gk;kn	0
 向上抬	xd;pk uh;aa tl;ft	0
 向上抬起	xd;pk uh;aa tl;ft qi;zj	0
@@ -193112,7 +193110,7 @@ columns:
 商務科技	uh;wk wu;mw ke;hd ji;fv	0
 商務租車	uh;wk wu;mw zu;hq ie;aa	0
 商務空間	uh;wk wu;mw ks;xg jm;mo	0
-商務籤	uh;wk wu;mw qm;vg	0
+商務簽	uh;wk wu;mw qm;vq	0
 商務簽註	uh;wk wu;mw qm;vq vu;yv	0
 商務簡約	uh;wk wu;mw jm;vj yt;su	0
 商務管理	uh;wk wu;mw gr;vg li;wl	0
@@ -207836,7 +207834,6 @@ columns:
 埃沃定製	ai;tu wo;dy dy;bp vi;yv	0
 埃特板	ai;tu te;ns bj;mf	0
 埃瑞克	ai;tu rv;we ke;eg	1
-埃瑟裏奇	ai;tu se;wb li;wy qi;dk	0
 埃瓦爾	ai;tu wa;ad er;ay	0
 埃米利奧	ai;tu mi;dd li;hd ao;db	0
 埃米特	ai;tu mi;dd te;ns	0
@@ -209652,7 +209649,7 @@ columns:
 基建發展	ji;tq jm;zy fa;du vj;uy	0
 基建工作	ji;tq jm;zy gs;aa zo;rv	0
 基建建設	ji;tq jm;zy jm;zy ue;yu	0
-基建託底	ji;tq jm;zy to;yq di;gd	0
+基建托底	ji;tq jm;zy to;fq di;gd	0
 基建技術	ji;tq jm;zy ji;fv uu;xu	0
 基建技能	ji;tq jm;zy ji;fv ng;sb	0
 基建投入	ji;tq jm;zy tb;fu ru;pd	0
@@ -210458,7 +210455,6 @@ columns:
 基金徵繳	ji;tq jn;ra vg;xw jc;sj	0
 基金怎麼	ji;tq jn;ra zf;xv me;my	0
 基金成立	ji;tq jn;ra ig;gg li;da	0
-基金託	ji;tq jn;ra to;yq	0
 基金託管	ji;tq jn;ra to;yq gr;vg	0
 基金投顧	ji;tq jn;ra tb;fu gu;yg	0
 基金報	ji;tq jn;ra bk;ex	0
@@ -211103,7 +211099,7 @@ columns:
 塔科夫	ta;td ke;hd fu;ad	0
 塔米克	ta;td mi;dd ke;eg	0
 塔米爾	ta;td mi;dd er;ay	0
-塔納託斯	ta;td na;sn to;yq si;jq	0
+塔納托斯	ta;td na;sn to;fq si;jq	0
 塔納瓦	ta;td na;sn wa;ad	0
 塔納瓦特	ta;td na;sn wa;ad te;ns	0
 塔納通	ta;td na;sn ts;zy	0
@@ -211120,7 +211116,7 @@ columns:
 塔西婭	ta;td xi;aa ya;ny	0
 塔西法師	ta;td xi;aa fa;dq ui;vb	0
 塔讀文學	ta;td du;ym wf;wi xt;zb	0
-塔那託斯	ta;td na;el to;yq si;jq	0
+塔那托斯	ta;td na;el to;fq si;jq	0
 塔里斯卡	ta;td li;aa si;jq ka;ub	0
 塔防手遊	ta;td fh;ef ub;pa yb;zy	0
 塔防遊戲	ta;td fh;ef yb;zy xi;gd	1
@@ -231827,7 +231823,7 @@ columns:
 奮進路	ff;dt jn;zv lu;zg	0
 奎克利	kv;dg ke;eg li;hd	0
 奎師那	kv;dg ui;vb na;el	0
-奎託斯	kv;dg to;yq si;jq	1
+奎托斯	kv;dg to;fq si;jq	1
 奎斯特	kv;dg si;jq te;ns	1
 奎星樓	kv;dg xy;ou lb;ml	1
 奎格利	kv;dg ge;mg li;hd	0
@@ -232742,7 +232738,7 @@ columns:
 奧迪家族	ao;db di;zy jw;bu zu;fu	0
 奧迪爾	ao;db di;zy er;ay	0
 奧迪康	ao;db di;zy kh;gl	0
-奧迪託雷	ao;db di;zy to;yq lz;yt	0
+奧迪托雷	ao;db di;zy to;fq lz;yt	0
 奧迪未來	ao;db di;zy wz;ex ll;ad	0
 奧迪杯	ao;db di;zy bz;mb	0
 奧迪標誌	ao;db di;zy bc;mp vi;yv	0
@@ -240758,7 +240754,7 @@ columns:
 威爾謝爾	wz;gn er;ay xx;yu er;ay	0
 威爾郡	wz;gn er;ay jp;ej	0
 威爾頓	wz;gn er;ay dp;yt	1
-威尼託	wz;gn ni;ub to;yq	1
+威尼托	wz;gn ni;ub to;fq	1
 威尼斯號	wz;gn ni;ub si;jq hk;hh	0
 威尼斯城	wz;gn ni;ub si;jq ig;ti	0
 威帝股份	wz;gn di;jb gu;ou ff;rf	0
@@ -245708,7 +245704,7 @@ columns:
 學生第一	xt;zb ug;na di;vp yi;aa	0
 學生答疑	xt;zb ug;na da;vh yi;bp	0
 學生答題	xt;zb ug;na da;vh ti;uy	0
-學生籤	xt;zb ug;na qm;vg	0
+學生簽	xt;zb ug;na qm;vq	0
 學生簡歷	xt;zb ug;na jm;vj li;iv	0
 學生管理	xt;zb ug;na gr;vg li;wl	0
 學生籃球	xt;zb ug;na lj;vj qq;wq	0
@@ -248888,8 +248884,8 @@ columns:
 安慰鼓勵	an;bn wz;xw gu;vd li;ll	0
 安戈洛	an;bn ge;ad lo;dg	1
 安房直子	an;bn fh;hf vi;uq zi;aa	0
-安託萬	an;bn to;yq wj;cy	1
-安託山	an;bn to;yq uj;aa	1
+安托萬	an;bn to;fq wj;cy	1
+安托山	an;bn to;fq uj;aa	1
 安撫乘客	an;bn fu;fw ig;pb ke;bg	0
 安撫人心	an;bn fu;fw rf;pd xn;dd	0
 安撫他	an;bn fu;fw ta;ry	0
@@ -250579,7 +250575,7 @@ columns:
 完成發貨	wj;by ig;gg fa;du ho;bh	0
 完成句子	wj;by ig;gg ju;gk zi;aa	0
 完成合同	wj;by ig;gg he;rk ts;kk	0
-完成合並	wj;by ig;gg he;rk by;qy	0
+完成合併	wj;by ig;gg he;rk by;rb	0
 完成品	wj;by ig;gg pn;kk	0
 完成啦	wj;by ig;gg la;kl	0
 完成國家	wj;by ig;gg go;kh jw;bu	0
@@ -251386,7 +251382,7 @@ columns:
 官宣照	gr;bg xr;bg vk;hv	0
 官宣生子	gr;bg xr;bg ug;na zi;aa	0
 官宣離隊	gr;bg xr;bg li;vl dv;eu	0
-官宣籤	gr;bg xr;bg qm;vg	0
+官宣簽	gr;bg xr;bg qm;vq	0
 官宣退役	gr;bg xr;bg tv;zg yi;xu	0
 官宣領證	gr;bg xr;bg ly;yl vg;yd	0
 官宦世家	gr;bg hr;bi ui;ca jw;bu	0
@@ -264684,7 +264680,7 @@ columns:
 小打卡	xc;ad da;fd ka;ub	0
 小打大	xc;ad da;fd da;ad	0
 小打野刀	xc;ad da;fd ye;ly dk;gp	0
-小託福	xc;ad to;yq fu;uf	0
+小托福	xc;ad to;fq fu;uf	0
 小托馬斯	xc;ad to;fq ma;ah si;jq	0
 小釦子	xc;ad kb;jk zi;aa	0
 小扳手	xc;ad bj;ff ub;pa	0
@@ -269166,7 +269162,7 @@ columns:
 尼龍帆布	ni;ub ls;lg fj;jf bu;ju	0
 尼龍弦	ni;ub ls;lg xm;gx	0
 尼龍手套	ni;ub ls;lg ub;pa tk;di	1
-尼龍託輥	ni;ub ls;lg to;yq gp;ik	0
+尼龍托輥	ni;ub ls;lg to;fq gp;ik	0
 尼龍拉鍊	ni;ub ls;lg la;fl lm;jj	0
 尼龍拖鏈	ni;ub ls;lg to;fy lm;jl	0
 尼龍改性	ni;ub ls;lg gl;wj xy;xu	0
@@ -269864,7 +269860,7 @@ columns:
 層層高	cg;uc cg;uc gk;wk	0
 層巒疊翠	cg;uc lr;us dx;lq cv;yz	1
 層數多	cg;uc uu;wl do;xx	0
-層板託	cg;uc bj;mf to;yq	0
+層板托	cg;uc bj;mf to;fq	0
 層板貨架	cg;uc bj;mf ho;bh jw;mj	0
 層析成像	cg;uc xi;mj ig;gg xd;rx	1
 層林浸染	cg;uc ln;mm jn;dy rj;mg	1
@@ -274409,7 +274405,7 @@ columns:
 工作第二	gs;aa zo;rv di;vp er;aa	0
 工作策略	gs;aa zo;rv ce;vc lt;tg	0
 工作籌備	gs;aa zo;rv ib;vu bz;ry	0
-工作籤	gs;aa zo;rv qm;vg	0
+工作簽	gs;aa zo;rv qm;vq	0
 工作簽證	gs;aa zo;rv qm;vq vg;yd	0
 工作簡單	gs;aa zo;rv jm;vj dj;kd	0
 工作簡歷	gs;aa zo;rv jm;vj li;iv	0
@@ -277168,7 +277164,7 @@ columns:
 巴巴爾	ba;ag ba;ag er;ay	0
 巴巴影視	ba;ag ba;ag yy;pj ui;ju	1
 巴巴影院	ba;ag ba;ag yy;pj yr;ew	1
-巴巴託斯	ba;ag ba;ag to;yq si;jq	1
+巴巴托斯	ba;ag ba;ag to;fq si;jq	1
 巴巴揚	ba;ag ba;ag yh;fy	0
 巴巴爸爸	ba;ag ba;ag ba;fb ba;fb	1
 巴巴魚	ba;ag ba;ag yu;dh	0
@@ -279904,7 +279900,7 @@ columns:
 帕瓦娜	pa;jb wa;ad na;nn	1
 帕秋莉	pa;jb qq;hh li;cl	1
 帕米拉	pa;jb mi;dd la;fl	1
-帕累託	pa;jb lz;st to;yq	1
+帕累托	pa;jb lz;st to;fq	1
 帕納梅拉	pa;jb na;sn mz;mm la;fl	0
 帕維亞	pa;jb wz;sv ya;aa	1
 帕維爾	pa;jb wz;sv er;ay	1
@@ -288267,7 +288263,7 @@ columns:
 應突出	yy;xv tu;xq iu;aa	0
 應答器	yy;xv da;vh qi;kk	1
 應答聲	yy;xv da;vh ug;eq	0
-應籤盡籤	yy;xv qm;vg jn;mh qm;vg	0
+應簽盡簽	yy;xv qm;vq jn;mh qm;vq	0
 應粉絲	yy;xv ff;mf si;ss	0
 應納盡納	yy;xv na;sn jn;mh na;sn	0
 應納稅款	yy;xv na;sn uv;hd kr;qu	0
@@ -310365,7 +310361,7 @@ columns:
 懷化芷江	hy;xh hw;rb vi;cv jd;dg	0
 懷化鶴城	hy;xh hw;rb he;nv ig;ti	0
 懷北鎮	hy;xh bz;ag vf;jv	0
-懷卡託	hy;xh ka;ub to;yq	1
+懷卡托	hy;xh ka;ub to;fq	1
 懷雙胞胎	hy;xh ud;vy bk;ob tl;ot	0
 懷古詩	hy;xh gu;uk ui;ys	0
 懷四胎	hy;xh si;aa tl;ot	0
@@ -314509,7 +314505,7 @@ columns:
 恩怨糾葛	en;xy yr;xe jq;sj ge;ch	0
 恩恩恩	en;xy en;xy en;xy	1
 恩情無限	en;xy qy;xq wu;rh xm;eg	0
-恩託斯	en;xy to;yq si;jq	0
+恩托斯	en;xy to;fq si;jq	0
 恩施人	en;xy ui;fy rf;pd	0
 恩施利川	en;xy ui;fy li;hd ir;pa	0
 恩施州委	en;xy ui;fy vb;id wz;hn	0
@@ -322442,7 +322438,7 @@ columns:
 我不是他	wo;pd bu;ad ui;op ta;ry	0
 我不是她	wo;pd bu;ad ui;op ta;ny	0
 我不是我	wo;pd bu;ad ui;op wo;pd	0
-我不是託	wo;pd bu;ad ui;op to;yq	0
+我不是托	wo;pd bu;ad ui;op to;fq	0
 我不是神	wo;pd bu;ad ui;op uf;uu	0
 我不是誰	wo;pd bu;ad ui;op uv;yv	0
 我不服氣	wo;pd bu;ad fu;oy qi;qm	0
@@ -327822,7 +327818,7 @@ columns:
 手感輕盈	ub;pa gj;xx qy;ig yy;my	0
 手感順滑	ub;pa gj;xx up;yi hw;dg	0
 手慢無	ub;pa mj;xm wu;rh	1
-手託下巴	ub;pa to;yq xw;ab ba;ag	0
+手托下巴	ub;pa to;fq xw;ab ba;ag	0
 手托腮	ub;pa to;fq sl;os	0
 手扶式	ub;pa fu;ff ui;gy	0
 手扶欄杆	ub;pa fu;ff lj;mj gj;mg	0
@@ -330824,7 +330820,7 @@ columns:
 打雜工	da;fd za;vm gs;aa	0
 打材料	da;fd cl;mc lc;md	0
 打板命中	da;fd bj;mf my;re vs;aa	0
-打板慄	da;fd bj;mf li;xl	0
+打板栗	da;fd bj;mf li;mx	0
 打果汁	da;fd go;tm vi;du	0
 打槍遊戲	da;fd qd;mc yb;zy xi;gd	0
 打架一樣	da;fd jw;mj yi;aa yh;my	0
@@ -331542,80 +331538,80 @@ columns:
 扔飛鏢	rg;fn fz;ff bc;jp	0
 扔骰子	rg;fn tb;gu zi;aa	0
 扔雞蛋	rg;fn ji;vx dj;ip	0
-託下巴	to;yq xw;ab ba;ag	0
-託業考試	to;yq ye;yl kk;lk ui;yu	1
-託舉哥	to;yq ju;fy ge;kd	0
-託舉希望	to;yq ju;fy xi;ib wh;wo	0
-託乎提	to;yq hu;pa ti;fu	0
+托下巴	to;fq xw;ab ba;ag	0
+托業考試	to;fq ye;yl kk;lk ui;yu	1
+托舉哥	to;fq ju;fy ge;kd	0
+托舉希望	to;fq ju;fy xi;ib wh;wo	0
+托乎提	to;fq hu;pa ti;fu	0
 託人辦事	to;yq rf;pd bj;lx ui;aa	0
 託人打聽	to;yq rf;pd da;fd ty;ex	0
 託付一生	to;yq fu;rc yi;aa ug;na	0
 託付心態	to;yq fu;rc xn;dd tl;xn	0
 託付終生	to;yq fu;rc vs;sd ug;na	0
 託付終身	to;yq fu;rc vs;sd uf;pp	0
-託倫斯	to;yq lp;rl si;jq	1
+托倫斯	to;fq lp;rl si;jq	1
 托兒服務	to;fq er;ej fu;oy wu;mw	0
 托兒索	to;fq er;ej so;sb	6
 托克斯	to;fq ke;eg si;jq	0
 託養中心	to;yq yh;yl vs;aa xn;dd	0
 託養服務	to;yq yh;yl fu;oy wu;mw	0
 託養機構	to;yq yh;yl ji;mj gb;mg	0
-託內瑞	to;yq nz;kr rv;we	0
-託利亞	to;yq li;hd ya;aa	1
-託利黨	to;yq li;hd dh;hk	1
-託利弗	to;yq li;hd fu;aa	0
-託利斯坦	to;yq li;hd si;jq tj;td	0
-託加斯特	to;yq jw;lk si;jq te;ns	0
-託博爾	to;yq bo;uc er;ay	0
-託卡世界	to;yq ka;ub ui;ca jx;tj	0
-託卡伊	to;yq ka;ub yi;ry	0
-託卡列夫	to;yq ka;ub lx;dd fu;ad	1
-託卡生活	to;yq ka;ub ug;na ho;du	0
-託卡馬克	to;yq ka;ub ma;ah ke;eg	1
-託盧卡	to;yq lu;hm ka;ub	0
-託合提	to;yq he;rk ti;fu	0
-託吡酯	to;yq bi;kb vi;yv	1
+托內瑞	to;fq nz;kr rv;we	0
+托利亞	to;fq li;hd ya;aa	1
+托利黨	to;fq li;hd dh;hk	1
+托利弗	to;fq li;hd fu;aa	0
+托利斯坦	to;fq li;hd si;jq tj;td	0
+托加斯特	to;fq jw;lk si;jq te;ns	0
+托博爾	to;fq bo;uc er;ay	0
+托卡世界	to;fq ka;ub ui;ca jx;tj	0
+托卡伊	to;fq ka;ub yi;ry	0
+托卡列夫	to;fq ka;ub lx;dd fu;ad	1
+托卡生活	to;fq ka;ub ug;na ho;du	0
+托卡馬克	to;fq ka;ub ma;ah ke;eg	1
+托盧卡	to;fq lu;hm ka;ub	0
+托合提	to;fq he;rk ti;fu	0
+托吡酯	to;fq bi;kb vi;yv	1
 託孤大臣	to;yq gu;zg da;ad if;aa	0
 托爾斯	to;fq er;ay si;jq	1
 托爾梅	to;fq er;ay mz;mm	0
-託尼叔叔	to;yq ni;ub uu;yx uu;yx	0
-託尼獎	to;yq ni;ub jd;qj	1
-託尼婭	to;yq ni;ub ya;ny	0
-託尼蓋	to;yq ni;ub gl;ch	0
-託尼賈	to;yq ni;ub jw;bx	1
-託尼阿倫	to;yq ni;ub aa;ek lp;rl	25
-託市收購	to;yq ui;wj ub;wj gb;bg	0
-託布津	to;yq bu;ju jn;dy	1
-託布魯克	to;yq bu;ju lu;yo ke;eg	0
-託希爾	to;yq xi;ib er;ay	0
-託帕石	to;yq pa;jb ui;kp	1
+托尼叔叔	to;fq ni;ub uu;yx uu;yx	0
+托尼獎	to;fq ni;ub jd;qj	1
+托尼婭	to;fq ni;ub ya;ny	0
+托尼蓋	to;fq ni;ub gl;ch	0
+托尼賈	to;fq ni;ub jw;bx	1
+托尼阿倫	to;fq ni;ub aa;ek lp;rl	25
+托市收購	to;fq ui;wj ub;wj gb;bg	0
+托布津	to;fq bu;ju jn;dy	1
+托布魯克	to;fq bu;ju lu;yo ke;eg	0
+托希爾	to;fq xi;ib er;ay	0
+托帕石	to;fq pa;jb ui;kp	1
 托幼服務	to;fq yb;ly fu;oy wu;mw	0
 托幼機構	to;fq yb;ly ji;mj gb;mg	1
-託底保障	to;yq di;gd bk;rd vh;ev	0
-託底安置	to;yq di;gd an;bn vi;sv	0
-託底政策	to;yq di;gd vg;wv ce;vc	0
-託底經濟	to;yq di;gd jy;sg ji;dq	0
-託拜厄斯	to;yq bl;uf ee;ie si;jq	22
+托底保障	to;fq di;gd bk;rd vh;ev	0
+托底安置	to;fq di;gd an;bn vi;sv	0
+托底政策	to;fq di;gd vg;wv ce;vc	0
+托底經濟	to;fq di;gd jy;sg ji;dq	0
+托拜厄斯	to;fq bl;uf ee;ie si;jq	22
 托斯卡納	to;fq si;jq ka;ub na;sn	1
-託斯特	to;yq si;jq te;ns	0
-託普雲農	to;yq pu;ob yp;yy ns;qi	0
-託普仕	to;yq pu;ob ui;ru	0
-託普利	to;yq pu;ob li;hd	0
-託普斯	to;yq pu;ob si;jq	0
+托斯特	to;fq si;jq te;ns	0
+托普雲農	to;fq pu;ob yp;yy ns;qi	0
+托普仕	to;fq pu;ob ui;ru	0
+托普利	to;fq pu;ob li;hd	0
+托普斯	to;fq pu;ob si;jq	0
 託朋友	to;yq pg;oo yb;yu	0
-託木斯克	to;yq mu;ad si;jq ke;eg	1
-託林寺	to;yq ln;mm si;ct	1
-託梅烏	to;yq mz;mm wu;ph	0
+托木斯克	to;fq mu;ad si;jq ke;eg	1
+托林寺	to;fq ln;mm si;ct	1
+托梅烏	to;fq mz;mm wu;ph	0
 託夢給	to;yq mg;cx gz;sh	0
-託槽矯正	to;yq ck;mc jc;uq vg;av	0
-託法替布	to;yq fa;dq ti;of bu;ju	1
-託洛伊	to;yq lo;dg yi;ry	0
+托槽矯正	to;fq ck;mc jc;uq vg;av	0
+托法替布	to;fq fa;dq ti;of bu;ju	1
+托洛伊	to;fq lo;dg yi;ry	0
 托熟人	to;fq uu;hu rf;pd	0
 托特蘭	to;fq te;ns lj;cj	0
 托特包	to;fq te;ns bk;gs	0
 托特納姆	to;fq te;ns na;sn mu;nm	1
-託珠單抗	to;yq vu;wv dj;kd kh;fk	1
-託瓦爾	to;yq wa;ad er;ay	1
+托珠單抗	to;fq vu;wv dj;kd kh;fk	1
+托瓦爾	to;fq wa;ad er;ay	1
 托盤包裝	to;fq pj;mb bk;gs vd;yv	0
 托盤廠家	to;fq pj;mb ih;gi jw;bu	0
 托盤尺寸	to;fq pj;mb ii;ad cp;ad	0
@@ -331623,29 +331619,29 @@ columns:
 托盤貨物	to;fq pj;mb ho;bh wu;nw	0
 托盤車	to;fq pj;mb ie;aa	0
 托盤裏	to;fq pj;mb li;wy	0
-託福作文	to;yq fu;uf zo;rv wf;wi	0
-託福寫作	to;yq fu;uf xx;bh zo;rv	0
-託福分數	to;yq fu;uf ff;bd uu;wl	0
-託福單詞	to;yq fu;uf dj;kd ci;ys	0
-託福口語	to;yq fu;uf kb;aa yu;yw	1
-託福聽力	to;yq fu;uf ty;ex li;gp	1
-託福培訓	to;yq fu;uf pz;tk xp;yi	0
-託福備考	to;yq fu;uf bz;ry kk;lk	0
-託福學習	to;yq fu;uf xt;zb xi;by	0
-託福成績	to;yq fu;uf ig;gg ji;sz	1
-託福報名	to;yq fu;uf bk;ex my;xk	0
-託福機經	to;yq fu;uf ji;mj jy;sg	0
-託福班	to;yq fu;uf bj;dw	0
-託福真題	to;yq fu;uf vf;uj ti;uy	0
-託福網考	to;yq fu;uf wh;sw kk;lk	0
+托福作文	to;fq fu;uf zo;rv wf;wi	0
+托福寫作	to;fq fu;uf xx;bh zo;rv	0
+托福分數	to;fq fu;uf ff;bd uu;wl	0
+托福單詞	to;fq fu;uf dj;kd ci;ys	0
+托福口語	to;fq fu;uf kb;aa yu;yw	1
+托福聽力	to;fq fu;uf ty;ex li;gp	1
+托福培訓	to;fq fu;uf pz;tk xp;yi	0
+托福備考	to;fq fu;uf bz;ry kk;lk	0
+托福學習	to;fq fu;uf xt;zb xi;by	0
+托福成績	to;fq fu;uf ig;gg ji;sz	1
+托福報名	to;fq fu;uf bk;ex my;xk	0
+托福機經	to;fq fu;uf ji;mj jy;sg	0
+托福班	to;fq fu;uf bj;dw	0
+托福真題	to;fq fu;uf vf;uj ti;uy	0
+托福網考	to;fq fu;uf wh;sw kk;lk	0
 托福考點	to;fq fu;uf kk;lk dm;hv	0
-託福英語	to;yq fu;uf yy;cy yu;yw	0
-託福要求	to;yq fu;uf yk;xn qq;ad	0
-託福詞彙	to;yq fu;uf ci;ys hv;jg	0
-託福課程	to;yq fu;uf ke;yg ig;hi	0
-託福輔導	to;yq fu;uf fu;if dk;cd	0
-託福閱讀	to;yq fu;uf yt;md du;ym	0
-託福高分	to;yq fu;uf gk;wk ff;bd	0
+托福英語	to;fq fu;uf yy;cy yu;yw	0
+托福要求	to;fq fu;uf yk;xn qq;ad	0
+托福詞彙	to;fq fu;uf ci;ys hv;jg	0
+托福課程	to;fq fu;uf ke;yg ig;hi	0
+托福輔導	to;fq fu;uf fu;if dk;cd	0
+托福閱讀	to;fq fu;uf yt;md du;ym	0
+托福高分	to;fq fu;uf gk;wk ff;bd	0
 託管業務	to;yq gr;vg ye;yl wu;mw	0
 託管中心	to;yq gr;vg vs;aa xn;dd	0
 託管雲	to;yq gr;vg yp;yy	0
@@ -331669,26 +331665,26 @@ columns:
 託管量	to;yq gr;vg ld;ol	0
 託管頁	to;yq gr;vg ye;ab	0
 托米奇	to;fq mi;dd qi;dk	1
-託素湖	to;yq su;sf hu;dh	0
-託納多雷	to;yq na;sn do;xx lz;yt	1
+托素湖	to;fq su;sf hu;dh	0
+托納多雷	to;fq na;sn do;xx lz;yt	1
 托維奇	to;fq wz;sv qi;dk	0
 托維爾	to;fq wz;sv er;ay	1
-託羅克	to;yq lo;sv ke;eg	0
+托羅克	to;fq lo;sv ke;eg	0
 托育中心	to;fq yu;os vs;aa xn;dd	0
 托育園	to;fq yu;os yr;ky	0
 托育早教	to;fq yu;os zk;ou jc;wx	0
 托育服務	to;fq yu;os fu;oy wu;mw	0
 托育機構	to;fq yu;os ji;mj gb;mg	0
-託腹帶	to;yq fu;of dl;jb	0
-託腹褲	to;yq fu;of ku;yk	0
-託莫里	to;yq mo;cd li;aa	0
-託蒙德	to;yq mg;cm de;xx	1
-託西奇	to;yq xi;aa qi;dk	1
+托腹帶	to;fq fu;of dl;jb	0
+托腹褲	to;fq fu;of ku;yk	0
+托莫里	to;fq mo;cd li;aa	0
+托蒙德	to;fq mg;cm de;xx	1
+托西奇	to;fq xi;aa qi;dk	1
 托起生命	to;fq qi;zj ug;na my;re	0
-託輥支架	to;yq gp;ik vi;uy jw;mj	0
-託輥組	to;yq gp;ik zu;sq	0
-託輥配件	to;yq gp;ik pz;yj jm;rn	0
-託邁酷客	to;yq ml;zw ku;yg ke;bg	0
+托輥支架	to;fq gp;ik vi;uy jw;mj	0
+托輥組	to;fq gp;ik zu;sq	0
+托輥配件	to;fq gp;ik pz;yj jm;rn	0
+托邁酷客	to;fq ml;zw ku;yg ke;bg	0
 託運價格	to;yq yp;zj jw;rj ge;mg	0
 託運公司	to;yq yp;zj gs;sb si;gk	0
 託運寵物	to;yq yp;zj is;bl wu;nw	0
@@ -331701,9 +331697,9 @@ columns:
 託運車輛	to;yq yp;zj ie;aa ld;il	0
 託運轎車	to;yq yp;zj jc;iq ie;aa	0
 托里尼	to;fq li;aa ni;ub	0
-託雷吉亞	to;yq lz;yt ji;ku ya;aa	1
-託雷基亞	to;yq lz;yt ji;tq ya;aa	0
-託雷波爾	to;yq lz;yt bo;dp er;ay	0
+托雷吉亞	to;fq lz;yt ji;ku ya;aa	1
+托雷基亞	to;fq lz;yt ji;tq ya;aa	0
+托雷波爾	to;fq lz;yt bo;dp er;ay	0
 托馬德	to;fq ma;ah de;xx	0
 托馬森	to;fq ma;ah sf;ml	1
 托馬索	to;fq ma;ah so;sb	1
@@ -333828,9 +333824,9 @@ columns:
 承德西部	ig;ad de;xx xi;aa bu;ek	0
 承德露露	ig;ad de;xx lu;yl lu;yl	0
 承恩公	ig;ad en;xy gs;sb	0
-承託力	ig;ad to;yq li;gp	0
-承託層	ig;ad to;yq cg;uc	0
-承託性	ig;ad to;yq xy;xu	0
+承托力	ig;ad to;fq li;gp	0
+承托層	ig;ad to;fq cg;uc	0
+承托性	ig;ad to;fq xy;xu	0
 承擔一切	ig;ad dj;fv yi;aa qx;dq	0
 承擔任務	ig;ad dj;fv rf;rr wu;mw	0
 承擔傷害	ig;ad dj;fv uh;ry hl;bk	0
@@ -340786,7 +340782,7 @@ columns:
 拒不退款	ju;fj bu;ad tv;zg kr;qu	0
 拒之於	ju;fj vi;dd yu;fd	1
 拒於門外	ju;fj yu;fd mf;aa wl;xb	0
-拒發籤證	ju;fj fa;du qm;vg vg;yd	0
+拒發簽證	ju;fj fa;du qm;vq vg;yd	0
 拒嫁豪門	ju;fj jw;nj hk;ub mf;aa	0
 拒宅日	ju;fj vl;bq ri;aa	0
 拒戴口罩	ju;fj dl;gg kb;aa vk;sv	0
@@ -340799,9 +340795,9 @@ columns:
 拒毒能力	ju;fj du;fm ng;sb li;gp	0
 拒毒防毒	ju;fj du;fm fh;ef du;fm	0
 拒水防油	ju;fj uv;ad fh;ef yb;dy	0
-拒籤信	ju;fj qm;vg xn;ry	0
-拒籤原因	ju;fj qm;vg yr;ix yn;kd	0
-拒籤記錄	ju;fj qm;vg ji;yj lu;jl	0
+拒簽信	ju;fj qm;vq xn;ry	0
+拒簽原因	ju;fj qm;vq yr;ix yn;kd	0
+拒簽記錄	ju;fj qm;vq ji;yj lu;jl	0
 拒絕一次	ju;fj jt;sb yi;aa ci;dq	0
 拒絕上場	ju;fj jt;sb uh;aa ih;ty	0
 拒絕上學	ju;fj jt;sb uh;aa xt;zb	0
@@ -360189,7 +360185,7 @@ columns:
 政策感召	vg;wv ce;vc gj;xx vk;kd	0
 政策手段	vg;wv ce;vc ub;pa dr;ud	0
 政策打壓	vg;wv ce;vc da;fd ya;ty	0
-政策託底	vg;wv ce;vc to;yq di;gd	0
+政策托底	vg;wv ce;vc to;fq di;gd	0
 政策扶持	vg;wv ce;vc fu;ff ii;fs	1
 政策扶植	vg;wv ce;vc fu;ff vi;mv	0
 政策承諾	vg;wv ce;vc ig;ad no;yr	0
@@ -369993,7 +369989,7 @@ columns:
 新紮師妹	xn;jq va;sv ui;vb mz;nw	0
 新打算	xn;jq da;fd sr;vc	0
 新打野	xn;jq da;fd ye;ly	0
-新託福	xn;jq to;yq fu;uf	0
+新托福	xn;jq to;fq fu;uf	0
 新批發	xn;jq pi;fb fa;du	0
 新批次	xn;jq pi;fb ci;dq	0
 新技巧	xn;jq ji;fv qc;gk	0
@@ -373989,7 +373985,7 @@ columns:
 旅遊稅	lv;fp yb;zy uv;hd	0
 旅遊空間	lv;fp yb;zy ks;xg jm;mo	0
 旅遊策劃	lv;fp yb;zy ce;vc hw;dh	0
-旅遊籤	lv;fp yb;zy qm;vg	0
+旅遊簽	lv;fp yb;zy qm;vq	0
 旅遊類	lv;fp yb;zy lz;yl	0
 旅遊類型	lv;fp yb;zy lz;yl xy;tx	0
 旅遊精品	lv;fp yb;zy jy;mq pn;kk	0
@@ -375299,7 +375295,7 @@ columns:
 無手續	wu;rh ub;pa xu;sm	0
 無手續費	wu;rh ub;pa xu;sm fz;bf	0
 無打擾	wu;rh da;fd rk;fy	0
-無託步槍	wu;rh to;yq bu;vx qd;mc	0
+無托步槍	wu;rh to;fq bu;vx qd;mc	0
 無扣分	wu;rh kb;fk ff;bd	0
 無揚塵	wu;rh yh;fy if;tl	0
 無扭曲	wu;rh nq;fi qu;aa	0
@@ -385616,7 +385612,7 @@ columns:
 普蘭舒	pu;ob lj;cj uu;yu	0
 普內科	pu;ob nz;kr ke;hd	0
 普列夫	pu;ob lx;dd fu;ad	1
-普列託	pu;ob lx;dd to;yq	1
+普列托	pu;ob lx;dd to;fq	1
 普利亞	pu;ob li;hd ya;aa	0
 普利茲克	pu;ob li;hd zi;cy ke;eg	0
 普利製藥	pu;ob li;hd vi;yv yk;cl	0
@@ -385705,7 +385701,7 @@ columns:
 普拉博沃	pu;ob la;fl bo;uc wo;dy	0
 普拉塔	pu;ob la;fl ta;td	1
 普拉姆	pu;ob la;fl mu;nm	1
-普拉託	pu;ob la;fl to;yq	55
+普拉托	pu;ob la;fl to;fq	55
 普拉格	pu;ob la;fl ge;mg	1
 普拉瑪	pu;ob la;fl ma;wm	0
 普拉納	pu;ob la;fl na;sn	0
@@ -385788,7 +385784,7 @@ columns:
 普益財富	pu;ob yi;mb cl;bc fu;bf	0
 普碳鋼	pu;ob tj;ut gh;jg	0
 普納替尼	pu;ob na;sn ti;of ni;ub	0
-普羅託斯	pu;ob lo;sv to;yq si;jq	0
+普羅托斯	pu;ob lo;sv to;fq si;jq	0
 普羅斯	pu;ob lo;sv si;jq	1
 普羅斯特	pu;ob lo;sv si;jq te;ns	1
 普羅旺世	pu;ob lo;sv wh;ow ui;ca	0
@@ -391671,7 +391667,7 @@ columns:
 曼爾幹	mj;oy er;ay gj;ug	0
 曼尼亞	mj;oy ni;ub ya;aa	0
 曼尼爾	mj;oy ni;ub er;ay	0
-曼尼託巴	mj;oy ni;ub to;yq ba;ag	1
+曼尼托巴	mj;oy ni;ub to;fq ba;ag	1
 曼尼普爾	mj;oy ni;ub pu;ob er;ay	1
 曼尼通	mj;oy ni;ub ts;zy	0
 曼巴學院	mj;oy ba;ag xt;zb yr;ew	0
@@ -391681,7 +391677,7 @@ columns:
 曼市雙雄	mj;oy ui;wj ud;vy xs;vh	0
 曼德拉草	mj;oy de;xx la;fl ck;cz	0
 曼德雷	mj;oy de;xx lz;yt	0
-曼託瓦	mj;oy to;yq wa;ad	1
+曼托瓦	mj;oy to;fq wa;ad	1
 曼斯特	mj;oy si;jq te;ns	1
 曼朱基奇	mj;oy vu;pw ji;tq qi;dk	0
 曼朱基齊	mj;oy vu;pw ji;tq qi;we	0
@@ -403969,7 +403965,6 @@ columns:
 李扶舟	li;mz fu;ff vb;pd	0
 李承之	li;mz ig;ad vi;dd	0
 李承乾	li;mz ig;ad gj;uq	0
-李承幹	li;mz ig;ad gj;ug	0
 李承德	li;mz ig;ad de;xx	0
 李承志	li;mz ig;ad vi;xu	1
 李承恕	li;mz ig;ad uu;xr	0
@@ -412743,21 +412738,21 @@ columns:
 棲霞市委	qi;mq xw;yj ui;wj wz;hn	0
 棲霞建設	qi;mq xw;yj jm;zy ue;yu	0
 棲霞蘋果	qi;mq xw;yj py;cp go;tm	0
-慄喉蜂虎	li;xl hb;kh fg;if hu;hj	0
+栗喉蜂虎	li;mx hb;kh fg;if hu;hj	0
 栗子中	li;mx zi;aa vs;aa	0
 栗子殼	li;mx zi;aa ke;uj	0
 栗子頭	li;mx zi;aa tb;yd	0
 栗子姐	li;mx zi;aa jx;nq	0
 栗子泥	li;mx zi;aa ni;dn	0
 栗子色	li;mx zi;aa se;db	0
-慄山未來	li;xl uj;aa wz;ex ll;ad	0
-慄戰書	li;xl vj;gd uu;oy	0
-慄林忠道	li;xl ln;mm vs;xv dk;zu	1
-慄棕色	li;xl zs;mz se;db	0
-慄浩洋	li;xl hk;dg yh;dy	1
-慄田貫一	li;xl tm;aa gr;bm yi;aa	0
+栗山未來	li;mx uj;aa wz;ex ll;ad	0
+栗戰書	li;mx vj;gd uu;oy	0
+栗林忠道	li;mx ln;mm vs;xv dk;zu	1
+栗棕色	li;mx zs;mz se;db	0
+栗浩洋	li;mx hk;dg yh;dy	1
+栗田貫一	li;mx tm;aa gr;bm yi;aa	0
 栗色頭髮	li;mx se;db tb;yd fa;ib	0
-慄藝予	li;xl yi;cy yu;sa	0
+栗藝予	li;mx yi;cy yu;sa	0
 株型優美	vu;mv xy;tx yb;rw mz;dy	0
 株型緊湊	vu;mv xy;tx jn;sy cb;dz	0
 株型美觀	vu;mv xy;tx mz;dy gr;jv	0
@@ -418109,10 +418104,10 @@ columns:
 檳榔香	by;mb lh;ml xd;ho	0
 檳榔香	bn;mb lh;ml xd;ho	0
 槭樹科	qi;mq uu;mc ke;hd	0
-槽型託輥	ck;mc xy;tx to;yq gp;ik	0
+槽型托輥	ck;mc xy;tx to;fq gp;ik	0
 槽頭肉	ck;mc tb;yd rb;ad	0
 槽式橋架	ck;mc ui;gy qc;mq jw;mj	0
-槽形託輥	ck;mc xy;pk to;yq gp;ik	0
+槽形托輥	ck;mc xy;pk to;fq gp;ik	0
 槽點不斷	ck;mc dm;hv bu;ad dr;ja	0
 槽點多	ck;mc dm;hv do;xx	0
 槽點多多	ck;mc dm;hv do;xx do;xx	0
@@ -425885,7 +425880,7 @@ columns:
 比我胖	bi;bb wo;pd ph;ob	0
 比我高	bi;bb wo;pd gk;wk	0
 比打工強	bi;bb da;fd gs;aa qd;gi	0
-比託洛	bi;bb to;yq lo;dg	0
+比托洛	bi;bb to;fq lo;dg	0
 比投資	bi;bb tb;fu zi;bc	0
 比擔當	bi;bb dj;fv dh;tk	0
 比拉吉	bi;bb la;fl ji;ku	0
@@ -426017,7 +426012,7 @@ columns:
 比蒙帝國	bi;bb mg;cm di;jb go;kh	0
 比表面積	bi;bb bc;fy mm;aa ji;hz	0
 比試一番	bi;bb ui;yu yi;aa fj;tm	0
-比諾託	bi;bb no;yr to;yq	0
+比諾托	bi;bb no;yr to;fq	0
 比誰差	bi;bb uv;yv ia;yg	0
 比貝爾	bi;bb bz;ob er;ay	0
 比質量	bi;bb vi;bj ld;ol	0
@@ -426791,7 +426786,7 @@ columns:
 畢業就業	bi;aa ye;yl jq;yj ye;yl	0
 畢業展	bi;aa ye;yl vj;uy	0
 畢業工作	bi;aa ye;yl gs;aa zo;rv	0
-畢業工籤	bi;aa ye;yl gs;aa qm;vg	0
+畢業工簽	bi;aa ye;yl gs;aa qm;vq	0
 畢業工資	bi;aa ye;yl gs;aa zi;bc	0
 畢業年份	bi;aa ye;yl nm;ra ff;rf	0
 畢業年限	bi;aa ye;yl nm;ra xm;eg	0
@@ -426913,7 +426908,6 @@ columns:
 畢雯珺	bi;aa wf;yw jp;wj	1
 畢飛宇	bi;aa fz;ff yu;by	1
 毗盧殿	pi;tb lu;hm dm;ug	1
-毗婆屍	pi;tb po;nb ui;us	0
 毗婆舍那	pi;tb po;nb ue;ru na;el	0
 毗沙門天	pi;tb ua;du mf;aa tm;ad	0
 毗舍童子	pi;tb ue;ru ts;ll zi;aa	0
@@ -435403,7 +435397,7 @@ columns:
 沙弗萊石	ua;du fu;aa ll;cl ui;kp	0
 沙德沃克	ua;du de;xx wo;dy ke;eg	1
 沙扎比	ua;du va;fg bi;bb	0
-沙託魯	ua;du to;yq lu;yo	0
+沙托魯	ua;du to;fq lu;yo	0
 沙揚娜拉	ua;du yh;fy na;nn la;fl	0
 沙拉夫	ua;du la;fl fu;ad	0
 沙拉拉	ua;du la;fl la;fl	1
@@ -439322,7 +439316,7 @@ columns:
 波恩愛	bo;dp en;xy ai;xw	0
 波恩愛秀	bo;dp en;xy ai;xw xq;hn	0
 波打線	bo;dp da;fd xm;sq	1
-波託菲諾	bo;dp to;yq fz;cf no;yr	0
+波托菲諾	bo;dp to;fq fz;cf no;yr	0
 波折不斷	bo;dp ve;fj bu;ad dr;ja	0
 波拉尼	bo;dp la;fl ni;ub	0
 波拉尼奧	bo;dp la;fl ni;ub ao;db	0
@@ -441259,7 +441253,7 @@ columns:
 洛莉塔	lo;dg li;cl ta;td	1
 洛莉塔婭	lo;dg li;cl ta;td ya;ny	0
 洛菲斯	lo;dg fz;cf si;jq	0
-洛蒂託	lo;dg di;cd to;yq	0
+洛蒂托	lo;dg di;cd to;fq	0
 洛西亞	lo;dg xi;aa ya;aa	0
 洛門鎮	lo;dg mf;aa vf;jv	0
 洛陽東	lo;dg yh;ey ds;ad	1
@@ -453536,7 +453530,7 @@ columns:
 溫補食物	wf;dm bu;yf ui;rl wu;nw	0
 溫裕紅	wf;dm yu;yg hs;sg	0
 溫言軟語	wf;dm yj;wk rr;iq yu;yw	0
-溫貝託	wf;dm bz;ob to;yq	0
+溫貝托	wf;dm bz;ob to;fq	0
 溫貞菱	wf;dm vf;bb ly;cl	0
 溫賴特	wf;dm ll;uf te;ns	0
 溫達集團	wf;dm da;zy ji;vm tr;kv	0
@@ -454353,7 +454347,7 @@ columns:
 遊戲手	yb;zy xi;gd ub;pa	0
 遊戲手機	yb;zy xi;gd ub;pa ji;mj	0
 遊戲手遊	yb;zy xi;gd ub;pa yb;zy	0
-遊戲託	yb;zy xi;gd to;yq	0
+遊戲托	yb;zy xi;gd to;fq	0
 遊戲技巧	yb;zy xi;gd ji;fv qc;gk	0
 遊戲技能	yb;zy xi;gd ji;fv ng;sb	0
 遊戲折扣	yb;zy xi;gd ve;fj kb;fk	0
@@ -470649,7 +470643,7 @@ columns:
 特價門票	te;ns jw;rj mf;aa pc;xu	0
 特優區	te;ns yb;rw qu;kp	0
 特優級	te;ns yb;rw ji;sj	0
-特倫託	te;ns lp;rl to;yq	1
+特倫托	te;ns lp;rl to;fq	1
 特倫蒂諾	te;ns lp;rl di;cd no;yr	0
 特倫頓	te;ns lp;rl dp;yt	1
 特供機	te;ns gs;rg ji;mj	0
@@ -473138,7 +473132,7 @@ columns:
 狗年生肖	gb;qj nm;ra ug;na xc;xo	0
 狗年限定	gb;qj nm;ra xm;eg dy;bp	0
 狗打架	gb;qj da;fd jw;mj	0
-狗託玩家	gb;qj to;yq wj;wy jw;bu	0
+狗托玩家	gb;qj to;fq wj;wy jw;bu	0
 狗搜索	gb;qj sb;fs so;sb	0
 狗操人	gb;qj ck;fz rf;pd	0
 狗日人	gb;qj ri;aa rf;pd	0
@@ -479957,10 +479951,10 @@ columns:
 現場答疑	xm;wj ih;ty da;vh yi;bp	0
 現場答辯	xm;wj ih;ty da;vh bm;yx	0
 現場答題	xm;wj ih;ty da;vh ti;uy	0
-現場籤	xm;wj ih;ty qm;vg	0
+現場簽	xm;wj ih;ty qm;vq	0
 現場簽到	xm;wj ih;ty qm;vq dk;dv	0
 現場簽名	xm;wj ih;ty qm;vq my;xk	0
-現場籤售	xm;wj ih;ty qm;vg ub;kv	0
+現場簽售	xm;wj ih;ty qm;vq ub;kv	0
 現場簽字	xm;wj ih;ty qm;vq zi;bz	0
 現場簽約	xm;wj ih;ty qm;vq yt;su	0
 現場簽證	xm;wj ih;ty qm;vq vg;yd	0
@@ -482698,7 +482692,7 @@ columns:
 瓜皮君	gw;pd pi;ad jp;ky	0
 瓜類作物	gw;pd lz;yl zo;rv wu;nw	0
 瓜類蔬菜	gw;pd lz;yl uu;cu cl;cc	0
-瓜納華託	gw;pd na;sn hw;ca to;yq	1
+瓜納華托	gw;pd na;sn hw;ca to;fq	1
 瓜菜種植	gw;pd cl;cc vs;hv vi;mv	0
 瓜蔞種植	gw;pd lb;cl vs;hv vi;mv	0
 瓜蔞籽	gw;pd lb;cl zi;mz	0
@@ -482980,7 +482974,7 @@ columns:
 甘望星	gj;ca wh;wo xy;ou	1
 甘某某	gj;ca mb;mg mb;mg	0
 甘檸真	gj;ca ny;mn vf;uj	0
-甘慄仁	gj;ca li;xl rf;re	1
+甘栗仁	gj;ca li;mx rf;re	1
 甘棠鎮	gj;ca th;mk vf;jv	0
 甘汁園	gj;ca vi;du yr;ky	0
 甘泉宮	gj;ca qr;ub gs;bl	1
@@ -487239,7 +487233,7 @@ columns:
 申根區	uf;aa gf;mg qu;kp	0
 申根國	uf;aa gf;mg go;kh	0
 申根國家	uf;aa gf;mg go;kh jw;bu	0
-申根籤	uf;aa gf;mg qm;vg	0
+申根簽	uf;aa gf;mg qm;vq	0
 申正根	uf;aa vg;av gf;mg	0
 申河均	uf;aa he;dk jp;ty	0
 申洲國際	uf;aa vb;dv go;kh ji;ej	0
@@ -487898,8 +487892,8 @@ columns:
 電動窗簾	dm;yd ds;lv id;xx lm;vl	0
 電動童車	dm;yd ds;lv ts;ll ie;aa	0
 電動缸	dm;yd ds;lv gh;fg	0
-電動腰託	dm;yd ds;lv yk;oy to;yq	0
-電動腿託	dm;yd ds;lv tv;ot to;yq	0
+電動腰托	dm;yd ds;lv yk;oy to;fq	0
+電動腿托	dm;yd ds;lv tv;ot to;fq	0
 電動船	dm;yd ds;lv ir;vk	1
 電動船舶	dm;yd ds;lv ir;vk bo;vb	0
 電動蝶閥	dm;yd ds;lv dx;im fa;mf	0
@@ -488536,7 +488530,7 @@ columns:
 電子競價	dm;yd zi;aa jy;jj jw;rj	0
 電子競賽	dm;yd zi;aa jy;jj sl;bb	0
 電子筆	dm;yd zi;aa bi;vy	0
-電子籤	dm;yd zi;aa qm;vg	0
+電子簽	dm;yd zi;aa qm;vq	0
 電子簽到	dm;yd zi;aa qm;vq dk;dv	0
 電子簽章	dm;yd zi;aa qm;vq vh;lz	0
 電子簽約	dm;yd zi;aa qm;vq yt;su	0
@@ -489917,7 +489911,7 @@ columns:
 電競首頁	dm;yd jy;jj ub;qz ye;ab	0
 電競高手	dm;yd jy;jj gk;wk ub;pa	0
 電競鼠標	dm;yd jy;jj uu;ju bc;mp	0
-電籤版	dm;yd qm;vg bj;pf	0
+電簽版	dm;yd qm;vq bj;pf	0
 電管家	dm;yd gr;vg jw;bu	0
 電箱吉他	dm;yd xd;vx ji;ku ta;ry	0
 電絮凝	dm;yd xu;sr ny;dy	0
@@ -500778,7 +500772,7 @@ columns:
 直接喫	vi;uq jx;fq ii;kq	0
 直接喫掉	vi;uq jx;fq ii;kq dc;fv	0
 直接合作	vi;uq jx;fq he;rk zo;rv	0
-直接合並	vi;uq jx;fq he;rk by;qy	0
+直接合併	vi;uq jx;fq he;rk by;rb	0
 直接同意	vi;uq jx;fq ts;kk yi;xy	0
 直接吐槽	vi;uq jx;fq tu;kt ck;mc	0
 直接向	vi;uq jx;fq xd;pk	0
@@ -501602,7 +501596,7 @@ columns:
 直筒裙	vi;uq ts;vt qp;yj	0
 直筒褲子	vi;uq ts;vt ku;yk zi;aa	0
 直筒靴	vi;uq ts;vt xt;gh	0
-直籤工具	vi;uq qm;vg gs;aa ju;ba	0
+直簽工具	vi;uq qm;vq gs;aa ju;ba	0
 直管企業	vi;uq gr;vg qi;rv ye;yl	0
 直管公房	vi;uq gr;vg gs;sb fh;hf	0
 直管區	vi;uq gr;vg qu;kp	0
@@ -511241,7 +511235,7 @@ columns:
 磚家們	vr;uv jw;bu mf;rm	1
 磚家叫獸	vr;uv jw;bu jc;kj ub;qu	1
 磚帶網	vr;uv dl;jb wh;sw	0
-磚機託板	vr;uv ji;mj to;yq bj;mf	0
+磚機托板	vr;uv ji;mj to;fq bj;mf	0
 磚機設備	vr;uv ji;mj ue;yu bz;ry	0
 磚混房屋	vr;uv hp;dk fh;hf wu;uv	0
 磚煙囪	vr;uv yj;ht cs;pd	0
@@ -519946,7 +519940,7 @@ columns:
 科級領導	ke;hd ji;sj ly;yl dk;cd	0
 科經局	ke;hd jy;sg ju;uk	0
 科維亞特	ke;hd wz;sv ya;aa te;ns	0
-科維託娃	ke;hd wz;sv to;yq wa;ng	1
+科維托娃	ke;hd wz;sv to;fq wa;ng	1
 科網股	ke;hd wh;sw gu;ou	0
 科羅廖夫	ke;hd lo;sv lc;gl fu;ad	0
 科羅拉	ke;hd lo;sv la;fl	0
@@ -529320,15 +529314,14 @@ columns:
 籌集物資	ib;vu ji;vm wu;nw zi;bc	0
 籌集經費	ib;vu ji;vm jy;sg fz;bf	0
 籌集資本	ib;vu ji;vm zi;bc bf;aa	0
-籤三方	qm;vg sj;aa fh;dg	1
+簽三方	qm;vq sj;aa fh;dg	1
 簽上名字	qm;vq uh;aa my;xk zi;bz	0
 簽下保羅	qm;vq xw;ab bk;rd lo;sv	0
 簽下這名	qm;vq xw;ab ve;zy my;xk	0
-籤不籤	qm;vg bu;ad qm;vg	1
-籤個到	qm;vg ge;rg dk;dv	0
-籤個名吧	qm;vg ge;rg my;xk ba;kb	0
-籤個字	qm;vg ge;rg zi;bz	100
-籤公司	qm;vg gs;sb si;gk	0
+簽不簽	qm;vq bu;ad qm;vq	1
+簽個到	qm;vq ge;rg dk;dv	0
+簽個名吧	qm;vq ge;rg my;xk ba;kb	0
+簽公司	qm;vq gs;sb si;gk	0
 簽到人數	qm;vq dk;dv rf;pd uu;wl	0
 簽到任務	qm;vq dk;dv rf;rr wu;mw	0
 簽到入場	qm;vq dk;dv ru;pd ih;ty	0
@@ -529389,7 +529382,7 @@ columns:
 簽名籃球	qm;vq my;xk lj;vj qq;wq	0
 簽名設計	qm;vq my;xk ue;yu ji;yu	0
 簽名鞋	qm;vq my;xk xx;gg	0
-籤售活動	qm;vg ub;kv ho;du ds;lv	0
+簽售活動	qm;vq ub;kv ho;du ds;lv	0
 簽字人	qm;vq zi;bz rf;pd	0
 簽字人員	qm;vq zi;bz rf;pd yr;kb	0
 簽字同意	qm;vq zi;bz ts;kk yi;xy	0
@@ -529408,14 +529401,14 @@ columns:
 簽完字	qm;vq wj;by zi;bz	0
 簽定協議	qm;vq dy;bp xx;ul yi;yy	1
 簽定合同	qm;vq dy;bp he;rk ts;kk	1
-籤工作	qm;vg gs;aa zo;rv	0
-籤承諾書	qm;vg ig;ad no;yr uu;oy	0
+簽工作	qm;vq gs;aa zo;rv	0
+簽承諾書	qm;vq ig;ad no;yr uu;oy	0
 簽收後	qm;vq ub;wj hb;xw	0
 簽收快遞	qm;vq ub;wj ky;xd di;zh	0
 簽收時間	qm;vq ub;wj ui;os jm;mo	0
-籤獨家	qm;vg du;qu jw;bu	0
+簽獨家	qm;vq du;qu jw;bu	0
 籤王之王	qm;vg wh;aa vi;dd wh;aa	0
-籤生死狀	qm;vg ug;na si;db vd;qp	0
+簽生死狀	qm;vq ug;na si;db vd;qp	0
 簽約一批	qm;vq yt;su yi;aa pi;fb	0
 簽約中	qm;vq yt;su vs;aa	0
 簽約主體	qm;vq yt;su vu;dw ti;gd	0
@@ -529527,7 +529520,7 @@ columns:
 簽證好辦	qm;vq vg;yd hk;nz bj;lx	0
 簽證延期	qm;vq vg;yd yj;zv qi;oq	0
 簽證手續	qm;vq vg;yd ub;pa xu;sm	0
-簽證拒籤	qm;vq vg;yd ju;fj qm;vg	0
+簽證拒簽	qm;vq vg;yd ju;fj qm;vq	0
 簽證指南	qm;vq vg;yd vi;fv nj;ua	0
 簽證攻略	qm;vq vg;yd gs;wg lt;tg	0
 簽證政策	qm;vq vg;yd vg;wv ce;vc	0
@@ -529556,7 +529549,7 @@ columns:
 簽證面試	qm;vq vg;yd mm;aa ui;yu	0
 簽證頁	qm;vq vg;yd ye;ab	0
 簽證預約	qm;vq vg;yd yu;yy yt;su	0
-籤購單	qm;vg gb;bg dj;kd	0
+簽購單	qm;vq gb;bg dj;kd	0
 簽過字	qm;vq go;zg zi;bz	0
 籤運不佳	qm;vg yp;zj bu;ad jw;rg	1
 簡中式	jm;vj vs;aa ui;gy	0
@@ -530904,7 +530897,7 @@ columns:
 管道改造	gr;vg dk;zu gl;wj zk;zg	0
 管道敷設	gr;vg dk;zu fu;wf ue;yu	0
 管道施工	gr;vg dk;zu ui;fy gs;aa	0
-管道木託	gr;vg dk;zu mu;ad to;yq	0
+管道木托	gr;vg dk;zu mu;ad to;fq	0
 管道材料	gr;vg dk;zu cl;mc lc;md	0
 管道材質	gr;vg dk;zu cl;mc vi;bj	0
 管道標誌	gr;vg dk;zu bc;mp vi;yv	0
@@ -534573,14 +534566,14 @@ columns:
 素食館	su;sf ui;rl gr;ug	0
 素餃子	su;sf jc;uj zi;aa	0
 素高湯	su;sf gk;wk th;dy	0
-索倫託	so;sb lp;rl to;yq	1
+索倫托	so;sb lp;rl to;fq	1
 索倫森	so;sb lp;rl sf;ml	1
 索伯爾	so;sb bo;rb er;ay	0
 索伯車隊	so;sb bo;rb ie;aa dv;eu	6
 索元禮	so;sb yr;aw li;ud	1
 索克斯	so;sb ke;eg si;jq	0
 索蘭克	so;sb lj;cj ke;eg	0
-索蘭託	so;sb lj;cj to;yq	1
+索蘭托	so;sb lj;cj to;fq	1
 索內斯	so;sb nz;kr si;jq	1
 索凌路	so;sb ly;dl lu;zg	0
 索凡替尼	so;sb fj;jd ti;of ni;ub	1
@@ -536090,7 +536083,7 @@ columns:
 紅怡院	hs;sg yi;xt yr;ew	0
 紅手套	hs;sg ub;pa tk;di	0
 紅手指	hs;sg ub;pa vi;fv	0
-紅託竹蓀	hs;sg to;yq vu;gg sp;cs	0
+紅托竹蓀	hs;sg to;fq vu;gg sp;cs	0
 紅披風	hs;sg pi;fp fg;ji	0
 紅拂夜奔	hs;sg fu;ff ye;wd bf;dc	0
 紅指甲	hs;sg vi;fv jw;aa	0
@@ -538112,7 +538105,7 @@ columns:
 納德拉	na;sn de;xx la;fl	0
 納思達	na;sn si;xt da;zy	0
 納恩博	na;sn en;xy bo;uc	1
-納託利	na;sn to;yq li;hd	1
+納托利	na;sn to;fq li;hd	1
 納指期貨	na;sn vi;fv qi;oq ho;bh	0
 納撒尼爾	na;sn sa;fs ni;ub er;ay	1
 納斯卡	na;sn si;jq ka;ub	1
@@ -546102,7 +546095,7 @@ columns:
 維克特	wz;sv ke;eg te;ns	1
 維克特利	wz;sv ke;eg te;ns li;hd	0
 維蘭德	wz;sv lj;cj de;xx	1
-維內託	wz;sv nz;kr to;yq	0
+維內托	wz;sv nz;kr to;fq	0
 維利亞	wz;sv li;hd ya;aa	0
 維力醫療	wz;sv li;gp yi;yu lc;bl	0
 維加斯	wz;sv jw;lk si;jq	1
@@ -547736,7 +547729,7 @@ columns:
 纜車站	lj;sj ie;aa vj;lv	0
 纜風繩	lj;sj fg;ji ug;sm	0
 緹麗莎爾	ti;su li;ll ua;cu er;ay	0
-緹娜託尼	ti;su na;nn to;yq ni;ub	0
+緹娜托尼	ti;su na;nn to;fq ni;ub	0
 緝拿兇手	ji;se na;uh xs;ex ub;pa	0
 緝槍治爆	ji;se qd;mc vi;dt bk;hb	0
 緝查布控	ji;se ia;md bu;ju ks;fk	0
@@ -547776,7 +547769,7 @@ columns:
 緩衝牀	hr;sy is;xv id;pm	0
 緩衝性	hr;sy is;xv xy;xu	0
 緩衝性能	hr;sy is;xv xy;xu ng;sb	0
-緩衝託輥	hr;sy is;xv to;yq gp;ik	0
+緩衝托輥	hr;sy is;xv to;fq gp;ik	0
 緩衝時間	hr;sy is;xv ui;os jm;mo	0
 緩衝機構	hr;sy is;xv ji;mj gb;mg	0
 緩衝材料	hr;sy is;xv cl;mc lc;md	0
@@ -549079,7 +549072,7 @@ columns:
 網上競拍	wh;sw uh;aa jy;jj pl;fb	0
 網上答疑	wh;sw uh;aa da;vh yi;bp	0
 網上答題	wh;sw uh;aa da;vh ti;uy	0
-網上籤約	wh;sw uh;aa qm;vg yt;su	0
+網上簽約	wh;sw uh;aa qm;vq yt;su	0
 網上算命	wh;sw uh;aa sr;vc my;re	0
 網上管理	wh;sw uh;aa gr;vg li;wl	0
 網上約	wh;sw uh;aa yt;su	0
@@ -551170,7 +551163,7 @@ columns:
 羅倫士	lo;sv lp;rl ui;aa	0
 羅伯塔	lo;sv bo;rb ta;td	1
 羅伯張	lo;sv bo;rb vh;gi	0
-羅伯託	lo;sv bo;rb to;yq	1
+羅伯托	lo;sv bo;rb to;fq	1
 羅伯森	lo;sv bo;rb sf;ml	1
 羅伯特森	lo;sv bo;rb te;ns sf;ml	38
 羅伯特蕭	lo;sv bo;rb te;ns xc;cs	0
@@ -551221,7 +551214,7 @@ columns:
 羅城鎮	lo;sv ig;ti vf;jv	0
 羅塞夫	lo;sv sl;tb fu;ad	0
 羅塞爾	lo;sv sl;tb er;ay	1
-羅塞託	lo;sv sl;tb to;yq	0
+羅塞托	lo;sv sl;tb to;fq	0
 羅塞特	lo;sv sl;tb te;ns	0
 羅塞蒂	lo;sv sl;tb di;cd	1
 羅士信	lo;sv ui;aa xn;ry	1
@@ -551321,7 +551314,7 @@ columns:
 羅成和	lo;sv ig;gg he;hk	0
 羅成輝	lo;sv ig;gg hv;gj	0
 羅托克	lo;sv to;fq ke;eg	0
-羅託魯阿	lo;sv to;yq lu;yo aa;ek	0
+羅托魯阿	lo;sv to;fq lu;yo aa;ek	0
 羅振興	lo;sv vf;fi xy;ba	0
 羅振華	lo;sv vf;fi hw;ca	0
 羅敏敏	lo;sv mn;wm mn;wm	0
@@ -555107,7 +555100,7 @@ columns:
 翁祖亮	wg;yg zu;uq ld;wj	0
 翁草村	wg;yg ck;cz cp;mc	1
 翁虹三級	wg;yg hs;ig sj;aa ji;sj	0
-翁貝託	wg;yg bz;ob to;yq	1
+翁貝托	wg;yg bz;ob to;fq	1
 翁鐵慧	wg;yg tx;jg hv;xh	1
 翁靜晶	wg;yg jy;qv jy;oo	1
 翅片式	ii;yv pm;pa ui;gy	0
@@ -562944,7 +562937,7 @@ columns:
 肯特山	kf;ov te;ns uj;aa	1
 肯特郡	kf;ov te;ns jp;ej	1
 肯犧牲	kf;ov xi;nx ug;nu	0
-肯瑞託	kf;ov rv;we to;yq	1
+肯瑞托	kf;ov rv;we to;fq	1
 肯用功	kf;ov ys;kf gs;lg	0
 肯用心	kf;ov ys;kf xn;dd	0
 肯耐珂薩	kf;ov nl;ce ke;wk sa;ci	0
@@ -571469,7 +571462,7 @@ columns:
 自鎖器	zi;pa so;jb qi;kk	0
 自鎖開關	zi;pa so;jb kl;mk gr;ma	0
 自鎖式	zi;pa so;jb ui;gy	1
-自鎖託槽	zi;pa so;jb to;yq ck;mc	0
+自鎖托槽	zi;pa so;jb to;fq ck;mc	0
 自鎖螺母	zi;pa so;jb lo;il mu;vd	0
 自鎖裝置	zi;pa so;jb vd;yv vi;sv	0
 自鎮定	zi;pa vf;jv dy;bp	0
@@ -574353,7 +574346,7 @@ columns:
 艾某某	ai;ci mb;mg mb;mg	0
 艾檸檬	ai;ci ny;mn mg;mm	0
 艾柯卡	ai;ci ke;mk ka;ub	1
-艾慄慄	ai;ci li;xl li;xl	0
+艾栗栗	ai;ci li;mx li;mx	0
 艾格努	ai;ci ge;mg nu;ln	0
 艾格爾	ai;ci ge;mg er;ay	2
 艾格尼絲	ai;ci ge;mg ni;ub si;ss	1
@@ -576425,7 +576418,7 @@ columns:
 蘇叔叔	su;ch uu;yx uu;yx	0
 蘇可可	su;ch ke;dk ke;dk	0
 蘇可馨	su;ch ke;dk xn;xu	0
-蘇吉亞託	su;ch ji;ku ya;aa to;yq	0
+蘇吉亞托	su;ch ji;ku ya;aa to;fq	0
 蘇同學	su;ch ts;kk xt;zb	0
 蘇向晚	su;ch xd;pk wj;om	0
 蘇啓明	su;ch qi;kw my;oo	0
@@ -579549,7 +579542,6 @@ columns:
 荔枝果肉	li;cl vi;mv go;tm rb;ad	0
 荔枝溝	li;cl vi;mv gb;dg	0
 荔枝灣	li;cl vi;mv wj;dg	1
-荔枝灣湧	li;cl vi;mv wj;dg ys;dy	0
 荔枝病	li;cl vi;mv by;bb	0
 荔枝皮	li;cl vi;mv pi;ad	0
 荔枝直播	li;cl vi;mv vi;uq bo;ff	0
@@ -580462,7 +580454,7 @@ columns:
 莫文驊	mo;cd wf;wi hw;mh	1
 莫斯利安	mo;cd si;jq li;hd an;bn	0
 莫斯卡	mo;cd si;jq ka;ub	1
-莫斯卡託	mo;cd si;jq ka;ub to;yq	0
+莫斯卡托	mo;cd si;jq ka;ub to;fq	0
 莫斯塔爾	mo;cd si;jq ta;td er;ay	0
 莫斯奇諾	mo;cd si;jq qi;dk no;yr	0
 莫斯提馬	mo;cd si;jq ti;fu ma;ah	1
@@ -582289,7 +582281,7 @@ columns:
 薩賓娜	sa;ci bn;bb na;nn	1
 薩爾加多	sa;ci er;ay jw;lk do;xx	1
 薩爾塔	sa;ci er;ay ta;td	1
-薩爾託	sa;ci er;ay to;yq	1
+薩爾托	sa;ci er;ay to;fq	1
 薩爾曼	sa;ci er;ay mj;oy	1
 薩爾滸	sa;ci er;ay hu;dx	1
 薩爾瑪特	sa;ci er;ay ma;wm te;ns	0
@@ -582309,7 +582301,7 @@ columns:
 薩德事件	sa;ci de;xx ui;aa jm;rn	0
 薩德部署	sa;ci de;xx bu;ek uu;sv	0
 薩拉烏蘇	sa;ci la;fl wu;ph su;ch	0
-薩拉託加	sa;ci la;fl to;yq jw;lk	1
+薩拉托加	sa;ci la;fl to;fq jw;lk	1
 薩拉斯	sa;ci la;fl si;jq	1
 薩拉傑	sa;ci la;fl jx;rj	0
 薩拉查	sa;ci la;fl ia;md	1
@@ -583095,9 +583087,9 @@ columns:
 蒙思頓	mg;cm si;xt dp;yt	0
 蒙恬將軍	mg;cm tm;xu jd;pc jp;bi	0
 蒙慧欣	mg;cm hv;xh xn;qj	1
-蒙託亞	mg;cm to;yq ya;aa	1
-蒙託利沃	mg;cm to;yq li;hd wo;dy	9
-蒙託邦	mg;cm to;yq bh;ef	1
+蒙托亞	mg;cm to;fq ya;aa	1
+蒙托利沃	mg;cm to;fq li;hd wo;dy	9
+蒙托邦	mg;cm to;fq bh;ef	1
 蒙提塔	mg;cm ti;fu ta;td	0
 蒙斯克	mg;cm si;jq ke;eg	1
 蒙斯托克	mg;cm si;jq to;fq ke;eg	0
@@ -584891,7 +584883,7 @@ columns:
 虎牙平臺	hu;hj ya;ap py;aa tl;uv	0
 虎牙狂人	hu;hj ya;ap kd;qw rf;pd	0
 虎牙直播	hu;hj ya;ap vi;uq bo;ff	0
-虎牙籤約	hu;hj ya;ap qm;vg yt;su	0
+虎牙簽約	hu;hj ya;ap qm;vq yt;su	0
 虎牙美女	hu;hj ya;ap mz;dy nv;aa	0
 虎牙莉哥	hu;hj ya;ap li;cl ge;kd	0
 虎牙首播	hu;hj ya;ap ub;qz bo;ff	0
@@ -585557,7 +585549,7 @@ columns:
 蛋奶類	dj;ip nl;nn lz;yl	0
 蛋奶素	dj;ip nl;nn su;sf	1
 蛋寶寶	dj;ip bk;bb bk;bb	0
-蛋託機	dj;ip to;yq ji;mj	0
+蛋托機	dj;ip to;fq ji;mj	0
 蛋撻液	dj;ip ta;fd ye;dy	1
 蛋撻皮	dj;ip ta;fd pi;ad	1
 蛋液中	dj;ip ye;dy vs;aa	0
@@ -588058,7 +588050,7 @@ columns:
 補短板	bu;yf dr;ud bj;mf	1
 補種樹木	bu;yf vs;hv uu;mc mu;ad	0
 補窟窿	bu;yf ku;xq ls;xl	0
-補籤卡	bu;yf qm;vg ka;ub	0
+補簽卡	bu;yf qm;vq ka;ub	0
 補籃命中	bu;yf lj;vj my;re vs;aa	0
 補精血	bu;yf jy;mq xt;pa	0
 補維生素	bu;yf wz;sv ug;na su;sf	0
@@ -590436,7 +590428,7 @@ columns:
 被拒後	bz;yp ju;fj hb;xw	0
 被拒收	bz;yp ju;fj ub;wj	0
 被拒稿	bz;yp ju;fj gk;hg	0
-被拒籤	bz;yp ju;fj qm;vg	0
+被拒簽	bz;yp ju;fj qm;vq	0
 被拒絕後	bz;yp ju;fj jt;sb hb;xw	0
 被拒貸	bz;yp ju;fj dl;bd	0
 被拒載	bz;yp ju;fj zl;ig	0
@@ -601813,8 +601805,8 @@ columns:
 證書登錄	vg;yd uu;oy dg;dd lu;jl	0
 證書種類	vg;yd uu;oy vs;hv lz;yl	0
 證書等級	vg;yd uu;oy dg;vs ji;sj	0
-證書籤發	vg;yd uu;oy qm;vg fa;du	0
-證書籤名	vg;yd uu;oy qm;vg my;xk	0
+證書簽發	vg;yd uu;oy qm;vq fa;du	0
+證書簽名	vg;yd uu;oy qm;vq my;xk	0
 證書類型	vg;yd uu;oy lz;yl xy;tx	0
 證書榮譽	vg;yd uu;oy rs;mb yu;jy	0
 證書要求	vg;yd uu;oy yk;xn qq;ad	0
@@ -608066,7 +608058,7 @@ columns:
 貝克斯	bz;ob ke;eg si;jq	1
 貝克漢堡	bz;ob ke;eg hj;dh bk;tb	0
 貝茲利	bz;ob zi;cy li;hd	1
-貝內德託	bz;ob nz;kr de;xx to;yq	0
+貝內德托	bz;ob nz;kr de;xx to;fq	0
 貝利亞	bz;ob li;hd ya;aa	1
 貝利尼	bz;ob li;hd ni;ub	1
 貝利撒留	bz;ob li;hd sa;fs lq;td	0
@@ -608114,7 +608106,7 @@ columns:
 貝爾妮	bz;ob er;ay ni;nn	0
 貝爾安親	bz;ob er;ay an;bn qn;jq	0
 貝爾尼	bz;ob er;ay ni;ub	6
-貝爾託	bz;ob er;ay to;yq	1
+貝爾托	bz;ob er;ay to;fq	1
 貝爾摩德	bz;ob er;ay mo;um de;xx	1
 貝爾斯	bz;ob er;ay si;jq	1
 貝爾斯坦	bz;ob er;ay si;jq tj;td	0
@@ -608144,7 +608136,7 @@ columns:
 貝尼多姆	bz;ob ni;ub do;xx mu;nm	0
 貝尼奧夫	bz;ob ni;ub ao;db fu;ad	1
 貝尼尼	bz;ob ni;ub ni;ub	1
-貝尼託	bz;ob ni;ub to;yq	1
+貝尼托	bz;ob ni;ub to;fq	1
 貝尼特斯	bz;ob ni;ub te;ns si;jq	1
 貝康醫療	bz;ob kh;gl yi;yu lc;bl	0
 貝弗利山	bz;ob fu;aa li;hd uj;aa	0
@@ -608158,7 +608150,7 @@ columns:
 貝恩施	bz;ob en;xy ui;fy	0
 貝恩資本	bz;ob en;xy zi;bc bf;aa	0
 貝戈維奇	bz;ob ge;ad wz;sv qi;dk	0
-貝託魯奇	bz;ob to;yq lu;yo qi;dk	1
+貝托魯奇	bz;ob to;fq lu;yo qi;dk	1
 貝拉克	bz;ob la;fl ke;eg	0
 貝拉爾	bz;ob la;fl er;ay	1
 貝拉爾迪	bz;ob la;fl er;ay di;zy	4
@@ -611961,7 +611953,7 @@ columns:
 費德里克	fz;bf de;xx li;aa ke;eg	0
 費心費神	fz;bf xn;dd fz;bf uf;uu	0
 費志榮	fz;bf vi;xu rs;mb	0
-費託合成	fz;bf to;yq he;rk ig;gg	0
+費托合成	fz;bf to;fq he;rk ig;gg	0
 費揚古	fz;bf yh;fy gu;uk	1
 費拉里	fz;bf la;fl li;aa	1
 費斯切拉	fz;bf si;jq qx;dq la;fl	2
@@ -614299,7 +614291,7 @@ columns:
 賽意信息	sl;bb yi;xy xn;ry xi;xz	0
 賽戈萊納	sl;bb ge;ad ll;cl na;sn	0
 賽成績	sl;bb ig;gg ji;sz	0
-賽託生物	sl;bb to;yq ug;na wu;nw	0
+賽托生物	sl;bb to;fq ug;na wu;nw	0
 賽揚獎	sl;bb yh;fy jd;qj	0
 賽拉弗	sl;bb la;fl fu;aa	0
 賽提沙	sl;bb ti;fu ua;du	0
@@ -614753,7 +614745,7 @@ columns:
 赦免權	ue;wi mm;de qr;mv	1
 赫伯羅特	he;ii bo;rb lo;sv te;ns	1
 赫克托爾	he;ii ke;eg to;fq er;ay	0
-赫克託耳	he;ii ke;eg to;yq er;aa	0
+赫克托耳	he;ii ke;eg to;fq er;aa	0
 赫克曼	he;ii ke;eg mj;oy	1
 赫茲租車	he;ii zi;cy zu;hq ie;aa	0
 赫利俄斯	he;ii li;hd ee;rw si;jq	0
@@ -628323,7 +628315,7 @@ columns:
 達飛雲貸	da;zy fz;ff yp;yy dl;bd	0
 達飛輪船	da;zy fz;ff lp;il ir;vk	0
 達飛集團	da;zy fz;ff ji;vm tr;kv	0
-達馬託	da;zy ma;ah to;yq	1
+達馬托	da;zy ma;ah to;fq	1
 達高峯	da;zy gk;wk fg;uf	0
 遷入人口	qm;zs ru;pd rf;pd kb;aa	0
 遷入城市	qm;zs ru;pd ig;ti ui;wj	0
@@ -629055,7 +629047,7 @@ columns:
 過境救援	go;zg jy;tj jq;wq yr;fy	0
 過境段	go;zg jy;tj dr;ud	0
 過境點	go;zg jy;tj dm;hv	0
-過境籤	go;zg jy;tj qm;vg	0
+過境簽	go;zg jy;tj qm;vq	0
 過境線	go;zg jy;tj xm;sq	0
 過境美國	go;zg jy;tj mz;dy go;kh	0
 過境貨物	go;zg jy;tj ho;bh wu;nw	0
@@ -646970,7 +646962,7 @@ columns:
 酒店餐飲	jq;dy dm;gv cj;uy yn;uq	0
 酒店餐館	jq;dy dm;gv cj;uy gr;ug	0
 酒店飯店	jq;dy dm;gv fj;uf dm;gv	0
-酒託女	jq;dy to;yq nv;aa	0
+酒托女	jq;dy to;fq nv;aa	0
 酒文明	jq;dy wf;wi my;oo	0
 酒方大全	jq;dy fh;dg da;ad qr;rw	0
 酒麴發酵	jq;dy qu;mj fa;du jc;yx	0
@@ -648347,7 +648339,6 @@ columns:
 裏維埃拉	li;wy wz;sv ai;tu la;fl	0
 裏耶卡	li;wy ye;ee ka;ub	0
 裏耶古城	li;wy ye;ee gu;uk ig;ti	0
-裏耶秦簡	li;wy ye;ee qn;hf jm;vj	0
 裏耶鎮	li;wy ye;ee vf;jv	0
 裏脊肉片	li;wy ji;od rb;ad pm;pa	0
 裏若木	li;wy ro;cy mu;ad	0
@@ -649458,7 +649449,7 @@ columns:
 金屬手機	jn;ra uu;uu ub;pa ji;mj	0
 金屬打磨	jn;ra uu;uu da;fd mo;um	0
 金屬打造	jn;ra uu;uu da;fd zk;zg	0
-金屬託盤	jn;ra uu;uu to;yq pj;mb	1
+金屬托盤	jn;ra uu;uu to;fq pj;mb	1
 金屬扣	jn;ra uu;uu kb;fk	0
 金屬拋光	jn;ra uu;uu pk;fl gd;ea	0
 金屬護套	jn;ra uu;uu hu;yh tk;di	0
@@ -661004,7 +660995,7 @@ columns:
 阿奎羅	aa;ek kv;dg lo;sv	1
 阿契里斯	aa;ek qi;dd li;aa si;jq	0
 阿妮塔	aa;ek ni;nn ta;td	0
-阿妹戚託	aa;ek mz;nw qi;gx to;yq	0
+阿妹戚托	aa;ek mz;nw qi;gx to;fq	0
 阿姆斯	aa;ek mu;nm si;jq	1
 阿姆羅	aa;ek mu;nm lo;sv	1
 阿姆裏	aa;ek mu;nm li;wy	1
@@ -661051,7 +661042,7 @@ columns:
 阿寒湖	aa;ek hj;bd hu;dh	1
 阿爾豐斯	aa;ek er;ay fg;df si;jq	0
 阿爾喬姆	aa;ek er;ay qc;ph mu;nm	1
-阿爾伯託	aa;ek er;ay bo;rb to;yq	8
+阿爾伯托	aa;ek er;ay bo;rb to;fq	8
 阿爾克	aa;ek er;ay ke;eg	1
 阿爾馮斯	aa;ek er;ay fg;dm si;jq	0
 阿爾加維	aa;ek er;ay jw;lk wz;sv	1
@@ -661070,8 +661061,8 @@ columns:
 阿爾巴超	aa;ek er;ay ba;ag ik;zv	0
 阿爾戈	aa;ek er;ay ge;ad	1
 阿爾戈斯	aa;ek er;ay ge;ad si;jq	1
-阿爾託	aa;ek er;ay to;yq	1
-阿爾託納	aa;ek er;ay to;yq na;sn	1
+阿爾托	aa;ek er;ay to;fq	1
+阿爾托納	aa;ek er;ay to;fq na;sn	1
 阿爾文	aa;ek er;ay wf;wi	1
 阿爾斯	aa;ek er;ay si;jq	1
 阿爾斯蘭	aa;ek er;ay si;jq lj;cj	1
@@ -661176,7 +661167,7 @@ columns:
 阿扎姆	aa;ek va;fg mu;nm	0
 阿扎爾	aa;ek va;fg er;ay	1
 阿扎胞苷	aa;ek va;fg bk;ob gj;cg	1
-阿託斯	aa;ek to;yq si;jq	0
+阿托斯	aa;ek to;fq si;jq	0
 阿披實	aa;ek pi;fp ui;bg	1
 阿拉上海	aa;ek la;fl uh;aa hl;dm	1
 阿拉亞	aa;ek la;fl ya;aa	0
@@ -661369,8 +661360,8 @@ columns:
 阿米里	aa;ek mi;dd li;aa	0
 阿納多盧	aa;ek na;sn do;xx lu;hm	0
 阿納姆	aa;ek na;sn mu;nm	1
-阿納託	aa;ek na;sn to;yq	1
-阿納託利	aa;ek na;sn to;yq li;hd	1
+阿納托	aa;ek na;sn to;fq	1
+阿納托利	aa;ek na;sn to;fq li;hd	1
 阿納斯	aa;ek na;sn si;jq	1
 阿納海姆	aa;ek na;sn hl;dm mu;nm	0
 阿納達科	aa;ek na;sn da;zy ke;hd	0
@@ -664628,7 +664619,7 @@ columns:
 陶瓷建材	tk;et ci;wc jm;zy cl;mc	0
 陶瓷彩繪	tk;et ci;wc cl;pc hv;sh	0
 陶瓷手錶	tk;et ci;wc ub;pa bc;jb	0
-陶瓷託槽	tk;et ci;wc to;yq ck;mc	0
+陶瓷托槽	tk;et ci;wc to;fq ck;mc	0
 陶瓷批發	tk;et ci;wc pi;fb fa;du	0
 陶瓷技術	tk;et ci;wc ji;fv uu;xu	0
 陶瓷插芯	tk;et ci;wc ia;fi xn;cx	0
@@ -666019,7 +666010,7 @@ columns:
 隔熱塗料	ge;eg re;hv tu;tt lc;md	0
 隔熱瓦	ge;eg re;hv wa;ad	0
 隔熱磚	ge;eg re;hv vr;uv	0
-隔熱管託	ge;eg re;hv gr;vg to;yq	0
+隔熱管托	ge;eg re;hv gr;vg to;fq	0
 隔熱罩	ge;eg re;hv vk;sv	0
 隔熱節能	ge;eg re;hv jx;vj ng;sb	0
 隔熱防曬	ge;eg re;hv fh;ef ul;ol	0
@@ -666900,7 +666891,7 @@ columns:
 雅思學習	ya;vy si;xt xt;zb xi;by	0
 雅思官方	ya;vy si;xt gr;bg fh;dg	0
 雅思官網	ya;vy si;xt gr;bg wh;sw	0
-雅思託福	ya;vy si;xt to;yq fu;uf	1
+雅思托福	ya;vy si;xt to;fq fu;uf	1
 雅思報名	ya;vy si;xt bk;ex my;xk	0
 雅思機經	ya;vy si;xt ji;mj jy;sg	0
 雅思機考	ya;vy si;xt ji;mj kk;lk	0
@@ -667183,7 +667174,7 @@ columns:
 集中突破	ji;vm vs;aa tu;xq po;up	0
 集中競價	ji;vm vs;aa jy;jj jw;rj	0
 集中答疑	ji;vm vs;aa da;vh yi;bp	0
-集中籤約	ji;vm vs;aa qm;vg yt;su	0
+集中簽約	ji;vm vs;aa qm;vq yt;su	0
 集中管控	ji;vm vs;aa gr;vg ks;fk	0
 集中管轄	ji;vm vs;aa gr;vg xw;ih	0
 集中精神	ji;vm vs;aa jy;mq uf;uu	0
@@ -668963,7 +668954,7 @@ columns:
 雷納爾	lz;yt na;sn er;ay	1
 雷納爾多	lz;yt na;sn er;ay do;xx	2
 雷納德	lz;yt na;sn de;xx	1
-雷納託	lz;yt na;sn to;yq	1
+雷納托	lz;yt na;sn to;fq	1
 雷納特	lz;yt na;sn te;ns	0
 雷紹業	lz;yt uk;sv ye;yl	0
 雷經理	lz;yt jy;sg li;wl	0
@@ -676480,7 +676471,7 @@ columns:
 頂峯期	dy;yd fg;uf qi;oq	0
 頂底轉換	dy;yd di;gd vr;iv hr;fh	0
 頂戴花翎	dy;yd dl;gg hw;ch ly;yl	0
-頂託廠家	dy;yd to;yq ih;gi jw;bu	0
+頂托廠家	dy;yd to;fq ih;gi jw;bu	0
 頂推施工	dy;yd tv;fv ui;fy gs;aa	0
 頂撞上司	dy;yd vd;ft uh;aa si;gk	0
 頂撞父母	dy;yd vd;ft fu;pd mu;vd	0
@@ -685120,7 +685111,7 @@ columns:
 馬上離開	ma;ah uh;aa li;vl kl;mk	0
 馬上笑	ma;ah uh;aa xc;vy	1
 馬上答應	ma;ah uh;aa da;vh yy;xv	0
-馬上籤	ma;ah uh;aa qm;vg	0
+馬上簽	ma;ah uh;aa qm;vq	0
 馬上紅	ma;ah uh;aa hs;sg	0
 馬上結婚	ma;ah uh;aa jx;sj hp;nh	0
 馬上翻身	ma;ah uh;aa fj;yf uf;pp	0
@@ -685548,7 +685539,7 @@ columns:
 馬成龍	ma;ah ig;gg ls;lg	0
 馬紮克	ma;ah va;sv ke;eg	0
 馬紮裏	ma;ah va;sv li;wy	0
-馬託斯	ma;ah to;yq si;jq	2
+馬托斯	ma;ah to;fq si;jq	2
 馬承恩	ma;ah ig;ad en;xy	1
 馬承源	ma;ah ig;ad yr;dy	1
 馬承祖	ma;ah ig;ad zu;uq	1
@@ -691961,7 +691952,7 @@ columns:
 魔術師們	mo;gm uu;xu ui;vb mf;rm	0
 魔術店	mo;gm uu;xu dm;gv	0
 魔術座椅	mo;gm uu;xu zo;gz yi;mq	0
-魔術快鬥	mo;gm uu;xu ky;xd db;wa	0
+魔術快斗	mo;gm uu;xu ky;xd db;du	0
 魔術手	mo;gm uu;xu ub;pa	0
 魔術扣	mo;gm uu;xu kb;fk	0
 魔術教學	mo;gm uu;xu jc;wx xt;zb	0
@@ -693177,7 +693168,7 @@ columns:
 雞蛋打入	ji;vx dj;ip da;fd ru;pd	0
 雞蛋打勻	ji;vx dj;ip da;fd yp;ge	0
 雞蛋打散	ji;vx dj;ip da;fd sj;wo	0
-雞蛋託	ji;vx dj;ip to;yq	0
+雞蛋托	ji;vx dj;ip to;fq	0
 雞蛋批發	ji;vx dj;ip pi;fb fa;du	0
 雞蛋攪拌	ji;vx dj;ip jc;fj bj;fb	0
 雞蛋放入	ji;vx dj;ip fh;wf ru;pd	0
@@ -696559,7 +696550,7 @@ columns:
 黑網站	hz;ha wh;sw vj;lv	0
 黑網襪	hz;ha wh;sw wa;ym	0
 黑網貸	hz;ha wh;sw dl;bd	0
-黑羽快鬥	hz;ha yu;xx ky;xd db;wa	0
+黑羽快斗	hz;ha yu;xx ky;xd db;du	0
 黑羽盜一	hz;ha yu;xx dk;mc yi;aa	0
 黑耀石	hz;ha yk;gd ui;kp	1
 黑老頭	hz;ha lk;lb tb;yd	0
