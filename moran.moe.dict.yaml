@@ -70,7 +70,7 @@ use_preset_vocabulary: false
 一二三四五	yi;aa er;aa sj;aa si;aa wu;aa
 一二三數	yi;aa er;aa sj;aa uu;wl
 一二三木頭人	yi;aa er;aa sj;aa mu;ad tb;yd rf;pd
-一二三的溫託邦	yi;aa er;aa sj;aa de;bu wf;dm to;yq bh;ef
+一二三的溫托邦	yi;aa er;aa sj;aa de;bu wf;dm to;fq bh;ef
 一二三角形	yi;aa er;aa sj;aa jc;dy xy;pk
 一二中文部	yi;aa er;aa vs;aa wf;wi bu;ek
 一二粉絲俱樂部	yi;aa er;aa ff;mf si;ss ju;rj le;my bu;ek
@@ -4160,7 +4160,7 @@ use_preset_vocabulary: false
 亞妮拉絲	ya;aa ni;nn la;fl si;ss
 亞妮拉絲艾爾菲德	ya;aa ni;nn la;fl si;ss ai;ci er;ay fz;cf de;xx
 亞妮雷恩哈特	ya;aa ni;nn lz;yt en;xy ha;kh te;ns
-亞姆託夏絲	ya;aa mu;nm to;yq xw;wz si;ss
+亞姆托夏絲	ya;aa mu;nm to;fq xw;wz si;ss
 亞子	ya;aa zi;aa
 亞季	ya;aa ji;hz
 亞希老師	ya;aa xi;ib lk;lb ui;vb
@@ -4326,7 +4326,7 @@ use_preset_vocabulary: false
 亞蘭斯提亞特	ya;aa lj;cj si;jq ti;fu ya;aa te;ns
 亞蘭理查德	ya;aa lj;cj li;wl ia;md de;xx
 亞蜜菈	ya;aa mi;ib la;cl
-亞託莉	ya;aa to;yq li;cl
+亞托莉	ya;aa to;fq li;cl
 亞諾多里安	ya;aa no;yr do;xx li;aa an;bn
 亞諾斯	ya;aa no;yr si;jq
 亞讓	ya;aa rh;yx
@@ -5831,7 +5831,7 @@ use_preset_vocabulary: false
 伊西斯	yi;ry xi;aa si;jq
 伊諾坦醬	yi;ry no;yr tj;td jd;yj
 伊諾莫斯巴格	yi;ry no;yr mo;cd si;jq ba;ag ge;mg
-伊諾萊巴魯葉雷塔阿託洛霍姆	yi;ry no;yr ll;cl ba;ag lu;yo ye;cm lz;yt ta;td aa;ek to;yq lo;dg ho;yv mu;nm
+伊諾萊巴魯葉雷塔阿托洛霍姆	yi;ry no;yr ll;cl ba;ag lu;yo ye;cm lz;yt ta;td aa;ek to;fq lo;dg ho;yv mu;nm
 伊諾讚佩里尼	yi;ry no;yr zj;yz pz;rb li;aa ni;ub
 伊豆的舞女	yi;ry db;aa de;bu wu;rf nv;aa
 伊豆的舞者	yi;ry db;aa de;bu wu;rf ve;ol
@@ -9173,7 +9173,7 @@ use_preset_vocabulary: false
 克洛絲	ke;eg lo;dg si;ss
 克洛維斯	ke;eg lo;dg wz;sv si;jq
 克洛艾瓦倫斯	ke;eg lo;dg ai;ci wa;ad lp;rl si;jq
-克洛託	ke;eg lo;dg to;yq
+克洛托	ke;eg lo;dg to;fq
 克洛諾斯	ke;eg lo;dg no;yr si;jq
 克洛達爾亞爾伯里奇	ke;eg lo;dg da;zy er;ay ya;aa er;ay bo;rb li;aa qi;dk
 克爾勃	ke;eg er;ay bo;lb
@@ -9201,7 +9201,7 @@ use_preset_vocabulary: false
 克羅艾芙洛拉	ke;eg lo;sv ai;ci fu;cf lo;dg la;fl
 克羅葳	ke;eg lo;sv wz;cw
 克羅蒂	ke;eg lo;sv di;cd
-克羅託	ke;eg lo;sv to;yq
+克羅托	ke;eg lo;sv to;fq
 克羅霍根	ke;eg lo;sv ho;yv gf;mg
 克羅默	ke;eg lo;sv mo;hq
 克腦	ke;eg nk;oi
@@ -13032,8 +13032,8 @@ use_preset_vocabulary: false
 北京市第三區交通委	bz;ag jy;wx ui;wj di;vp sj;aa qu;kp jc;li ts;zy wz;hn
 北京歡迎你	bz;ag jy;wx hr;qv yy;ze ni;re
 北京烤鴨	bz;ag jy;wx kk;hk ya;nj
-北京福託	bz;ag jy;wx fu;uf to;yq
-北京福託科技開發有限責任公司	bz;ag jy;wx fu;uf to;yq ke;hd ji;fv kl;mk fa;du yb;ou xm;eg ze;bf rf;rr gs;sb si;gk
+北京福托	bz;ag jy;wx fu;uf to;fq
+北京福托科技開發有限責任公司	bz;ag jy;wx fu;uf to;fq ke;hd ji;fv kl;mk fa;du yb;ou xm;eg ze;bf rf;rr gs;sb si;gk
 北京第三區交通委提醒您	bz;ag jy;wx di;vp sj;aa qu;kp jc;li ts;zy wz;hn ti;fu xy;yx nn;xn
 北京若森	bz;ag jy;wx ro;cy sf;ml
 北京若森數字科技有限公司	bz;ag jy;wx ro;cy sf;ml uu;wl zi;bz ke;hd ji;fv yb;ou xm;eg gs;sb si;gk
@@ -13120,7 +13120,7 @@ use_preset_vocabulary: false
 北方水姬	bz;ag fh;dg uv;ad ji;ni
 北方海域	bz;ag fh;dg hl;dm yu;th
 北方聯合陣營設備裝備	bz;ag fh;dg lm;ea he;rk vf;ei yy;lb ue;yu bz;ry vd;yv bz;ry
-北方託芙	bz;ag fh;dg to;yq fu;cf
+北方托芙	bz;ag fh;dg to;fq fu;cf
 北方迷彩	bz;ag fh;dg mi;zm cl;pc
 北方醬	bz;ag fh;dg jd;yj
 北方鐵道萌化部	bz;ag fh;dg tx;jg dk;zu mg;cm hw;rb bu;ek
@@ -14080,7 +14080,7 @@ use_preset_vocabulary: false
 博學宗師	bo;uc xt;zb zs;bu ui;vb
 博彩	bo;uc cl;pc
 博愛黨	bo;uc ai;xw dh;hk
-博托夫託卡列夫	bo;uc to;fq fu;ad to;yq ka;ub lx;dd fu;ad
+博托夫托卡列夫	bo;uc to;fq fu;ad to;fq ka;ub lx;dd fu;ad
 博拉	bo;uc la;fl
 博斯	bo;uc si;jq
 博斯布倫嫩	bo;uc si;jq bu;ju lp;rl nf;ni
@@ -14114,7 +14114,7 @@ use_preset_vocabulary: false
 博麗神社歌謠祭	bo;uc li;ll uf;uu ue;ut ge;qg yk;yf ji;uy
 博麗神社社務所	bo;uc li;ll uf;uu ue;ut ue;ut wu;mw so;hj
 博麗神社秋季例大祭	bo;uc li;ll uf;uu ue;ut qq;hh ji;hz li;rl da;ad ji;uy
-博麗託奇	bo;uc li;ll to;yq qi;dk
+博麗托奇	bo;uc li;ll to;fq qi;dk
 博麗靈夢	bo;uc li;ll ly;wl mg;cx
 卜塔神	bu;ad ta;td uf;uu
 卜部徵人	bu;ad bu;ek vg;xw rf;pd
@@ -14463,7 +14463,7 @@ use_preset_vocabulary: false
 卡菈伊迪亞斯	ka;ub la;cl yi;ry di;zy ya;aa si;jq
 卡菲利城堡	ka;ub fz;cf li;hd ig;ti bk;tb
 卡菲醬的悠閒時光	ka;ub fz;cf jd;yj de;bu yb;xw xm;mo ui;os gd;ea
-卡菲阿託弗露	ka;ub fz;cf aa;ek to;yq fu;aa lu;yl
+卡菲阿托弗露	ka;ub fz;cf aa;ek to;fq fu;aa lu;yl
 卡蒂	ka;ub di;cd
 卡蒂狗娘	ka;ub di;cd gb;qj nd;nl
 卡蓮	ka;ub lm;cl
@@ -14513,7 +14513,7 @@ use_preset_vocabulary: false
 卡西米爾	ka;ub xi;aa mi;dd er;ay
 卡西米爾直播間	ka;ub xi;aa mi;dd er;ay vi;uq bo;ff jm;mo
 卡西諾戰役	ka;ub xi;aa no;yr vj;gd yi;xu
-卡託布萊帕斯	ka;ub to;yq bu;ju ll;cl pa;jb si;jq
+卡托布萊帕斯	ka;ub to;fq bu;ju ll;cl pa;jb si;jq
 卡托雷亞	ka;ub to;fq lz;yt ya;aa
 卡諾	ka;ub no;yr
 卡諾婭	ka;ub no;yr ya;ny
@@ -15128,7 +15128,7 @@ use_preset_vocabulary: false
 反重力鞋	fj;py vs;pa li;gp xx;gg
 反骨百分百	fj;py gu;go bl;ab ff;bd bl;ab
 反骨鬥士	fj;py gu;go db;wa ui;aa
-反魂的死靈術師梅託斯	fj;py hp;gy de;bu si;db ly;wl uu;xu ui;vb mz;mm to;yq si;jq
+反魂的死靈術師梅托斯	fj;py hp;gy de;bu si;db ly;wl uu;xu ui;vb mz;mm to;fq si;jq
 反魔鏡	fj;py mo;gm jy;jj
 叔伯	uu;yx bo;rb
 叔叔我啊	uu;yx uu;yx wo;pd aa;ka
@@ -16217,7 +16217,7 @@ use_preset_vocabulary: false
 吉爾德萊斯	ji;ku er;ay de;xx ll;cl si;jq
 吉爾德雷	ji;ku er;ay de;xx lz;yt
 吉爾扎倫三世	ji;ku er;ay va;fg lp;rl sj;aa ui;ca
-吉爾摩德爾託羅	ji;ku er;ay mo;um de;xx er;ay to;yq lo;sv
+吉爾摩德爾托羅	ji;ku er;ay mo;um de;xx er;ay to;fq lo;sv
 吉爾斯汀雷	ji;ku er;ay si;jq ty;dd lz;yt
 吉爾瓦斯	ji;ku er;ay wa;ad si;jq
 吉爾福德	ji;ku er;ay fu;uf de;xx
@@ -17546,7 +17546,7 @@ use_preset_vocabulary: false
 品田辰雄	pn;kk tm;aa if;iy xs;vh
 品紅	pn;kk hs;sg
 品翔	pn;kk xd;yy
-品託考維格	pn;kk to;yq kk;lk wz;sv ge;mg
+品托考維格	pn;kk to;fq kk;lk wz;sv ge;mg
 品酒要在成爲夫妻後	pn;kk jq;dy yk;xn zl;ut ig;gg wz;vh fu;ad qi;na hb;xw
 品須	pn;kk xu;py
 哆來咪	do;kd ll;ad mi;km
@@ -18582,7 +18582,7 @@ use_preset_vocabulary: false
 嘉納扇	jw;uj na;sn uj;hy
 嘉維爾	jw;uj wz;sv er;ay
 嘉莉娜	jw;uj li;cl na;nn
-嘉莉娜斯維亞託斯拉夫娜	jw;uj li;cl na;nn si;jq wz;sv ya;aa to;yq si;jq la;fl fu;ad na;nn
+嘉莉娜斯維亞托斯拉夫娜	jw;uj li;cl na;nn si;jq wz;sv ya;aa to;fq si;jq la;fl fu;ad na;nn
 嘉莫達傑	jw;uj mo;cd da;zy jx;rj
 嘉蒂絲卡特尼普	jw;uj di;cd si;ss ka;ub te;ns ni;ub pu;ob
 嘉蓮	jw;uj lm;cl
@@ -20260,7 +20260,7 @@ use_preset_vocabulary: false
 埃德加愛倫坡	ai;tu de;xx jw;lk ai;xw lp;rl po;tp
 埃德蒙特貝卡	ai;tu de;xx mg;cm te;ns bz;ob ka;ub
 埃拉西亞的光復	ai;tu la;fl xi;aa ya;aa de;bu gd;ea fu;xf
-埃拉託	ai;tu la;fl to;yq
+埃拉托	ai;tu la;fl to;fq
 埃斯佩迪卡	ai;tu si;jq pz;rb di;zy ka;ub
 埃斯特兒	ai;tu si;jq te;ns er;ej
 埃斯特圖爾賽克	ai;tu si;jq te;ns tu;kh er;ay sl;bb ke;eg
@@ -20467,7 +20467,7 @@ use_preset_vocabulary: false
 基本定律	ji;tq bf;aa dy;bp lv;xy
 基本牌	ji;tq bf;aa pl;pb
 基林	ji;tq ln;mm
-基沃託斯	ji;tq wo;dy to;yq si;jq
+基沃托斯	ji;tq wo;dy to;fq si;jq
 基沙爾	ji;tq ua;du er;ay
 基洛夫	ji;tq lo;dg fu;ad
 基洛夫空艇	ji;tq lo;dg fu;ad ks;xg ty;vt
@@ -20705,7 +20705,7 @@ use_preset_vocabulary: false
 塔姬妲	ta;td ji;ni da;nd
 塔娜倫	ta;td na;nn lp;rl
 塔娜朵絲	ta;td na;nn do;mj si;ss
-塔娜託斯	ta;td na;nn to;yq si;jq
+塔娜托斯	ta;td na;nn to;fq si;jq
 塔子小姐不會做家務	ta;td zi;aa xc;ad jx;nq bu;ad hv;ro zo;rg jw;bu wu;mw
 塔寶	ta;td bk;bb
 塔尼婭	ta;td ni;ub ya;ny
@@ -20746,7 +20746,7 @@ use_preset_vocabulary: false
 塔瑪珂桑坦捷	ta;td ma;wm ke;wk sh;mr tj;td jx;fj
 塔瓦彎刀惡魔	ta;td wa;ad wj;gs dk;gp ee;xy mo;gm
 塔矢亮	ta;td ui;rd ld;wj
-塔納託斯	ta;td na;sn to;yq si;jq
+塔納托斯	ta;td na;sn to;fq si;jq
 塔綾絲	ta;td ly;sl si;ss
 塔羅	ta;td lo;sv
 塔羅會	ta;td lo;sv hv;ro
@@ -20770,7 +20770,7 @@ use_preset_vocabulary: false
 塔西佗	ta;td xi;aa to;rt
 塔語	ta;td yu;yw
 塔諾西雅	ta;td no;yr xi;aa ya;vy
-塔那託斯	ta;td na;el to;yq si;jq
+塔那托斯	ta;td na;el to;fq si;jq
 塔野澤亞里砂	ta;td ye;ly ze;dx ya;aa li;aa ua;uu
 塔野花梨	ta;td ye;ly hw;ch li;ml
 塔防遊戲	ta;td fh;ef yb;zy xi;gd
@@ -20829,7 +20829,7 @@ use_preset_vocabulary: false
 塞巴斯醬	sl;tb ba;ag si;jq jd;yj
 塞式翻譯法	sl;tb ui;gy fj;yf yi;yx fa;dq
 塞彌婭	sl;tb mi;ge ya;ny
-塞彌婭埃託奧利婭	sl;tb mi;ge ya;ny ai;tu to;yq ao;db li;hd ya;ny
+塞彌婭埃托奧利婭	sl;tb mi;ge ya;ny ai;tu to;fq ao;db li;hd ya;ny
 塞彌拉彌斯	sl;tb mi;ge la;fl mi;ge si;jq
 塞德利茨	sl;tb de;xx li;hd ci;cc
 塞德里克	sl;tb de;xx li;aa ke;eg
@@ -21130,7 +21130,7 @@ use_preset_vocabulary: false
 墮落天使	do;to lo;cl tm;ad ui;rl
 墮落帝國	do;to lo;cl di;jb go;kh
 墮落牧師	do;to lo;cl mu;nw ui;vb
-墮落王飛姆託	do;to lo;cl wh;aa fz;ff mu;nm to;yq
+墮落王飛姆托	do;to lo;cl wh;aa fz;ff mu;nm to;fq
 墮落的兔子與沉默旁觀者的手記	do;to lo;cl de;bu tu;dd zi;aa yu;ba if;dj mo;hq ph;wf gr;jv ve;ol de;bu ub;pa ji;yj
 墮落的果實	do;to lo;cl de;bu go;tm ui;bg
 墮落神殿	do;to lo;cl uf;uu dm;ug
@@ -21661,7 +21661,7 @@ use_preset_vocabulary: false
 夏行美	xw;wz xy;xi mz;dy
 夏裝	xw;wz vd;yv
 夏覓塵	xw;wz mi;jv if;tl
-夏託盧瓦爾	xw;wz to;yq lu;hm wa;ad er;ay
+夏托盧瓦爾	xw;wz to;fq lu;hm wa;ad er;ay
 夏語遙	xw;wz yu;yw yk;zf
 夏諾	xw;wz no;yr
 夏諾雅	xw;wz no;yr ya;vy
@@ -21869,7 +21869,7 @@ use_preset_vocabulary: false
 多多音美美	do;xx do;xx yn;lo mz;dy mz;dy
 多大仇	do;xx da;ad ib;rj
 多夾式虎鉗	do;xx jw;dc ui;gy hu;hj qm;jg
-多奈託普魯普拉	do;xx nl;du to;yq pu;ob lu;yo pu;ob la;fl
+多奈托普魯普拉	do;xx nl;du to;fq pu;ob lu;yo pu;ob la;fl
 多好大美	do;xx hk;nz da;ad mz;dy
 多妮妲	do;xx ni;nn da;nd
 多娜多娜	do;xx na;nn do;xx na;nn
@@ -21993,7 +21993,7 @@ use_preset_vocabulary: false
 多視角觀察	do;xx ui;ju jc;dy gr;jv ia;bj
 多角戀愛報告書	do;xx jc;dy lm;xs ai;xw bk;ex gk;kn uu;oy
 多角關係	do;xx jc;dy gr;ma xi;rx
-多託匹西斯	do;xx to;yq pi;ke xi;aa si;jq
+多托匹西斯	do;xx to;fq pi;ke xi;aa si;jq
 多托雷	do;xx to;fq lz;yt
 多護盾潛盾機	do;xx hu;yh dp;po qm;do dp;po ji;mj
 多護盾盾構掘進機	do;xx hu;yh dp;po dp;po gb;mg jt;fq jn;zv ji;mj
@@ -22022,7 +22022,7 @@ use_preset_vocabulary: false
 多魯	do;xx lu;yo
 多魯基	do;xx lu;yo ji;tq
 多魯多尼亞歷山卓戴爾索卡奇歐	do;xx lu;yo do;xx ni;ub ya;aa li;iv uj;aa vo;uo dl;gg er;ay so;sb ka;ub qi;dk ou;qq
-多魯漢庫里克託	do;xx lu;yo hj;dh ku;gi li;aa ke;eg to;yq
+多魯漢庫里克托	do;xx lu;yo hj;dh ku;gi li;aa ke;eg to;fq
 多麗絲	do;xx li;ll si;ss
 多麼出色的惡人	do;xx me;my iu;aa se;db de;bu ee;xy rf;pd
 多點關心多點愛	do;xx dm;hv gr;ma xn;dd do;xx dm;hv ai;xw
@@ -23678,7 +23678,7 @@ use_preset_vocabulary: false
 大龜明日香	da;ad gv;da my;oo ri;aa xd;ho
 天一	tm;ad yi;aa
 天一琴茶	tm;ad yi;aa qn;wj ia;cm
-天上人與亞克託人最後的戰鬥	tm;ad uh;aa rf;pd yu;ba ya;aa ke;eg to;yq rf;pd zv;oq hb;xw de;bu vj;gd db;wa
+天上人與亞克托人最後的戰鬥	tm;ad uh;aa rf;pd yu;ba ya;aa ke;eg to;fq rf;pd zv;oq hb;xw de;bu vj;gd db;wa
 天上優夜	tm;ad uh;aa yb;rw ye;wd
 天上孤星	tm;ad uh;aa gu;zg xy;ou
 天上歐蒂娜	tm;ad uh;aa ou;qq di;cd na;nn
@@ -24949,7 +24949,7 @@ use_preset_vocabulary: false
 奇斯葛里夫赫瑟達因	qi;dk si;jq ge;ch li;aa fu;ad he;ii se;wb da;zy yn;kd
 奇普斯	qi;dk pu;ob si;jq
 奇普斯歐托爾	qi;dk pu;ob si;jq ou;qq to;fq er;ay
-奇普託斯	qi;dk pu;ob to;yq si;jq
+奇普托斯	qi;dk pu;ob to;fq si;jq
 奇樂	qi;dk le;my
 奇樹	qi;dk uu;mc
 奇正相生	qi;dk vg;av xd;mo ug;na
@@ -25055,7 +25055,7 @@ use_preset_vocabulary: false
 奈亞婆婆	nl;du ya;aa po;nb po;nb
 奈亞子	nl;du ya;aa zi;aa
 奈亞拉	nl;du ya;aa la;fl
-奈亞拉託提普	nl;du ya;aa la;fl to;yq ti;fu pu;ob
+奈亞拉托提普	nl;du ya;aa la;fl to;fq ti;fu pu;ob
 奈伊	nl;du yi;ry
 奈伊烏倫	nl;du yi;ry wu;ph lp;rl
 奈伊烏倫羅德	nl;du yi;ry wu;ph lp;rl lo;sv de;xx
@@ -25119,7 +25119,7 @@ use_preset_vocabulary: false
 奈爾克與傳說之鍊金術士們	nl;du er;ay ke;eg yu;ba ir;rv uo;yd vi;dd lm;jj jn;ra uu;xu ui;aa mf;rm
 奈爾克馮露修塔姆	nl;du er;ay ke;eg fg;dm lu;yl xq;rp ta;td mu;nm
 奈爾德克	nl;du er;ay de;xx ke;eg
-奈特彌託黛拉	nl;du te;ns mi;ge to;yq dl;hd la;fl
+奈特彌托黛拉	nl;du te;ns mi;ge to;fq dl;hd la;fl
 奈特梅爾	nl;du te;ns mz;mm er;ay
 奈特洛斯	nl;du te;ns lo;dg si;jq
 奈特莉勒克萊爾	nl;du te;ns li;cl le;lg ke;eg ll;cl er;ay
@@ -25192,7 +25192,7 @@ use_preset_vocabulary: false
 奎絲	kv;dg si;ss
 奎若	kv;dg ro;cy
 奎薩圖什塔	kv;dg sa;ci tu;kh ui;ru ta;td
-奎託斯	kv;dg to;yq si;jq
+奎托斯	kv;dg to;fq si;jq
 奏倉羽	zb;tf ch;rk yu;xx
 奏冥曲	zb;tf my;bl qu;aa
 奏多光	zb;tf do;xx gd;ea
@@ -25437,7 +25437,7 @@ use_preset_vocabulary: false
 奧爾芬	ao;db er;ay ff;cf
 奧爾芬斯之淚	ao;db er;ay ff;cf si;jq vi;dd lz;dl
 奧爾菲斯	ao;db er;ay fz;cf si;jq
-奧爾託斯	ao;db er;ay to;yq si;jq
+奧爾托斯	ao;db er;ay to;fq si;jq
 奧爾迪加	ao;db er;ay di;zy jw;lk
 奧爾默英格拉	ao;db er;ay mo;hq yy;cy ge;mg la;fl
 奧特之母	ao;db te;ns vi;dd mu;vd
@@ -28135,9 +28135,9 @@ use_preset_vocabulary: false
 安西光義	an;bn xi;aa gd;ea yi;yw
 安西常葉	an;bn xi;aa ih;jk ye;cm
 安西愛海	an;bn xi;aa ai;xw hl;dm
-安託士	an;bn to;yq ui;aa
-安託涅瓦	an;bn to;yq nx;dn wa;ad
-安託魯斯	an;bn to;yq lu;yo si;jq
+安托士	an;bn to;fq ui;aa
+安托涅瓦	an;bn to;fq nx;dn wa;ad
+安托魯斯	an;bn to;fq lu;yo si;jq
 安謝拉	an;bn xx;yu la;fl
 安賽爾	an;bn sl;bb er;ay
 安迪	an;bn di;zy
@@ -31026,7 +31026,7 @@ use_preset_vocabulary: false
 尤菲黎婭	yb;ad fz;cf li;hu ya;ny
 尤蒂	yb;ad di;cd
 尤蒂的鍊金工房	yb;ad di;cd de;bu lm;jj jn;ra gs;aa fh;hf
-尤蒂託佛爾特	yb;ad di;cd to;yq fu;rf er;ay te;ns
+尤蒂托佛爾特	yb;ad di;cd to;fq fu;rf er;ay te;ns
 尤蘭幻影	yb;ad lj;cj hr;yg yy;pj
 尤諾	yb;ad no;yr
 尤諾斯克萊亞	yb;ad no;yr si;jq ke;eg ll;cl ya;aa
@@ -31172,7 +31172,7 @@ use_preset_vocabulary: false
 尼古拉特斯拉	ni;ub gu;uk la;fl te;ns si;jq la;fl
 尼古拉簡森	ni;ub gu;uk la;fl jm;vj sf;ml
 尼古萊	ni;ub gu;uk ll;cl
-尼古萊託卡列夫	ni;ub gu;uk ll;cl to;yq ka;ub lx;dd fu;ad
+尼古萊托卡列夫	ni;ub gu;uk ll;cl to;fq ka;ub lx;dd fu;ad
 尼可	ni;ub ke;dk
 尼可波拉斯	ni;ub ke;dk bo;dp la;fl si;jq
 尼可洛	ni;ub ke;dk lo;dg
@@ -32800,8 +32800,8 @@ use_preset_vocabulary: false
 巴巴是你	ba;ag ba;ag ui;op ni;re
 巴巴爸爸	ba;ag ba;ag ba;fb ba;fb
 巴巴羊	ba;ag ba;ag yh;da
-巴巴託斯	ba;ag ba;ag to;yq si;jq
-巴巴託斯撥子	ba;ag ba;ag to;yq si;jq bo;ff zi;aa
+巴巴托斯	ba;ag ba;ag to;fq si;jq
+巴巴托斯撥子	ba;ag ba;ag to;fq si;jq bo;ff zi;aa
 巴布	ba;ag bu;ju
 巴布亞企鵝	ba;ag bu;ju ya;aa qi;rv ee;nw
 巴布羅安德瑞恩耶路德萊兒凡瑟芙	ba;ag bu;ju lo;sv an;bn de;xx rv;we en;xy ye;ee lu;zg de;xx ll;cl er;ej fj;jd se;wb fu;cf
@@ -32864,8 +32864,8 @@ use_preset_vocabulary: false
 巴爾德	ba;ag er;ay de;xx
 巴爾澤布	ba;ag er;ay ze;dx bu;ju
 巴爾的摩	ba;ag er;ay de;bu mo;um
-巴爾託洛梅奧德阿爾維阿諾	ba;ag er;ay to;yq lo;dg mz;mm ao;db de;xx aa;ek er;ay wz;sv aa;ek no;yr
-巴爾託羅梅烏斯普拉達列	ba;ag er;ay to;yq lo;sv mz;mm wu;ph si;jq pu;ob la;fl da;zy lx;dd
+巴爾托洛梅奧德阿爾維阿諾	ba;ag er;ay to;fq lo;dg mz;mm ao;db de;xx aa;ek er;ay wz;sv aa;ek no;yr
+巴爾托羅梅烏斯普拉達列	ba;ag er;ay to;fq lo;sv mz;mm wu;ph si;jq pu;ob la;fl da;zy lx;dd
 巴爾雷娜	ba;ag er;ay lz;yt na;nn
 巴特利斯菲	ba;ag te;ns li;hd si;jq fz;cf
 巴特羅	ba;ag te;ns lo;sv
@@ -33135,8 +33135,8 @@ use_preset_vocabulary: false
 布里斯托爾	bu;ju li;aa si;jq to;fq er;ay
 布里歐納克	bu;ju li;aa ou;qq na;sn ke;eg
 布里茨	bu;ju li;aa ci;cc
-布里茨託卡	bu;ju li;aa ci;cc to;yq ka;ub
-布里託瑪特	bu;ju li;aa to;yq ma;wm te;ns
+布里茨托卡	bu;ju li;aa ci;cc to;fq ka;ub
+布里托瑪特	bu;ju li;aa to;fq ma;wm te;ns
 布隆	bu;ju ls;eu
 布雷克	bu;ju lz;yt ke;eg
 布雷恩	bu;ju lz;yt en;xy
@@ -33509,7 +33509,7 @@ use_preset_vocabulary: false
 帕西法爾	pa;jb xi;aa fa;dq er;ay
 帕西瓦爾	pa;jb xi;aa wa;ad er;ay
 帕西菲斯	pa;jb xi;aa fz;cf si;jq
-帕託	pa;jb to;yq
+帕托	pa;jb to;fq
 帕托雷西亞韓	pa;jb to;fq lz;yt xi;aa ya;aa hj;wu
 帕赫貝爾	pa;jb he;ii bz;ob er;ay
 帕路奇亞	pa;jb lu;zg qi;dk ya;aa
@@ -36670,7 +36670,7 @@ use_preset_vocabulary: false
 德爾塔	de;xx er;ay ta;td
 德爾塔大日	de;xx er;ay ta;td da;ad ri;aa
 德爾菲尼亞戰記	de;xx er;ay fz;cf ni;ub ya;aa vj;gd ji;yj
-德爾託羅	de;xx er;ay to;yq lo;sv
+德爾托羅	de;xx er;ay to;fq lo;sv
 德特爾	de;xx te;ns er;ay
 德班	de;xx bj;dw
 德瑞博士	de;xx rv;we bo;uc ui;aa
@@ -37051,7 +37051,7 @@ use_preset_vocabulary: false
 必要不可欠	bi;dd yk;xn bu;ad ke;dk qm;dr
 必讀	bi;dd du;ym
 必輸事件遊戲實況	bi;dd uu;iy ui;aa jm;rn yb;zy xi;gd ui;bg kd;dx
-必達信使哈託莉	bi;dd da;zy xn;ry ui;rl ha;kh to;yq li;cl
+必達信使哈托莉	bi;dd da;zy xn;ry ui;rl ha;kh to;fq li;cl
 必需氨基酸	bi;dd xu;ye an;qa ji;tq sr;yj
 必須死	bi;dd xu;py si;db
 必須氨基酸	bi;dd xu;py an;qa ji;tq sr;yj
@@ -38435,11 +38435,11 @@ use_preset_vocabulary: false
 愛德華	ai;xw de;xx hw;ca
 愛德華多羅馬諾	ai;xw de;xx hw;ca do;xx lo;sv ma;ah no;yr
 愛德華尼柯斯	ai;xw de;xx hw;ca ni;ub ke;mk si;jq
-愛德華希霍託芬	ai;xw de;xx hw;ca xi;ib ho;yv to;yq ff;cf
+愛德華希霍托芬	ai;xw de;xx hw;ca xi;ib ho;yv to;fq ff;cf
 愛德華拉	ai;xw de;xx hw;ca la;fl
 愛德華暮冠	ai;xw de;xx hw;ca mu;om gr;bc
 愛德華王侯皮皮魯提布魯斯基四世	ai;xw de;xx hw;ca wh;aa hb;ru pi;ad pi;ad lu;yo ti;fu bu;ju lu;yo si;jq ji;tq si;aa ui;ca
-愛德華瑞奇託芬	ai;xw de;xx hw;ca rv;we qi;dk to;yq ff;cf
+愛德華瑞奇托芬	ai;xw de;xx hw;ca rv;we qi;dk to;fq ff;cf
 愛德華瑪斯	ai;xw de;xx hw;ca ma;wm si;jq
 愛德華肯威	ai;xw de;xx hw;ca kf;ov wz;gn
 愛德華肯維	ai;xw de;xx hw;ca kf;ov wz;sv
@@ -38645,7 +38645,7 @@ use_preset_vocabulary: false
 愛莉安娜	ai;xw li;cl an;bn na;nn
 愛莉希雅	ai;xw li;cl xi;ib ya;vy
 愛莉絲卡羅爾	ai;xw li;cl si;ss ka;ub lo;sv er;ay
-愛莉絲瑪嘉託洛伊德	ai;xw li;cl si;ss ma;wm jw;uj to;yq lo;dg yi;ry de;xx
+愛莉絲瑪嘉托洛伊德	ai;xw li;cl si;ss ma;wm jw;uj to;fq lo;dg yi;ry de;xx
 愛莉莎	ai;xw li;cl ua;cu
 愛莉莎南十字星	ai;xw li;cl ua;cu nj;ua ui;aa zi;bz xy;ou
 愛莉莫	ai;xw li;cl mo;cd
@@ -38676,7 +38676,7 @@ use_preset_vocabulary: false
 愛裸漫老師	ai;xw lo;yg mj;dm lk;lb ui;vb
 愛西亞阿基多	ai;xw xi;aa ya;aa aa;ek ji;tq do;xx
 愛言葉	ai;xw yj;wk ye;cm
-愛託	ai;xw to;yq
+愛托	ai;xw to;fq
 愛詞	ai;xw ci;ys
 愛諾	ai;xw no;yr
 愛讓人發亮	ai;xw rh;yx rf;pd fa;du ld;wj
@@ -42484,7 +42484,7 @@ use_preset_vocabulary: false
 撒曼迪	sa;fs mj;oy di;zy
 撒朗	sa;fs lh;ol
 撒芭絲	sa;fs ba;cb si;ss
-撒託古亞	sa;fs to;yq gu;uk ya;aa
+撒托古亞	sa;fs to;fq gu;uk ya;aa
 撒謊	sa;fs hd;yh
 撒豆	sa;fs db;aa
 撒豆成兵	sa;fs db;aa ig;gg by;qb
@@ -43091,8 +43091,8 @@ use_preset_vocabulary: false
 敵艦載機	di;wd jm;vj zl;ig ji;mj
 敵艦隊前線泊地	di;wd jm;vj dv;eu qm;qd xm;sq po;db di;ty
 敵補給艦	di;wd bu;yf ji;sh jm;vj
-敵託邦	di;wd to;yq bh;ef
-敵託邦人	di;wd to;yq bh;ef rf;pd
+敵托邦	di;wd to;fq bh;ef
+敵托邦人	di;wd to;fq bh;ef rf;pd
 敵軍控制器	di;wd jp;bi ks;fk vi;dg qi;kk
 敵輕型航母	di;wd qy;ig xy;tx hh;vk mu;vd
 敵輕巡洋艦	di;wd qy;ig xp;zi yh;dy jm;vj
@@ -43483,8 +43483,8 @@ use_preset_vocabulary: false
 斯科特皮爾格林和他寶貴的小日子	si;jq ke;hd te;ns pi;ad er;ay ge;mg ln;mm he;hk ta;ry bk;bb gv;bg de;bu xc;ad ri;aa zi;aa
 斯科特皮爾格林和無盡的悲傷	si;jq ke;hd te;ns pi;ad er;ay ge;mg ln;mm he;hk wu;rh jn;mh de;bu bz;xf uh;ry
 斯科特皮爾格林對戰全世界	si;jq ke;hd te;ns pi;ad er;ay ge;mg ln;mm dv;ct vj;gd qr;rw ui;ca jx;tj
-斯維亞託斯拉夫康斯坦丁諾維奇梅爾尼科夫	si;jq wz;sv ya;aa to;yq si;jq la;fl fu;ad kh;gl si;jq tj;td dy;aa no;yr wz;sv qi;dk mz;mm er;ay ni;ub ke;hd fu;ad
-斯維亞託斯拉夫康斯坦丁諾維奇梅爾尼科夫上校	si;jq wz;sv ya;aa to;yq si;jq la;fl fu;ad kh;gl si;jq tj;td dy;aa no;yr wz;sv qi;dk mz;mm er;ay ni;ub ke;hd fu;ad uh;aa xc;mj
+斯維亞托斯拉夫康斯坦丁諾維奇梅爾尼科夫	si;jq wz;sv ya;aa to;fq si;jq la;fl fu;ad kh;gl si;jq tj;td dy;aa no;yr wz;sv qi;dk mz;mm er;ay ni;ub ke;hd fu;ad
+斯維亞托斯拉夫康斯坦丁諾維奇梅爾尼科夫上校	si;jq wz;sv ya;aa to;fq si;jq la;fl fu;ad kh;gl si;jq tj;td dy;aa no;yr wz;sv qi;dk mz;mm er;ay ni;ub ke;hd fu;ad uh;aa xc;mj
 斯維因	si;jq wz;sv yn;kd
 斯芙緹	si;jq fu;cf ti;su
 斯芙萊	si;jq fu;cf ll;cl
@@ -45920,7 +45920,7 @@ use_preset_vocabulary: false
 時之笛	ui;os vi;dd di;vy
 時之翼	ui;os vi;dd yi;yg
 時之舞女	ui;os vi;dd wu;rf nv;aa
-時之調停者託瓦	ui;os vi;dd tc;yv ty;rt ve;ol to;yq wa;ad
+時之調停者托瓦	ui;os vi;dd tc;yv ty;rt ve;ol to;fq wa;ad
 時之邊際	ui;os vi;dd bm;zf ji;ej
 時之魔女可可羅	ui;os vi;dd mo;gm nv;aa ke;dk ke;dk lo;sv
 時之魔女莉塞特	ui;os vi;dd mo;gm nv;aa li;cl sl;tb te;ns
@@ -46246,7 +46246,7 @@ use_preset_vocabulary: false
 普羅米修斯	pu;ob lo;sv mi;dd xq;rp si;jq
 普羅米修斯十七號	pu;ob lo;sv mi;dd xq;rp si;jq ui;aa qi;ag hk;hh
 普羅維登	pu;ob lo;sv wz;sv dg;dd
-普羅託	pu;ob lo;sv to;yq
+普羅托	pu;ob lo;sv to;fq
 普羅透斯效應	pu;ob lo;sv tb;zx si;jq xc;wj yy;xv
 普莉姆菲爾麗熱	pu;ob li;cl mu;nm fz;cf er;ay li;ll re;hv
 普莉姆馬隆	pu;ob li;cl mu;nm ma;ah ls;eu
@@ -46274,7 +46274,7 @@ use_preset_vocabulary: false
 普蘭汀娜貝爾里慈	pu;ob lj;cj ty;dd na;nn bz;ob er;ay li;aa ci;xz
 普賽克	pu;ob sl;bb ke;eg
 普路同	pu;ob lu;zg ts;kk
-普路託	pu;ob lu;zg to;yq
+普路托	pu;ob lu;zg to;fq
 普通	pu;ob ts;zy
 普通不過的世界征服	pu;ob ts;zy bu;ad go;zg de;bu ui;ca jx;tj vg;xv fu;oy
 普通人	pu;ob ts;zy rf;pd
@@ -46294,7 +46294,7 @@ use_preset_vocabulary: false
 普露	pu;ob lu;yl
 普露梅莉亞	pu;ob lu;yl mz;mm li;cl ya;aa
 普露露特	pu;ob lu;yl lu;yl te;ns
-普露露託	pu;ob lu;yl lu;yl to;yq
+普露露托	pu;ob lu;yl lu;yl to;fq
 普魯修卡	pu;ob lu;yo xq;rp ka;ub
 普魯吐斯效應	pu;ob lu;yo tu;kt si;jq xc;wj yy;xv
 普魯士	pu;ob lu;yo ui;aa
@@ -46464,7 +46464,7 @@ use_preset_vocabulary: false
 暗之量產工廠	an;oy vi;dd ld;ol ij;ui gs;aa ih;gi
 暗之閃光	an;oy vi;dd uj;mr gd;ea
 暗之高揚斯卡婭	an;oy vi;dd gk;wk yh;fy si;jq ka;ub ya;ny
-暗使安託涅瓦	an;oy ui;rl an;bn to;yq nx;dn wa;ad
+暗使安托涅瓦	an;oy ui;rl an;bn to;fq nx;dn wa;ad
 暗光獸	an;oy gd;ea ub;qu
 暗刃	an;oy rf;dd
 暗區突圍	an;oy qu;kp tu;xq wz;kw
@@ -46714,7 +46714,7 @@ use_preset_vocabulary: false
 暮蟬鳴泣時	mu;om ij;id my;kn qi;dl ui;os
 暮袋兒	mu;om dl;yd er;ej
 暮袋兒毛肚絲	mu;om dl;yd er;ej mk;pg du;ot si;ss
-暮託邦人	mu;om to;yq bh;ef rf;pd
+暮托邦人	mu;om to;fq bh;ef rf;pd
 暮雪皚皚	mu;om xt;yx ai;bq ai;bq
 暮零	mu;om ly;yl
 暮音	mu;om yn;lo
@@ -51003,7 +51003,7 @@ use_preset_vocabulary: false
 格古	ge;mg gu;uk
 格古洛	ge;mg gu;uk lo;dg
 格奈森瑙	ge;mg nl;du sf;ml nk;wi
-格奧吉託	ge;mg ao;db ji;ku to;yq
+格奧吉托	ge;mg ao;db ji;ku to;fq
 格子君	ge;mg zi;aa jp;ky
 格子征戰	ge;mg zi;aa vg;xv vj;gd
 格子心臟	ge;mg zi;aa xn;dd zh;oc
@@ -51452,7 +51452,7 @@ use_preset_vocabulary: false
 桑多涅	sh;mr do;xx nx;dn
 桑妮	sh;mr ni;nn
 桑妮米爾克	sh;mr ni;nn mi;dd er;ay ke;eg
-桑娜託斯	sh;mr na;nn to;yq si;jq
+桑娜托斯	sh;mr na;nn to;fq si;jq
 桑尼弗雷利	sh;mr ni;ub fu;aa lz;yt li;hd
 桑尼米爾克	sh;mr ni;ub mi;dd er;ay ke;eg
 桑尼里奇爾	sh;mr ni;ub li;aa qi;dk er;ay
@@ -51492,7 +51492,7 @@ use_preset_vocabulary: false
 桑達馬昆恩	sh;mr da;zy ma;ah kp;ob en;xy
 桑達麥奎因	sh;mr da;zy ml;lx kv;dg yn;kd
 桑達麥昆	sh;mr da;zy ml;lx kp;ob
-桑那託斯	sh;mr na;el to;yq si;jq
+桑那托斯	sh;mr na;el to;fq si;jq
 桑野晃輔	sh;mr ye;ly hd;og fu;if
 桓範	hr;mg fj;ve
 桔星	ju;mj xy;ou
@@ -57081,7 +57081,7 @@ use_preset_vocabulary: false
 泥睡魔獸	ni;dn uv;oi mo;gm ub;qu
 泥翁龍	ni;dn wg;yg ls;lg
 泥臉	ni;dn lm;oq
-泥萌都是託	ni;dn mg;cm db;ev ui;op to;yq
+泥萌都是托	ni;dn mg;cm db;ev ui;op to;fq
 泥頭車	ni;dn tb;yd ie;aa
 泥魚龍	ni;dn yu;dh ls;lg
 泥鯨之子們在沙地上歌唱	ni;dn jy;yj vi;dd zi;aa mf;rm zl;ut ua;du di;ty uh;aa ge;qg ih;ki
@@ -57280,8 +57280,8 @@ use_preset_vocabulary: false
 洛克巴洛克	lo;dg ke;eg ba;ag lo;dg ke;eg
 洛克希	lo;dg ke;eg xi;ib
 洛克斯海賊團	lo;dg ke;eg si;jq hl;dm zz;br tr;kv
-洛克昂史托拉託斯	lo;dg ke;eg ah;oe ui;ki to;fq la;fl to;yq si;jq
-洛克昂史特拉託斯	lo;dg ke;eg ah;oe ui;ki te;ns la;fl to;yq si;jq
+洛克昂史托拉托斯	lo;dg ke;eg ah;oe ui;ki to;fq la;fl to;fq si;jq
+洛克昂史特拉托斯	lo;dg ke;eg ah;oe ui;ki te;ns la;fl to;fq si;jq
 洛克李	lo;dg ke;eg li;mz
 洛克王國	lo;dg ke;eg wh;aa go;kh
 洛克王國大冒險	lo;dg ke;eg wh;aa go;kh da;ad mk;oo xm;eq
@@ -58271,7 +58271,7 @@ use_preset_vocabulary: false
 涅菲莉亞	nx;dn fz;cf li;cl ya;aa
 涅薇莉埃梅利斯	nx;dn wz;cw li;cl ai;tu mz;mm li;hd si;jq
 涅蘆拉	nx;dn lu;cl la;fl
-涅託	nx;dn to;yq
+涅托	nx;dn to;fq
 涅音夢	nx;dn yn;lo mg;cx
 消不去的罪	xc;dx bu;ad qu;ts de;bu zv;sf
 消化	xc;dx hw;rb
@@ -59723,7 +59723,7 @@ use_preset_vocabulary: false
 漩渦博人	xr;dx wo;dg bo;uc rf;pd
 漩渦向日葵	xr;dx wo;dg xd;pk ri;aa kv;cg
 漩渦娘	xr;dx wo;dg nd;nl
-漩渦彌託	xr;dx wo;dg mi;ge to;yq
+漩渦彌托	xr;dx wo;dg mi;ge to;fq
 漩渦慕留人	xr;dx wo;dg mu;xm lq;td rf;pd
 漩渦捲起的傍晚	xr;dx wo;dg jr;fj qi;zj de;bu bh;rp wj;om
 漩渦捲起的黃昏	xr;dx wo;dg jr;fj qi;zj de;bu hd;cb hp;ou
@@ -59889,7 +59889,7 @@ use_preset_vocabulary: false
 潘興	pj;df xy;ba
 潘芽具實	pj;df ya;cy ju;ba ui;bg
 潘西帕金森	pj;df xi;aa pa;jb jn;ra sf;ml
-潘託尼奧	pj;df to;yq ni;ub ao;db
+潘托尼奧	pj;df to;fq ni;ub ao;db
 潘金蓮	pj;df jn;ra lm;cl
 潘鳳	pj;df fg;na
 潘麗寶諾可卡黛娜	pj;df li;ll bk;bb no;yr ke;dk ka;ub dl;hd na;nn
@@ -61065,7 +61065,7 @@ use_preset_vocabulary: false
 烏雲塔娜	wu;ph yp;yy ta;td na;nn
 烏雲潮信	wu;ph yp;yy ik;di xn;ry
 烏露托利	wu;ph lu;yl to;fq li;hd
-烏露託莉	wu;ph lu;yl to;yq li;cl
+烏露托莉	wu;ph lu;yl to;fq li;cl
 烏靈	wu;ph ly;wl
 烏頭	wu;ph tb;yd
 烏馬貢	wu;ph ma;ah gs;bg
@@ -61553,7 +61553,7 @@ use_preset_vocabulary: false
 無限循環祭	wu;rh xm;eg xp;xd hr;wh ji;uy
 無限恐怖	wu;rh xm;eg ks;xg bu;xb
 無限打字理論	wu;rh xm;eg da;fd zi;bz li;wl lp;yl
-無限斯特拉託斯	wu;rh xm;eg si;jq te;ns la;fl to;yq si;jq
+無限斯特拉托斯	wu;rh xm;eg si;jq te;ns la;fl to;fq si;jq
 無限智典	wu;rh xm;eg vi;ov dm;ba
 無限格鬥	wu;rh xm;eg ge;mg db;wa
 無限械	wu;rh xm;eg xx;mj
@@ -62674,7 +62674,7 @@ use_preset_vocabulary: false
 特供版	te;ns gs;rg bj;pf
 特修斯之船	te;ns xq;rp si;jq vi;dd ir;vk
 特倫特	te;ns lp;rl te;ns
-特倫託	te;ns lp;rl to;yq
+特倫托	te;ns lp;rl to;fq
 特克諾	te;ns ke;eg no;yr
 特典	te;ns dm;ba
 特典人形	te;ns dm;ba rf;pd xy;pk
@@ -62727,7 +62727,7 @@ use_preset_vocabulary: false
 特拉普斯特外星文明	te;ns la;fl pu;ob si;jq te;ns wl;xb xy;ou wf;wi my;oo
 特拉法爾加羅	te;ns la;fl fa;dq er;ay jw;lk lo;sv
 特拉洛克	te;ns la;fl lo;dg ke;eg
-特拉託斯	te;ns la;fl to;yq si;jq
+特拉托斯	te;ns la;fl to;fq si;jq
 特提妮	te;ns ti;fu ni;nn
 特搜戰隊刑事連者	te;ns sb;fs vj;gd dv;eu xy;dk ui;aa lm;zi ve;ol
 特撮	te;ns co;fz
@@ -62779,7 +62779,7 @@ use_preset_vocabulary: false
 特瓦林	te;ns wa;ad ln;mm
 特異型卑彌呼	te;ns yi;tg xy;tx bz;pa mi;ge hu;kh
 特異型奧德修斯	te;ns yi;tg xy;tx ao;db de;xx xq;rp si;jq
-特異型安託瓦內特	te;ns yi;tg xy;tx an;bn to;yq wa;ad nz;kr te;ns
+特異型安托瓦內特	te;ns yi;tg xy;tx an;bn to;fq wa;ad nz;kr te;ns
 特異型小灰人	te;ns yi;tg xy;tx xc;ad hv;hu rf;pd
 特異型小龍女	te;ns yi;tg xy;tx xc;ad ls;lg nv;aa
 特異型朵帕蒂	te;ns yi;tg xy;tx do;mj pa;jb di;cd
@@ -64622,7 +64622,7 @@ use_preset_vocabulary: false
 琵琶速秀	pi;wb pa;bw su;zu xq;hn
 琵琶魚	pi;wb pa;bw yu;dh
 琵琶魚娘	pi;wb pa;bw yu;dh nd;nl
-琵託	pi;wb to;yq
+琵托	pi;wb to;fq
 琺琺	fa;wf fa;wf
 琺露珊	fa;wf lu;yl uj;wc
 瑕光	xw;wj gd;ea
@@ -64801,7 +64801,7 @@ use_preset_vocabulary: false
 瑪娜	ma;wm na;nn
 瑪娜傳奇	ma;wm na;nn ir;rv qi;dk
 瑪娜大家族	ma;wm na;nn da;ad jw;bu zu;fu
-瑪娜奧爾託加拉克星亞	ma;wm na;nn ao;db er;ay to;yq jw;lk la;fl ke;eg xy;ou ya;aa
+瑪娜奧爾托加拉克星亞	ma;wm na;nn ao;db er;ay to;fq jw;lk la;fl ke;eg xy;ou ya;aa
 瑪娜希斯迴響	ma;wm na;nn xi;ib si;jq hv;zh xd;yx
 瑪娜莉亞的朋友	ma;wm na;nn li;cl ya;aa de;bu pg;oo yb;yu
 瑪安娜	ma;wm an;bn na;nn
@@ -64968,7 +64968,7 @@ use_preset_vocabulary: false
 瑪麗亞龐巴迪	ma;wm li;ll ya;aa ph;gl ba;ag di;zy
 瑪麗仙蒂瑞拉	ma;wm li;ll xm;ru di;cd rv;we la;fl
 瑪麗伊丹	ma;wm li;ll yi;ry dj;pd
-瑪麗加託魯阿爾珍緹娜杜貝魯加尼亞	ma;wm li;ll jw;lk to;yq lu;yo aa;ek er;ay vf;wp ti;su na;nn du;mt bz;ob lu;yo jw;lk ni;ub ya;aa
+瑪麗加托魯阿爾珍緹娜杜貝魯加尼亞	ma;wm li;ll jw;lk to;fq lu;yo aa;ek er;ay vf;wp ti;su na;nn du;mt bz;ob lu;yo jw;lk ni;ub ya;aa
 瑪麗卡特魯阿爾珍緹娜德貝爾加利亞	ma;wm li;ll ka;ub te;ns lu;yo aa;ek er;ay vf;wp ti;su na;nn de;xx bz;ob er;ay jw;lk li;hd ya;aa
 瑪麗史托爾曼	ma;wm li;ll ui;ki to;fq er;ay mj;oy
 瑪麗哈卡	ma;wm li;ll ha;kh ka;ub
@@ -64988,7 +64988,7 @@ use_preset_vocabulary: false
 瑪麗安寧	ma;wm li;ll an;bn ny;bd
 瑪麗安尤爾根	ma;wm li;ll an;bn yb;ad er;ay gf;mg
 瑪麗安福塔皮耶	ma;wm li;ll an;bn fu;uf ta;td pi;ad ye;ee
-瑪麗安託瓦內特	ma;wm li;ll an;bn to;yq wa;ad nz;kr te;ns
+瑪麗安托瓦內特	ma;wm li;ll an;bn to;fq wa;ad nz;kr te;ns
 瑪麗恩布萊斯	ma;wm li;ll en;xy bu;ju ll;cl si;jq
 瑪麗斯圖亞特	ma;wm li;ll si;jq tu;kh ya;aa te;ns
 瑪麗斯坦博格	ma;wm li;ll si;jq tj;td bo;uc ge;mg
@@ -67642,7 +67642,7 @@ use_preset_vocabulary: false
 皮卡丘和可可的冒險	pi;ad ka;ub qq;pa he;hk ke;dk ke;dk de;bu mk;oo xm;eq
 皮卡丘娘	pi;ad ka;ub qq;pa nd;nl
 皮卡蟲	pi;ad ka;ub is;ii
-皮卡託莉克絲	pi;ad ka;ub to;yq li;cl ke;eg si;ss
+皮卡托莉克絲	pi;ad ka;ub to;fq li;cl ke;eg si;ss
 皮卡超人	pi;ad ka;ub ik;zv rf;pd
 皮古蒙	pi;ad gu;uk mg;cm
 皮可太	pi;ad ke;dk tl;dd
@@ -67671,7 +67671,7 @@ use_preset_vocabulary: false
 皮爾特沃夫	pi;ad er;ay te;ns wo;dy fu;ad
 皮爾莉	pi;ad er;ay li;cl
 皮爾莉莉莉	pi;ad er;ay li;cl li;cl li;cl
-皮爾託福	pi;ad er;ay to;yq fu;uf
+皮爾托福	pi;ad er;ay to;fq fu;uf
 皮物	pi;ad wu;nw
 皮璐璐可	pi;ad lu;wl lu;wl ke;dk
 皮甲	pi;ad jw;aa
@@ -70656,7 +70656,7 @@ use_preset_vocabulary: false
 福特安格利亞	fu;uf te;ns an;bn ge;mg li;hd ya;aa
 福特探險者	fu;uf te;ns tj;fm xm;eq ve;ol
 福特維多利亞皇冠	fu;uf te;ns wz;sv do;xx li;hd ya;aa hd;bw gr;bc
-福特羅託	fu;uf te;ns lo;sv to;yq
+福特羅托	fu;uf te;ns lo;sv to;fq
 福特野馬	fu;uf te;ns ye;ly ma;ah
 福特金牛座	fu;uf te;ns jn;ra nq;pa zo;gz
 福瑞	fu;uf rv;we
@@ -71000,7 +71000,7 @@ use_preset_vocabulary: false
 科幻小說致幻藥	ke;hd hr;yg xc;ad uo;yd vi;wv hr;yg yk;cl
 科幻概念	ke;hd hr;yg gl;mj nm;xj
 科幻鎮	ke;hd hr;yg vf;jv
-科庫託斯	ke;hd ku;gi to;yq si;jq
+科庫托斯	ke;hd ku;gi to;fq si;jq
 科恩	ke;hd en;xy
 科戶瀨伊扎那	ke;hd hu;pk ll;dl yi;ry va;fg na;el
 科戶瀨由蕾	ke;hd hu;pk ll;dl yb;aa lz;cl
@@ -73688,7 +73688,7 @@ use_preset_vocabulary: false
 納涼型妮妙	na;sn ld;dj xy;tx ni;nn mc;nu
 納涼型歌姬亞瑟	na;sn ld;dj xy;tx ge;qg ji;ni ya;aa se;wb
 納爾遜	na;sn er;ay xp;zs
-納特彌託黛拉	na;sn te;ns mi;ge to;yq dl;hd la;fl
+納特彌托黛拉	na;sn te;ns mi;ge to;fq dl;hd la;fl
 納瑟斯	na;sn se;wb si;jq
 納甘左輪	na;sn gj;ca zo;ug lp;il
 納祖瑪之傲	na;sn zu;uq ma;wm vi;dd ao;ra
@@ -74888,9 +74888,9 @@ use_preset_vocabulary: false
 維克特利	wz;sv ke;eg te;ns li;hd
 維克茲	wz;sv ke;eg zi;cy
 維內加多比歐	wz;sv nz;kr jw;lk do;xx bi;bb ou;qq
-維內加託比歐	wz;sv nz;kr jw;lk to;yq bi;bb ou;qq
+維內加托比歐	wz;sv nz;kr jw;lk to;fq bi;bb ou;qq
 維內奇諾	wz;sv nz;kr qi;dk no;yr
-維內託	wz;sv nz;kr to;yq
+維內托	wz;sv nz;kr to;fq
 維利希爾	wz;sv li;hd xi;ib er;ay
 維加斯	wz;sv jw;lk si;jq
 維卡	wz;sv ka;ub
@@ -74922,7 +74922,7 @@ use_preset_vocabulary: false
 維恩	wz;sv en;xy
 維恩瑪格麗特	wz;sv en;xy ma;wm ge;mg li;ll te;ns
 維愛六等分	wz;sv ai;xw lq;wb dg;vs ff;bd
-維托里奧維內託	wz;sv to;fq li;aa ao;db wz;sv nz;kr to;yq
+維托里奧維內托	wz;sv to;fq li;aa ao;db wz;sv nz;kr to;fq
 維拉	wz;sv la;fl
 維拉內拉拉皮耶爾	wz;sv la;fl nz;kr la;fl la;fl pi;ad ye;ee er;ay
 維拉巴菲爾	wz;sv la;fl ba;ag fz;cf er;ay
@@ -74979,7 +74979,7 @@ use_preset_vocabulary: false
 維蕾娜埃德爾斯坦	wz;sv lz;cl na;nn ai;tu de;xx er;ay si;jq tj;td
 維蕾娜埃爾德斯坦	wz;sv lz;cl na;nn ai;tu er;ay de;xx si;jq tj;td
 維里奈	wz;sv li;aa nl;du
-維託斯羅託斯	wz;sv to;yq si;jq lo;sv to;yq si;jq
+維托斯羅托斯	wz;sv to;fq si;jq lo;sv to;fq si;jq
 維諾馬尼亞	wz;sv no;yr ma;ah ni;ub ya;aa
 維諾馬尼亞公爵	wz;sv no;yr ma;ah ni;ub ya;aa gs;sb jt;vc
 維諾馬尼亞公爵的瘋狂	wz;sv no;yr ma;ah ni;ub ya;aa gs;sb jt;vc de;bu fg;bf kd;qw
@@ -75423,10 +75423,10 @@ use_preset_vocabulary: false
 緹拉洛洛	ti;su la;fl lo;dg lo;dg
 緹拉鞠加德斯布拉德	ti;su la;fl ju;gj jw;lk de;xx si;jq bu;ju la;fl de;xx
 緹歐	ti;su ou;qq
-緹歐普拉託	ti;su ou;qq pu;ob la;fl to;yq
+緹歐普拉托	ti;su ou;qq pu;ob la;fl to;fq
 緹比	ti;su bi;bb
 緹法	ti;su fa;dq
-緹爾託	ti;su er;ay to;yq
+緹爾托	ti;su er;ay to;fq
 緹碧帕爾巴頓	ti;su bi;ub pa;jb er;ay ba;ag dp;yt
 緹米朵	ti;su mi;dd do;mj
 緹米朵丘忒	ti;su mi;dd do;mj qq;pa te;xy
@@ -76649,7 +76649,7 @@ use_preset_vocabulary: false
 羽黑	yu;xx hz;ha
 翁媛	wg;yg yr;ny
 翁拉差韋	wg;yg la;fl ia;yg wz;aa
-翁貝託羅賓那	wg;yg bz;ob to;yq lo;sv bn;bb na;el
+翁貝托羅賓那	wg;yg bz;ob to;fq lo;sv bn;bb na;el
 翅膀	ii;yv bh;op
 翅膀型上肢	ii;yv bh;op xy;tx uh;aa vi;ov
 翅膀型耳朵	ii;yv bh;op xy;tx er;aa do;mj
@@ -77732,7 +77732,7 @@ use_preset_vocabulary: false
 胸痣	xs;ox vi;bv
 胸罩	xs;ox vk;sv
 胸肩腎	xs;ox jm;oh uf;oy
-胸託飲料	xs;ox to;yq yn;uq lc;md
+胸托飲料	xs;ox to;fq yn;uq lc;md
 能代	ng;sb dl;ry
 能做得到嗎	ng;sb zo;rg de;xc dk;dv ma;km
 能力	ng;sb li;gp
@@ -79212,7 +79212,7 @@ use_preset_vocabulary: false
 艾莉娜歐萊烏娜阿文	ai;ci li;cl na;nn ou;qq ll;cl wu;ph na;nn aa;ek wf;wi
 艾莉娜潘德魯頓	ai;ci li;cl na;nn pj;df de;xx lu;yo dp;yt
 艾莉娜班德魯頓	ai;ci li;cl na;nn bj;dw de;xx lu;yo dp;yt
-艾莉娜託卡	ai;ci li;cl na;nn to;yq ka;ub
+艾莉娜托卡	ai;ci li;cl na;nn to;fq ka;ub
 艾莉娜麗潔杜拉岡羅德	ai;ci li;cl na;nn li;ll jx;dj du;mt la;fl gh;ku lo;sv de;xx
 艾莉婭	ai;ci li;cl ya;ny
 艾莉婭兒	ai;ci li;cl ya;ny er;ej
@@ -79233,7 +79233,7 @@ use_preset_vocabulary: false
 艾莉絲弗羅拉莉	ai;ci li;cl si;ss fu;aa lo;sv la;fl li;cl
 艾莉絲德拉瑟爾	ai;ci li;cl si;ss de;xx la;fl se;wb er;ay
 艾莉絲格雷拉特	ai;ci li;cl si;ss ge;mg lz;yt la;fl te;ns
-艾莉絲法蘭格爾託	ai;ci li;cl si;ss fa;dq lj;cj ge;mg er;ay to;yq
+艾莉絲法蘭格爾托	ai;ci li;cl si;ss fa;dq lj;cj ge;mg er;ay to;fq
 艾莉絲泰莉雅	ai;ci li;cl si;ss tl;uf li;cl ya;vy
 艾莉絲蓋恩斯巴勒	ai;ci li;cl si;ss gl;ch en;xy si;jq ba;ag le;lg
 艾莉絲蕾恩安普蕾拉	ai;ci li;cl si;ss lz;cl en;xy an;bn pu;ob lz;cl la;fl
@@ -79350,7 +79350,7 @@ use_preset_vocabulary: false
 艾露米鄧尼茨	ai;ci lu;yl mi;dd dg;ed ni;ub ci;cc
 艾露茨亞	ai;ci lu;yl ci;cc ya;aa
 艾露莎卡巴納瓦	ai;ci lu;yl ua;cu ka;ub ba;ag na;sn wa;ad
-艾露莎舒卡勒託	ai;ci lu;yl ua;cu uu;yu ka;ub le;lg to;yq
+艾露莎舒卡勒托	ai;ci lu;yl ua;cu uu;yu ka;ub le;lg to;fq
 艾露莎諾艾姆	ai;ci lu;yl ua;cu no;yr ai;ci mu;nm
 艾露西	ai;ci lu;yl xi;aa
 艾露貓	ai;ci lu;yl mk;vm
@@ -79389,7 +79389,7 @@ use_preset_vocabulary: false
 艾麗西亞伊德露西亞	ai;ci li;ll xi;aa ya;aa yi;ry de;xx lu;yl xi;aa ya;aa
 艾麗西亞伊迪斯	ai;ci li;ll xi;aa ya;aa yi;ry di;zy si;jq
 艾麗西亞山縣	ai;ci li;ll xi;aa ya;aa uj;aa xm;xx
-艾麗西婭阿爾庫託魯斯	ai;ci li;ll xi;aa ya;ny aa;ek er;ay ku;gi to;yq lu;yo si;jq
+艾麗西婭阿爾庫托魯斯	ai;ci li;ll xi;aa ya;ny aa;ek er;ay ku;gi to;fq lu;yo si;jq
 艾黛爾賈特	ai;ci dl;hd er;ay jw;bx te;ns
 艾黛爾賈特馮弗雷斯貝爾古	ai;ci dl;hd er;ay jw;bx te;ns fg;dm fu;aa lz;yt si;jq bz;ob er;ay gu;uk
 芊櫻	qm;cq yy;my
@@ -79422,7 +79422,7 @@ use_preset_vocabulary: false
 芙拉梅烏	fu;cf la;fl mz;mm wu;ph
 芙拉米	fu;cf la;fl mi;dd
 芙拉蒂蕾娜米利傑	fu;cf la;fl di;cd lz;cl na;nn mi;dd li;hd jx;rj
-芙拉託提	fu;cf la;fl to;yq ti;fu
+芙拉托提	fu;cf la;fl to;fq ti;fu
 芙提雅伊格妮絲	fu;cf ti;fu ya;vy yi;ry ge;mg ni;nn si;ss
 芙朵拉	fu;cf do;mj la;fl
 芙朵拉大陸	fu;cf do;mj la;fl da;ad lu;et
@@ -79576,7 +79576,7 @@ use_preset_vocabulary: false
 芭里雅莉芙庫里特	ba;cb li;aa ya;vy li;cl fu;cf ku;gi li;aa te;ns
 芮塔	rv;cn ta;td
 芮奇謝頓	rv;cn qi;dk xx;yu dp;yt
-芮妮蒙託亞	rv;cn ni;nn mg;cm to;yq ya;aa
+芮妮蒙托亞	rv;cn ni;nn mg;cm to;fq ya;aa
 芮姬	rv;cn ji;ni
 芮恩	rv;cn en;xy
 芮爾	rv;cn er;ay
@@ -80924,7 +80924,7 @@ use_preset_vocabulary: false
 莉艾爾雷馮德	li;cl ai;ci er;ay lz;yt fg;dm de;xx
 莉芙	li;cl fu;cf
 莉芙絲拉希爾馮巴多羅買	li;cl fu;cf si;ss la;fl xi;ib er;ay fg;dm ba;ag do;xx lo;sv ml;bs
-莉芙絲拉希爾馮巴託羅謬	li;cl fu;cf si;ss la;fl xi;ib er;ay fg;dm ba;ag to;yq lo;sv mq;yl
+莉芙絲拉希爾馮巴托羅謬	li;cl fu;cf si;ss la;fl xi;ib er;ay fg;dm ba;ag to;fq lo;sv mq;yl
 莉茉	li;cl mo;cm
 莉茲	li;cl zi;cy
 莉茲倍特	li;cl zi;cy bz;rk te;ns
@@ -81011,7 +81011,7 @@ use_preset_vocabulary: false
 莉薩	li;cl sa;ci
 莉蘿艾	li;cl lo;cl ai;ci
 莉西婭德諾瓦斯尤利	li;cl xi;aa ya;ny de;xx no;yr wa;ad si;jq yb;ad li;hd
-莉託託蘭帕朵	li;cl to;yq to;yq lj;cj pa;jb do;mj
+莉托托蘭帕朵	li;cl to;fq to;fq lj;cj pa;jb do;mj
 莉貝卡瓦倫丁	li;cl bz;ob ka;ub wa;ad lp;rl dy;aa
 莉賽洛德夏洛克	li;cl sl;bb lo;dg de;xx xw;wz lo;dg ke;eg
 莉賽爾	li;cl sl;bb er;ay
@@ -81297,7 +81297,7 @@ use_preset_vocabulary: false
 菈圖菈	la;cl tu;kh la;cl
 菈奧芬	la;cl ao;db ff;cf
 菈妮	la;cl ni;nn
-菈恩託露可	la;cl en;xy to;yq lu;yl ke;dk
+菈恩托露可	la;cl en;xy to;fq lu;yl ke;dk
 菈普賽兒	la;cl pu;ob sl;bb er;ej
 菈楠	la;cl nj;mn
 菈比莉斯塔	la;cl bi;bb li;cl si;jq ta;td
@@ -81449,7 +81449,7 @@ use_preset_vocabulary: false
 華懿高中	hw;ca yi;yx gk;wk vs;aa
 華懿高級中學	hw;ca yi;yx gk;wk ji;sj vs;aa xt;zb
 華戀	hw;ca lm;xs
-華戀型安託瓦內特	hw;ca lm;xs xy;tx an;bn to;yq wa;ad nz;kr te;ns
+華戀型安托瓦內特	hw;ca lm;xs xy;tx an;bn to;fq wa;ad nz;kr te;ns
 華戀型布蘭克韋恩	hw;ca lm;xs xy;tx bu;ju lj;cj ke;eg wz;aa en;xy
 華戀型洛特	hw;ca lm;xs xy;tx lo;dg te;ns
 華戀型盜賊亞瑟	hw;ca lm;xs xy;tx dk;mc zz;br ya;aa se;wb
@@ -81658,7 +81658,7 @@ use_preset_vocabulary: false
 菲蕾絲	fz;cf lz;cl si;ss
 菲薩麗絲	fz;cf sa;ci li;ll si;ss
 菲蘿梅爾哈頓	fz;cf lo;cl mz;mm er;ay ha;kh dp;yt
-菲託莉亞	fz;cf to;yq li;cl ya;aa
+菲托莉亞	fz;cf to;fq li;cl ya;aa
 菲諾	fz;cf no;yr
 菲謝爾	fz;cf xx;yu er;ay
 菲雅	fz;cf ya;vy
@@ -81684,7 +81684,7 @@ use_preset_vocabulary: false
 萊亞	ll;cl ya;aa
 萊亞斯佛肯	ll;cl ya;aa si;jq fu;rf kf;ov
 萊亞斯弗爾肯	ll;cl ya;aa si;jq fu;aa er;ay kf;ov
-萊伊巴登凱託斯	ll;cl yi;ry ba;ag dg;dd kl;jq to;yq si;jq
+萊伊巴登凱托斯	ll;cl yi;ry ba;ag dg;dd kl;jq to;fq si;jq
 萊依拉	ll;cl yi;ry la;fl
 萊克斯	ll;cl ke;eg si;jq
 萊利佛爾克	ll;cl li;hd fu;rf er;ay ke;eg
@@ -82278,7 +82278,7 @@ use_preset_vocabulary: false
 葛佳	ge;ch jw;rg
 葛倫科	ge;ch lp;rl ke;hd
 葛倫雷達斯	ge;ch lp;rl lz;yt da;zy si;jq
-葛傑夫史託羅諾夫	ge;ch jx;rj fu;ad ui;ki to;yq lo;sv no;yr fu;ad
+葛傑夫史托羅諾夫	ge;ch jx;rj fu;ad ui;ki to;fq lo;sv no;yr fu;ad
 葛優躺	ge;ch yb;rw th;uu
 葛力姆喬賈卡傑克	ge;ch li;gp mu;nm qc;ph jw;bx ka;ub jx;rj ke;eg
 葛叔	ge;ch uu;yx
@@ -82343,7 +82343,7 @@ use_preset_vocabulary: false
 葛雷	ge;ch lz;yt
 葛雷夫	ge;ch lz;yt fu;ad
 葛雷奧特曼	ge;ch lz;yt ao;db te;ns mj;oy
-葛雷密託繆	ge;ch lz;yt mi;ub to;yq mb;sl
+葛雷密托繆	ge;ch lz;yt mi;ub to;fq mb;sl
 葛雷瑞特	ge;ch lz;yt rv;we te;ns
 葛飾北齋	ge;ch ui;uj bz;ag vl;qx
 葡國	pu;cp go;kh
@@ -82438,7 +82438,7 @@ use_preset_vocabulary: false
 葵蒼空	kv;cg ch;cc ks;xg
 葵裕太	kv;cg yu;yg tl;dd
 葵托利	kv;cg to;fq li;hd
-葵託絲	kv;cg to;yq si;ss
+葵托絲	kv;cg to;fq si;ss
 葵關南	kv;cg gr;ma nj;ua
 葵雅妃	kv;cg ya;vy fz;nj
 葵雙葉	kv;cg ud;vy ye;cm
@@ -83099,7 +83099,7 @@ use_preset_vocabulary: false
 薇爾莉特伊芙加登	wz;cw er;ay li;cl te;ns yi;ry fu;cf jw;lk dg;dd
 薇爾莉特瓦倫丁	wz;cw er;ay li;cl te;ns wa;ad lp;rl dy;aa
 薇爾貝兒沃耶斯禮特	wz;cw er;ay bz;ob er;ej wo;dy ye;ee si;jq li;ud te;ns
-薇爾賽莉亞伊娃法蘭格爾託	wz;cw er;ay sl;bb li;cl ya;aa yi;ry wa;ng fa;dq lj;cj ge;mg er;ay to;yq
+薇爾賽莉亞伊娃法蘭格爾托	wz;cw er;ay sl;bb li;cl ya;aa yi;ry wa;ng fa;dq lj;cj ge;mg er;ay to;fq
 薇絲	wz;cw si;ss
 薇茵	wz;cw yn;cy
 薇茵妲	wz;cw yn;cy da;nd
@@ -83258,7 +83258,7 @@ use_preset_vocabulary: false
 薩拉森	sa;ci la;fl sf;ml
 薩拉絲巴蒂	sa;ci la;fl si;ss ba;ag di;cd
 薩拉蒂卡恩	sa;ci la;fl di;cd ka;ub en;xy
-薩拉託加	sa;ci la;fl to;yq jw;lk
+薩拉托加	sa;ci la;fl to;fq jw;lk
 薩拉辛納	sa;ci la;fl xn;lu na;sn
 薩拉邁恩	sa;ci la;fl ml;zw en;xy
 薩拉麗特拉奧利維拉宇多川	sa;ci la;fl li;ll te;ns la;fl ao;db li;hd wz;sv la;fl yu;by do;xx ir;pa
@@ -83885,7 +83885,7 @@ use_preset_vocabulary: false
 蘆鹿電	lu;cl lu;gb dm;yd
 蘇九兒	su;ch jq;py er;ej
 蘇了個妹	su;ch le;aa ge;rg mz;nw
-蘇亞託扎	su;ch ya;aa to;yq va;fg
+蘇亞托扎	su;ch ya;aa to;fq va;fg
 蘇伊	su;ch yi;ry
 蘇伊特克瑞森	su;ch yi;ry te;ns ke;eg rv;we sf;ml
 蘇伊特戴思	su;ch yi;ry te;ns dl;gg si;xt
@@ -84028,7 +84028,7 @@ use_preset_vocabulary: false
 蘇菲海特	su;ch fz;cf hl;dm te;ns
 蘇菲的鍊金工房	su;ch fz;cf de;bu lm;jj jn;ra gs;aa fh;hf
 蘇菲緹雅	su;ch fz;cf ti;su ya;vy
-蘇菲託萊特	su;ch fz;cf to;yq ll;cl te;ns
+蘇菲托萊特	su;ch fz;cf to;fq ll;cl te;ns
 蘇菲諾伊恩繆拉	su;ch fz;cf no;yr yi;ry en;xy mb;sl la;fl
 蘇菲雅威瑪	su;ch fz;cf ya;vy wz;gn ma;wm
 蘇萊曼	su;ch ll;cl mj;oy
@@ -84759,7 +84759,7 @@ use_preset_vocabulary: false
 蜜伊	mi;ib yi;ry
 蜜兒小親親	mi;ib er;ej xc;ad qn;jq qn;jq
 蜜卡艾露	mi;ib ka;ub ai;ci lu;yl
-蜜妮託娜泰德路迪亞	mi;ib ni;nn to;yq na;nn tl;uf de;xx lu;zg di;zy ya;aa
+蜜妮托娜泰德路迪亞	mi;ib ni;nn to;fq na;nn tl;uf de;xx lu;zg di;zy ya;aa
 蜜巢	mi;ib ik;ig
 蜜思米絲克拉斯	mi;ib si;xt mi;dd si;ss ke;eg la;fl si;jq
 蜜恩	mi;ib en;xy
@@ -85255,7 +85255,7 @@ use_preset_vocabulary: false
 行動小隊	xy;xi ds;lv xc;ad dv;eu
 行動系統	xy;xi ds;lv xi;ps ts;si
 行動與戰鬥	xy;xi ds;lv yu;ba vj;gd db;wa
-行商人託拓洛	hh;xi uh;wk rf;pd to;yq to;fu lo;dg
+行商人托拓洛	hh;xi uh;wk rf;pd to;fq to;fu lo;dg
 行善吧少女	xy;xi uj;kq ba;kb uk;xp nv;aa
 行囊與舊時光	xy;xi nh;ay yu;ba jq;cj ui;os gd;ea
 行家	hh;xi jw;bu
@@ -85642,7 +85642,7 @@ use_preset_vocabulary: false
 里凱萊	li;aa kl;jq ll;cl
 里卡多威爾金	li;aa ka;ub do;xx wz;gn er;ay jn;ra
 里卡多迪亞茲	li;aa ka;ub do;xx di;zy ya;aa zi;cy
-里卡託尼	li;aa ka;ub to;yq ni;ub
+里卡托尼	li;aa ka;ub to;fq ni;ub
 裏命	li;wy my;re
 里奇埃爾	li;aa qi;dk ai;tu er;ay
 里奇艾爾	li;aa qi;dk ai;ci er;ay
@@ -85696,7 +85696,7 @@ use_preset_vocabulary: false
 裏譜面	li;wy pu;yp mm;aa
 裏賬	li;wy vh;bi
 裏道大哥哥	li;wy dk;zu da;ad ge;kd ge;kd
-里阿爾託	li;aa aa;ek er;ay to;yq
+里阿爾托	li;aa aa;ek er;ay to;fq
 裏面比外面大	li;wy mm;aa bi;bb wl;xb mm;aa da;ad
 裏面的人	li;wy mm;aa de;bu rf;pd
 里香	li;aa xd;ho
@@ -86190,7 +86190,7 @@ use_preset_vocabulary: false
 西西里島登陸戰	xi;aa xi;aa li;aa dk;nu dg;dd lu;et vj;gd
 西西里的自由詩	xi;aa xi;aa li;aa de;bu zi;pa yb;aa ui;ys
 西見薰	xi;aa jm;oe xp;cx
-西託莉絲之蟲惑魔	xi;aa to;yq li;cl si;ss vi;dd is;ii ho;xh mo;gm
+西托莉絲之蟲惑魔	xi;aa to;fq li;cl si;ss vi;dd is;ii ho;xh mo;gm
 西諾克斯	xi;aa no;yr ke;eg si;jq
 西谷亮	xi;aa gu;bk ld;wj
 西谷修一	xi;aa gu;bk xq;rp yi;aa
@@ -86643,60 +86643,60 @@ use_preset_vocabulary: false
 托利亞	to;fq li;hd ya;aa
 托利亞賽因	to;fq li;hd ya;aa sl;bb yn;kd
 托利普	to;fq li;hd pu;ob
-託卡列夫	to;yq ka;ub lx;dd fu;ad
-託卡斯考特	to;yq ka;ub si;jq kk;lk te;ns
-託嘉塔	to;yq jw;uj ta;td
-託多	to;yq do;xx
+托卡列夫	to;fq ka;ub lx;dd fu;ad
+托卡斯考特	to;fq ka;ub si;jq kk;lk te;ns
+托嘉塔	to;fq jw;uj ta;td
+托多	to;fq do;xx
 託夢	to;yq mg;cx
-託奇	to;yq qi;dk
-託奇靈夢	to;yq qi;dk ly;wl mg;cx
-託姆堤	to;yq mu;nm di;tu
-託姆莉婭特	to;yq mu;nm li;cl ya;ny te;ns
-託娃	to;yq wa;ng
-託娃赫歇爾	to;yq wa;ng he;ii xx;qh er;ay
-託寶	to;yq bk;bb
-託尼	to;yq ni;ub
-託尼史密斯	to;yq ni;ub ui;ki mi;ub si;jq
-託尼奧斯丁	to;yq ni;ub ao;db si;jq dy;aa
-託尼歐托拉薩迪	to;yq ni;ub ou;qq to;fq la;fl sa;ci di;zy
-託尼索拉里	to;yq ni;ub so;sb la;fl li;aa
-託尼西普里亞尼	to;yq ni;ub xi;aa pu;ob li;aa ya;aa ni;ub
-託尼託尼喬巴	to;yq ni;ub to;yq ni;ub qc;ph ba;ag
-託席	to;yq xi;jc
-託德汗	to;yq de;xx hj;dg
-託恩託亞特託恩託	to;yq en;xy to;yq ya;aa te;ns to;yq en;xy to;yq
-託拜厄斯里佩爾	to;yq bl;uf ee;ie si;jq li;aa pz;rb er;ay
-託斯坦	to;yq si;jq tj;td
-託斯砧	to;yq si;jq vf;uv
-託普斯	to;yq pu;ob si;jq
-託比	to;yq bi;bb
-託比亞阿羅納克斯	to;yq bi;bb ya;aa aa;ek lo;sv na;sn ke;eg si;jq
-託比厄斯菲利克斯	to;yq bi;bb ee;ie si;jq fz;cf li;hd ke;eg si;jq
-託比昂	to;yq bi;bb ah;oe
-託比昂林德霍姆	to;yq bi;bb ah;oe ln;mm de;xx ho;yv mu;nm
-託比歐	to;yq bi;bb ou;qq
-託瓦爾拉林奧利弗	to;yq wa;ad er;ay la;fl ln;mm ao;db li;hd fu;aa
-託瓦萊特林奧利弗	to;yq wa;ad ll;cl te;ns ln;mm ao;db li;hd fu;aa
-託福娘	to;yq fu;uf nd;nl
-託納提烏	to;yq na;sn ti;fu wu;ph
-託莉	to;yq li;cl
-託莉雅康汀	to;yq li;cl ya;vy kh;gl ty;dd
-託萊茵薩南德	to;yq ll;cl yn;cy sa;ci nj;ua de;xx
-託蕾	to;yq lz;cl
-託蕾妮	to;yq lz;cl ni;nn
-託託神	to;yq to;yq uf;uu
-託託莉	to;yq to;yq li;cl
-託託莉的工作室	to;yq to;yq li;cl de;bu gs;aa zo;rv ui;bv
-託託莉的鍊金工房	to;yq to;yq li;cl de;bu lm;jj jn;ra gs;aa fh;hf
+托奇	to;fq qi;dk
+托奇靈夢	to;fq qi;dk ly;wl mg;cx
+托姆堤	to;fq mu;nm di;tu
+托姆莉婭特	to;fq mu;nm li;cl ya;ny te;ns
+托娃	to;fq wa;ng
+托娃赫歇爾	to;fq wa;ng he;ii xx;qh er;ay
+托寶	to;fq bk;bb
+托尼	to;fq ni;ub
+托尼史密斯	to;fq ni;ub ui;ki mi;ub si;jq
+托尼奧斯丁	to;fq ni;ub ao;db si;jq dy;aa
+托尼歐托拉薩迪	to;fq ni;ub ou;qq to;fq la;fl sa;ci di;zy
+托尼索拉里	to;fq ni;ub so;sb la;fl li;aa
+托尼西普里亞尼	to;fq ni;ub xi;aa pu;ob li;aa ya;aa ni;ub
+托尼托尼喬巴	to;fq ni;ub to;fq ni;ub qc;ph ba;ag
+托席	to;fq xi;jc
+托德汗	to;fq de;xx hj;dg
+托恩托亞特托恩托	to;fq en;xy to;fq ya;aa te;ns to;fq en;xy to;fq
+托拜厄斯里佩爾	to;fq bl;uf ee;ie si;jq li;aa pz;rb er;ay
+托斯坦	to;fq si;jq tj;td
+托斯砧	to;fq si;jq vf;uv
+托普斯	to;fq pu;ob si;jq
+托比	to;fq bi;bb
+托比亞阿羅納克斯	to;fq bi;bb ya;aa aa;ek lo;sv na;sn ke;eg si;jq
+托比厄斯菲利克斯	to;fq bi;bb ee;ie si;jq fz;cf li;hd ke;eg si;jq
+托比昂	to;fq bi;bb ah;oe
+托比昂林德霍姆	to;fq bi;bb ah;oe ln;mm de;xx ho;yv mu;nm
+托比歐	to;fq bi;bb ou;qq
+托瓦爾拉林奧利弗	to;fq wa;ad er;ay la;fl ln;mm ao;db li;hd fu;aa
+托瓦萊特林奧利弗	to;fq wa;ad ll;cl te;ns ln;mm ao;db li;hd fu;aa
+托福娘	to;fq fu;uf nd;nl
+托納提烏	to;fq na;sn ti;fu wu;ph
+托莉	to;fq li;cl
+托莉雅康汀	to;fq li;cl ya;vy kh;gl ty;dd
+托萊茵薩南德	to;fq ll;cl yn;cy sa;ci nj;ua de;xx
+托蕾	to;fq lz;cl
+托蕾妮	to;fq lz;cl ni;nn
+托托神	to;fq to;fq uf;uu
+托托莉	to;fq to;fq li;cl
+托托莉的工作室	to;fq to;fq li;cl de;bu gs;aa zo;rv ui;bv
+托托莉的鍊金工房	to;fq to;fq li;cl de;bu lm;jj jn;ra gs;aa fh;hf
 托雷哈特涅特	to;fq lz;yt ha;kh te;ns nx;dn te;ns
 托雷基亞	to;fq lz;yt ji;tq ya;aa
 托雷戴爾	to;fq lz;yt dl;gg er;ay
-託魯克爾	to;yq lu;yo ke;eg er;ay
-託魯姬斯	to;yq lu;yo ji;ni si;jq
-託魯姬斯三世	to;yq lu;yo ji;ni si;jq sj;aa ui;ca
-託魯姬斯二世	to;yq lu;yo ji;ni si;jq er;aa ui;ca
-託魯斯姬	to;yq lu;yo si;jq ji;ni
-託麗	to;yq li;ll
+托魯克爾	to;fq lu;yo ke;eg er;ay
+托魯姬斯	to;fq lu;yo ji;ni si;jq
+托魯姬斯三世	to;fq lu;yo ji;ni si;jq sj;aa ui;ca
+托魯姬斯二世	to;fq lu;yo ji;ni si;jq er;aa ui;ca
+托魯斯姬	to;fq lu;yo si;jq ji;ni
+托麗	to;fq li;ll
 記仇	ji;yj ib;rj
 記住這句話	ji;yj vu;rv ve;zy ju;gk hw;yu
 記得關好門	ji;yj de;xc gr;ma hk;nz mf;aa
@@ -87935,7 +87935,7 @@ use_preset_vocabulary: false
 豐臣秀吉	fg;df if;aa xq;hn ji;ku
 豐裕之角	fg;df yu;yg vi;dd jc;dy
 豐見亞都梨	fg;df jm;oe ya;aa du;ev li;ml
-豐見柯託莉	fg;df jm;oe ke;mk to;yq li;cl
+豐見柯托莉	fg;df jm;oe ke;mk to;fq li;cl
 豐見琴里	fg;df jm;oe qn;wj li;aa
 豐足惠名	fg;df zu;kv hv;xh my;xk
 豐饒之民	fg;df rk;uy vi;dd mn;ag
@@ -88301,7 +88301,7 @@ use_preset_vocabulary: false
 貝拉	bz;ob la;fl
 貝拉艾麗婕本比拉謝爾	bz;ob la;fl ai;ci li;ll jx;nj bf;aa bi;bb la;fl xx;yu er;ay
 貝斯	bz;ob si;jq
-貝斯波通託內	bz;ob si;jq bo;dp ts;zy to;yq nz;kr
+貝斯波通托內	bz;ob si;jq bo;dp ts;zy to;fq nz;kr
 貝斯特	bz;ob si;jq te;ns
 貝斯迪亞	bz;ob si;jq di;zy ya;aa
 貝木尼舟	bz;ob mu;ad ni;ub vb;pd
@@ -88342,7 +88342,7 @@ use_preset_vocabulary: false
 貝爾菲戈爾	bz;ob er;ay fz;cf ge;ad er;ay
 貝爾蒙德班德拉斯	bz;ob er;ay mg;cm de;xx bj;dw de;xx la;fl si;jq
 貝爾薇斯	bz;ob er;ay wz;cw si;jq
-貝爾託瓦茨貝齊	bz;ob er;ay to;yq wa;ad ci;cc bz;ob qi;we
+貝爾托瓦茨貝齊	bz;ob er;ay to;fq wa;ad ci;cc bz;ob qi;we
 貝爾迪亞	bz;ob er;ay di;zy ya;aa
 貝爾麥坎	bz;ob er;ay ml;lx kj;tq
 貝特莉亞	bz;ob te;ns li;cl ya;aa
@@ -88377,7 +88377,7 @@ use_preset_vocabulary: false
 貝蕾亞	bz;ob lz;cl ya;aa
 貝蕾妮絲的珍珠	bz;ob lz;cl ni;nn si;ss de;bu vf;wp vu;wv
 貝西	bz;ob xi;aa
-貝託麗薩	bz;ob to;yq li;ll sa;ci
+貝托麗薩	bz;ob to;fq li;ll sa;ci
 貝諾	bz;ob no;yr
 貝諾馬尼亞	bz;ob no;yr ma;ah ni;ub ya;aa
 貝諾馬尼亞公爵	bz;ob no;yr ma;ah ni;ub ya;aa gs;sb jt;vc
@@ -88539,7 +88539,7 @@ use_preset_vocabulary: false
 費南德迪阿斯	fz;bf nj;ua de;xx di;zy aa;ek si;jq
 費南雪餅乾	fz;bf nj;ua xt;yx by;ub gj;uq
 費可魯	fz;bf ke;dk lu;yo
-費吉託最黑暗的三天	fz;bf ji;ku to;yq zv;oq hz;ha an;oy de;bu sj;aa tm;ad
+費吉托最黑暗的三天	fz;bf ji;ku to;fq zv;oq hz;ha an;oy de;bu sj;aa tm;ad
 費城飛蓬	fz;bf ig;ti fz;ff pg;cf
 費奧多爾陀思妥耶夫斯基	fz;bf ao;db do;xx er;ay to;et si;xt to;vn ye;ee fu;ad si;jq ji;tq
 費奧娜	fz;bf ao;db na;nn
@@ -89082,8 +89082,8 @@ use_preset_vocabulary: false
 赫倫汀	he;ii lp;rl ty;dd
 赫克林	he;ii ke;eg ln;mm
 赫克特	he;ii ke;eg te;ns
-赫克託	he;ii ke;eg to;yq
-赫克託耳	he;ii ke;eg to;yq er;aa
+赫克托	he;ii ke;eg to;fq
+赫克托耳	he;ii ke;eg to;fq er;aa
 赫利俄斯	he;ii li;hd ee;rw si;jq
 赫加特	he;ii jw;lk te;ns
 赫卡忒	he;ii ka;ub te;xy
@@ -89844,7 +89844,7 @@ use_preset_vocabulary: false
 路伊絲	lu;zg yi;ry si;ss
 路伊阿爾尼普	lu;zg yi;ry aa;ek er;ay ni;ub pu;ob
 路克斯阿卡迪亞	lu;zg ke;eg si;jq aa;ek ka;ub di;zy ya;aa
-路克諾託斯格雷拉特	lu;zg ke;eg no;yr to;yq si;jq ge;mg lz;yt la;fl te;ns
+路克諾托斯格雷拉特	lu;zg ke;eg no;yr to;fq si;jq ge;mg lz;yt la;fl te;ns
 路加	lu;zg jw;lk
 路卡利歐	lu;zg qw;ub li;hd ou;qq
 路卡的夏天	lu;zg qw;ub de;bu xw;wz tm;ad
@@ -90724,7 +90724,7 @@ use_preset_vocabulary: false
 迪蘭	di;zy lj;cj
 迪蘭雷翁	di;zy lj;cj lz;yt wg;yg
 迪里安	di;zy li;aa an;bn
-迪託哈特利特	di;zy to;yq ha;kh te;ns li;hd te;ns
+迪托哈特利特	di;zy to;fq ha;kh te;ns li;hd te;ns
 迪諾	di;zy no;yr
 迪諾加百羅涅	di;zy no;yr jw;lk bl;ab lo;sv nx;dn
 迪諾布魯斯特	di;zy no;yr bu;ju lu;yo si;jq te;ns
@@ -90883,7 +90883,7 @@ use_preset_vocabulary: false
 迷航	mi;zm hh;vk
 迷茫管家和懦弱的我	mi;zm mh;cw gr;vg jw;bu he;hk no;xx ro;gd de;bu wo;pd
 迷茫管家與懦弱的我	mi;zm mh;cw gr;vg jw;bu yu;ba no;xx ro;gd de;bu wo;pd
-迷託邦	mi;zm to;yq bh;ef
+迷托邦	mi;zm to;fq bh;ef
 迷走深空	mi;zm zb;tv uf;dm ks;xg
 迷走花火	mi;zm zb;tv hw;ch ho;dd
 迷跡波	mi;zm ji;zy bo;dp
@@ -96254,8 +96254,8 @@ use_preset_vocabulary: false
 阿撒塞勒	aa;ek sa;fs sl;tb le;lg
 阿撒瀉勒	aa;ek sa;fs xx;dx le;lg
 阿撒茲勒	aa;ek sa;fs zi;cy le;lg
-阿撒託斯	aa;ek sa;fs to;yq si;jq
-阿撒託絲	aa;ek sa;fs to;yq si;ss
+阿撒托斯	aa;ek sa;fs to;fq si;jq
+阿撒托絲	aa;ek sa;fs to;fq si;ss
 阿散井戀次	aa;ek sj;wo jy;aa lm;xs ci;dq
 阿斯伯格綜合徵	aa;ek si;jq bo;rb ge;mg zs;sz he;rk vg;xw
 阿斯克勒庇俄斯	aa;ek si;jq ke;eg le;lg bi;gb ee;rw si;jq
@@ -96480,18 +96480,18 @@ use_preset_vocabulary: false
 阿爾薩斯	aa;ek er;ay sa;ci si;jq
 阿爾蘭蒂斯	aa;ek er;ay lj;cj di;cd si;jq
 阿爾托利亞潘德拉貢	aa;ek er;ay to;fq li;hd ya;aa pj;df de;xx la;fl gs;bg
-阿爾託的冒險	aa;ek er;ay to;yq de;bu mk;oo xm;eq
-阿爾託的奧德賽	aa;ek er;ay to;yq de;bu ao;db de;xx sl;bb
-阿爾託莉雅	aa;ek er;ay to;yq li;cl ya;vy
-阿爾託莉雅卡斯特	aa;ek er;ay to;yq li;cl ya;vy ka;ub si;jq te;ns
-阿爾託莉雅潘多拉貢	aa;ek er;ay to;yq li;cl ya;vy pj;df do;xx la;fl gs;bg
-阿爾託莉雅潘德拉貢	aa;ek er;ay to;yq li;cl ya;vy pj;df de;xx la;fl gs;bg
-阿爾託莉雅阿瓦隆	aa;ek er;ay to;yq li;cl ya;vy aa;ek wa;ad ls;eu
+阿爾托的冒險	aa;ek er;ay to;fq de;bu mk;oo xm;eq
+阿爾托的奧德賽	aa;ek er;ay to;fq de;bu ao;db de;xx sl;bb
+阿爾托莉雅	aa;ek er;ay to;fq li;cl ya;vy
+阿爾托莉雅卡斯特	aa;ek er;ay to;fq li;cl ya;vy ka;ub si;jq te;ns
+阿爾托莉雅潘多拉貢	aa;ek er;ay to;fq li;cl ya;vy pj;df do;xx la;fl gs;bg
+阿爾托莉雅潘德拉貢	aa;ek er;ay to;fq li;cl ya;vy pj;df de;xx la;fl gs;bg
+阿爾托莉雅阿瓦隆	aa;ek er;ay to;fq li;cl ya;vy aa;ek wa;ad ls;eu
 阿爾諾多里安	aa;ek er;ay no;yr do;xx li;aa an;bn
 阿爾貝	aa;ek er;ay bz;ob
 阿爾貝利希	aa;ek er;ay bz;ob li;hd xi;ib
 阿爾貝特佛雷薩	aa;ek er;ay bz;ob te;ns fu;rf lz;yt sa;ci
-阿爾貝託	aa;ek er;ay bz;ob to;yq
+阿爾貝托	aa;ek er;ay bz;ob to;fq
 阿爾貝諾曼德	aa;ek er;ay bz;ob no;yr mj;oy de;xx
 阿爾迪巴蘭	aa;ek er;ay di;zy ba;ag lj;cj
 阿爾迪納奧萊恩	aa;ek er;ay di;zy na;sn ao;db ll;cl en;xy
@@ -96521,7 +96521,7 @@ use_preset_vocabulary: false
 阿瑞斯	aa;ek rv;we si;jq
 阿瑞斯之城	aa;ek rv;we si;jq vi;dd ig;ti
 阿瑞斯截擊機	aa;ek rv;we si;jq jx;gv ji;fu ji;mj
-阿瑞託莎	aa;ek rv;we to;yq ua;cu
+阿瑞托莎	aa;ek rv;we to;fq ua;cu
 阿瑟	aa;ek se;wb
 阿瑟姆明日野	aa;ek se;wb mu;nm my;oo ri;aa ye;ly
 阿瑪宗	aa;ek ma;wm zs;bu
@@ -96564,7 +96564,7 @@ use_preset_vocabulary: false
 阿米莉亞	aa;ek mi;dd li;cl ya;aa
 阿米莉亞艾爾文	aa;ek mi;dd li;cl ya;aa ai;ci er;ay wf;wi
 阿米莉亞華生	aa;ek mi;dd li;cl ya;aa hw;ca ug;na
-阿米託斯阿米鐵姬	aa;ek mi;dd to;yq si;jq aa;ek mi;dd tx;jg ji;ni
+阿米托斯阿米鐵姬	aa;ek mi;dd to;fq si;jq aa;ek mi;dd tx;jg ji;ni
 阿米驢	aa;ek mi;dd lv;ml
 阿粟	aa;ek su;mx
 阿紋	aa;ek wf;sw
@@ -96658,7 +96658,7 @@ use_preset_vocabulary: false
 阿萊克斯塔薩	aa;ek ll;cl ke;eg si;jq ta;td sa;ci
 阿萊克絲塔薩	aa;ek ll;cl ke;eg si;ss ta;td sa;ci
 阿萊克西亞	aa;ek ll;cl ke;eg xi;aa ya;aa
-阿萊克託卡羅	aa;ek ll;cl ke;eg to;yq ka;ub lo;sv
+阿萊克托卡羅	aa;ek ll;cl ke;eg to;fq ka;ub lo;sv
 阿萊斯特	aa;ek ll;cl si;jq te;ns
 阿萊桑	aa;ek ll;cl sh;mr
 阿萬音由季	aa;ek wj;cy yn;lo yb;aa ji;hz
@@ -96709,8 +96709,8 @@ use_preset_vocabulary: false
 阿托利斯	aa;ek to;fq li;hd si;jq
 阿托利斯王	aa;ek to;fq li;hd si;jq wh;aa
 阿托利格斯	aa;ek to;fq li;hd ge;mg si;jq
-阿託瑪利亞的祈禱	aa;ek to;yq ma;wm li;hd ya;aa de;bu qi;uj dk;uu
-阿託菲拉託菲雷白克	aa;ek to;yq fz;cf la;fl to;yq fz;cf lz;yt bl;pa ke;eg
+阿托瑪利亞的祈禱	aa;ek to;fq ma;wm li;hd ya;aa de;bu qi;uj dk;uu
+阿托菲拉托菲雷白克	aa;ek to;fq fz;cf la;fl to;fq fz;cf lz;yt bl;pa ke;eg
 阿詩婭	aa;ek ui;ys ya;ny
 阿詩玲	aa;ek ui;ys ly;wl
 阿夸	aa;ek kw;dk
@@ -96806,7 +96806,7 @@ use_preset_vocabulary: false
 阿露絲亞爾瑪爾	aa;ek lu;yl si;ss ya;aa er;ay ma;wm er;ay
 阿露絲阿爾瑪	aa;ek lu;yl si;ss aa;ek er;ay ma;wm
 阿露艾露瑪	aa;ek lu;yl ai;ci lu;yl ma;wm
-阿露託麗妮	aa;ek lu;yl to;yq li;ll ni;nn
+阿露托麗妮	aa;ek lu;yl to;fq li;ll ni;nn
 阿露露	aa;ek lu;yl lu;yl
 阿露露之花	aa;ek lu;yl lu;yl vi;dd hw;ch
 阿靜	aa;ek jy;qv
@@ -97560,7 +97560,7 @@ use_preset_vocabulary: false
 雅緋	ya;vy fz;sf
 雅羅	ya;vy lo;sv
 雅莉安羅德	ya;vy li;cl an;bn lo;sv de;xx
-雅辛託斯克里歐	ya;vy xn;lu to;yq si;jq ke;eg li;aa ou;qq
+雅辛托斯克里歐	ya;vy xn;lu to;fq si;jq ke;eg li;aa ou;qq
 雅達利大崩潰	ya;vy da;zy li;hd da;ad bg;up kv;dg
 雅達利震盪	ya;vy da;zy li;hd vf;yi dh;mt
 雅雅	ya;vy ya;vy
@@ -98375,7 +98375,7 @@ use_preset_vocabulary: false
 雪音克莉絲	xt;yx yn;lo ke;eg li;cl si;ss
 雪風	xt;yx fg;ji
 雪風姬	xt;yx fg;ji ji;ni
-雪風帕尼託尼	xt;yx fg;ji pa;jb ni;ub to;yq ni;ub
+雪風帕尼托尼	xt;yx fg;ji pa;jb ni;ub to;fq ni;ub
 雪風軍團	xt;yx fg;ji jp;bi tr;kv
 雪鬼獸	xt;yx gv;pd ub;qu
 雪魔	xt;yx mo;gm
@@ -99112,7 +99112,7 @@ use_preset_vocabulary: false
 震驚	vf;yi jy;mj
 震驚體	vf;yi jy;mj ti;gd
 霍亨索倫城堡	ho;yv hg;wl so;sb lp;rl ig;ti bk;tb
-霍伊特託伊特	ho;yv yi;ry te;ns to;yq yi;ry te;ns
+霍伊特托伊特	ho;yv yi;ry te;ns to;fq yi;ry te;ns
 霍倫特島的魔法使	ho;yv lp;rl te;ns dk;nu de;bu mo;gm fa;dq ui;rl
 霍元甲	ho;yv yr;aw jw;aa
 霍克伍德	ho;yv ke;eg wu;rw de;xx
@@ -100932,7 +100932,7 @@ use_preset_vocabulary: false
 風沙下的遺物	fg;ji ua;du xw;ab de;bu yi;zg wu;nw
 風沙國	fg;ji ua;du go;kh
 風波不斷的煙火大會	fg;ji bo;dp bu;ad dr;ja de;bu yj;ht ho;dd da;ad hv;ro
-風流託尼之歌	fg;ji lq;di to;yq ni;ub vi;dd ge;qg
+風流托尼之歌	fg;ji lq;di to;fq ni;ub vi;dd ge;qg
 風浦可符香	fg;ji pu;df ke;dk fu;vf xd;ho
 風消逝於碧野	fg;ji xc;dx ui;zv yu;fd bi;ub ye;ly
 風漂龍	fg;ji pc;dp ls;lg
@@ -101790,7 +101790,7 @@ use_preset_vocabulary: false
 馬嘶	ma;ah si;ks
 馬國戡亂史	ma;ah go;kh kj;gu lr;gy ui;ki
 馬基亞維利	ma;ah ji;tq ya;aa wz;sv li;hd
-馬基託巴尤	ma;ah ji;tq to;yq ba;ag yb;ad
+馬基托巴尤	ma;ah ji;tq to;fq ba;ag yb;ad
 馬場善治	ma;ah ih;ty uj;kq vi;dt
 馬場夏美	ma;ah ih;ty xw;wz mz;dy
 馬場彰炎	ma;ah ih;ty vh;pv yj;hh
@@ -103997,7 +103997,7 @@ use_preset_vocabulary: false
 鮑斯	bk;yb si;jq
 鮑爾	bk;yb er;ay
 鮑里斯	bk;yb li;aa si;jq
-鮑里斯託德布林格	bk;yb li;aa si;jq to;yq de;xx bu;ju ln;mm ge;mg
+鮑里斯托德布林格	bk;yb li;aa si;jq to;fq de;xx bu;ju ln;mm ge;mg
 鮑飛	bk;yb fz;ff
 鮫吉	jc;yj ji;ku
 鮫姝	jc;yj uu;nv
@@ -104088,7 +104088,7 @@ use_preset_vocabulary: false
 鱗莖保齡球	ln;yl jy;cg bk;rd ly;il qq;wq
 鱗蟲	ln;yl is;ii
 鱗衣	ln;yl yi;dd
-鱗託菊	ln;yl to;yq ju;cj
+鱗托菊	ln;yl to;fq ju;cj
 鱗龍怪異蟲	ln;yl ls;lg gy;xu yi;tg is;ii
 鱷梨	ee;ye li;ml
 鱷河雷斧	ee;ye he;dk lz;yt fu;jf
@@ -106830,7 +106830,7 @@ use_preset_vocabulary: false
 呼聲	hu;kh ug;eq
 怪物轉生	gy;xu wu;nw vr;iv ug;na
 戀人以上喜歡未滿	lm;xs rf;pd yi;rd uh;aa xi;uk hr;qv wz;ex mj;dr
-託加	to;yq jw;lk
+托加	to;fq jw;lk
 獸人阿努	ub;qu rf;pd aa;ek nu;ln
 赫爾雅閣	he;ii er;ay ya;vy ge;mg
 英國戀物語艾瑪	yy;cy go;kh lm;xs wu;nw yu;yw ai;ci ma;wm
@@ -107154,7 +107154,7 @@ use_preset_vocabulary: false
 拼接之翼	pn;fb jx;fq vi;dd yi;yg
 熱灣漂移	re;hv wj;dg pc;dp yi;hd
 克洛達爾	ke;eg lo;dg da;zy er;ay
-傑森蘇桑託	jx;rj sf;ml su;ch sh;mr to;yq
+傑森蘇桑托	jx;rj sf;ml su;ch sh;mr to;fq
 蒼魔幻世錄	ch;cc mo;gm hr;yg ui;ca lu;jl
 矛碎盾蟹	mk;sp sv;uz dp;po xx;ij
 雙胞胎陽奈妃莉	ud;vy bk;ob tl;ot yh;ey nl;du fz;nj li;cl
@@ -107294,7 +107294,7 @@ use_preset_vocabulary: false
 新艾利都治安局	xn;jq ai;ci li;hd du;ev vi;dt an;bn ju;uk
 貓屋敷雪	mk;vm wu;uv fu;wf xt;yx
 謫星	ve;yd xy;ou
-拉塔託斯克	la;fl ta;td to;yq si;jq ke;eg
+拉塔托斯克	la;fl ta;td to;fq si;jq ke;eg
 珍玩	vf;wp wj;wy
 濃濃的戀愛	ns;dn ns;dn de;bu lm;xs ai;xw
 粒子的派對	li;ml zi;aa de;bu pl;dp dv;ct
@@ -107681,7 +107681,7 @@ use_preset_vocabulary: false
 戀華大亂	lm;xs hw;ca da;ad lr;gy
 戀苦	lm;xs ku;cg
 也許並非不在乎	ye;gg xu;yw by;qy fz;aa bu;ad zl;ut hu;pa
-塞納託斯	sl;tb na;sn to;yq si;jq
+塞納托斯	sl;tb na;sn to;fq si;jq
 星嘯	xy;ou xc;ks
 魔法工藝	mo;gm fa;dq gs;aa yi;cy
 布英該植說	bu;ju yy;cy gl;yh vi;mv uo;yd
@@ -108902,7 +108902,7 @@ use_preset_vocabulary: false
 君王艾露諾	jp;ky wh;aa ai;ci lu;yl no;yr
 娜仁圖亞	na;nn rf;re tu;kh ya;aa
 上野貴美子	uh;aa ye;ly gv;bg mz;dy zi;aa
-傑佩託	jx;rj pz;rb to;yq
+傑佩托	jx;rj pz;rb to;fq
 拉蒂絲拉瓦	la;fl di;cd si;ss la;fl wa;ad
 不如信我是秦始皇	bu;ad ru;nk xn;ry wo;pd ui;op qn;hf ui;nt hd;bw
 王爾德韋斯特	wh;aa er;ay de;xx wz;aa si;jq te;ns
@@ -109003,7 +109003,7 @@ use_preset_vocabulary: false
 總是你和我真好	zs;sc ui;op ni;re he;hk wo;pd vf;uj hk;nz
 曾田正人	cg;ob tm;aa vg;av rf;pd
 底特律變人	di;gd te;ns lv;xy bm;ws rf;pd
-紫門託帕	zi;sc mf;aa to;yq pa;jb
+紫門托帕	zi;sc mf;aa to;fq pa;jb
 締文特夫人	di;sd wf;wi te;ns fu;ad rf;pd
 低彩度記事	di;rd cl;pc du;gy ji;yj ui;aa
 搖滾巨星	yk;ff gp;dg ju;kk xy;ou
@@ -111080,7 +111080,7 @@ use_preset_vocabulary: false
 雷電獸	lz;yt dm;yd ub;qu
 章樫公寓	vh;lz jm;mj gs;sb yu;by
 造名梗	zk;zg my;xk gg;mg
-瑪露西爾多納託	ma;wm lu;yl xi;aa er;ay do;xx na;sn to;yq
+瑪露西爾多納托	ma;wm lu;yl xi;aa er;ay do;xx na;sn to;fq
 類魂遊戲	lz;yl hp;gy yb;zy xi;gd
 星崎希望	xy;ou qi;uq xi;ib wh;wo
 恐啡肽狂龍領域	ks;xg fz;kf tl;ot kd;qw ls;lg ly;yl yu;th
@@ -112657,7 +112657,7 @@ use_preset_vocabulary: false
 琴初	qn;wj iu;yd
 阿瑪莉莉絲	aa;ek ma;wm li;cl li;cl si;ss
 中禪寺老師妖怪講義錄	vs;aa ij;ud si;ct lk;lb ui;vb yk;ny gy;xu jd;yg yi;yw lu;jl
-邪蝕塔那託斯	xx;ey ui;ui ta;td na;el to;yq si;jq
+邪蝕塔那托斯	xx;ey ui;ui ta;td na;el to;fq si;jq
 雙鉤海盜團	ud;vy gb;jj hl;dm dk;mc tr;kv
 毒娘娘	du;fm nd;nl nd;nl
 小野莓栗	xc;ad ye;ly mz;cm li;mx
@@ -113072,7 +113072,7 @@ use_preset_vocabulary: false
 危局強襲戰	wz;de ju;uk qd;gi xi;yl vj;gd
 天堂般的你	tm;ad th;tk bj;vu de;bu ni;re
 搖滾不死	yk;ff gp;dg bu;ad si;db
-符拉迪沃斯託克	fu;vf la;fl di;zy wo;dy si;jq to;yq ke;eg
+符拉迪沃斯托克	fu;vf la;fl di;zy wo;dy si;jq to;fq ke;eg
 王冢真唯	wh;aa vs;bd vf;uj wz;kv
 梗曲投稿祭	gg;mg qu;aa tb;fu gk;hg ji;uy
 殷頡佛燈子	yn;uu jx;yj fu;rf dg;hd zi;aa
@@ -113681,7 +113681,7 @@ use_preset_vocabulary: false
 米爾琪艾伊茨	mi;dd er;ay qi;wq ai;ci yi;ry ci;cc
 上城渚	uh;aa ig;ti vu;dv
 肖特基一號	xc;xo te;ns ji;tq yi;aa hk;hh
-維內佳託比歐	wz;sv nz;kr jw;rg to;yq bi;bb ou;qq
+維內佳托比歐	wz;sv nz;kr jw;rg to;fq bi;bb ou;qq
 野貓不跳舞	ye;ly mk;vm bu;ad tc;zv wu;rf
 冷冽	lg;dl lx;dl
 未來的浮世英壽	wz;ex ll;ad de;bu fu;df ui;ca yy;cy ub;uc
@@ -113877,7 +113877,7 @@ use_preset_vocabulary: false
 蓮井麻由美	lm;cl jy;aa ma;gl yb;aa mz;dy
 心友犬神	xn;dd yb;yu qr;dd uf;uu
 雷丘巴斯	lz;yt qq;pa ba;ag si;jq
-萊卡恩託西爾弗	ll;cl ka;ub en;xy to;yq xi;aa er;ay fu;aa
+萊卡恩托西爾弗	ll;cl ka;ub en;xy to;fq xi;aa er;ay fu;aa
 吳斌斌	wu;kd bn;ww bn;ww
 如月真綾的誘惑	ru;nk yt;pa vf;uj ly;sl de;bu yb;yx ho;xh
 伊烏塞特	yi;ry wu;ph sl;tb te;ns
@@ -115037,7 +115037,7 @@ use_preset_vocabulary: false
 玉人歌	yu;wd rf;pd ge;qg
 小山保德	xc;ad uj;aa bk;rd de;xx
 衣老	yi;dd lk;lb
-克莉絲汀娜貝爾託姆	ke;eg li;cl si;ss ty;dd na;nn bz;ob er;ay to;yq mu;nm
+克莉絲汀娜貝爾托姆	ke;eg li;cl si;ss ty;dd na;nn bz;ob er;ay to;fq mu;nm
 彼列	bi;xp lx;dd
 夏目安安	xw;wz mu;aa an;bn an;bn
 志乃山金成	vi;xu nl;pg uj;aa jn;ra ig;gg
@@ -115090,7 +115090,7 @@ use_preset_vocabulary: false
 塞西莉雅	sl;tb xi;aa li;cl ya;vy
 圓形三角家族	yr;ky xy;pk sj;aa jc;dy jw;bu zu;fu
 亞爾麗塔	ya;aa er;ay li;ll ta;td
-雷奇伽帕維羅馬託魯	lz;yt qi;dk ga;rj pa;jb wz;sv lo;sv ma;ah to;yq lu;yo
+雷奇伽帕維羅馬托魯	lz;yt qi;dk ga;rj pa;jb wz;sv lo;sv ma;ah to;fq lu;yo
 塵夢吟	if;tl mg;cx yn;kj
 神絆的導師	uf;uu bj;sb de;bu dk;cd ui;vb
 火機	ho;dd ji;mj
@@ -115473,7 +115473,7 @@ use_preset_vocabulary: false
 幻想意義	hr;yg xd;xx yi;xy yi;yw
 大同星	da;ad ts;kk xy;ou
 大冒險	da;ad mk;oo xm;eq
-弗爾伏朗託	fu;aa er;ay fu;rq lh;ol to;yq
+弗爾伏朗托	fu;aa er;ay fu;rq lh;ol to;fq
 人造透明和天界線	rf;pd zk;zg tb;zx my;oo he;hk tm;ad jx;tj xm;sq
 暫時休戰	zj;ov ui;os xq;rm vj;gd
 靜寂的念力女巫	jy;qv ji;bu de;bu nm;xj li;gp nv;aa wu;gc
@@ -115776,7 +115776,7 @@ use_preset_vocabulary: false
 樫本理子	jm;mj bf;aa li;wl zi;aa
 洪興分部	hs;dg xy;ba ff;bd bu;ek
 阿那克薩戈拉斯	aa;ek na;el ke;eg sa;ci ge;ad la;fl si;jq
-託麗諾艾爾	to;yq li;ll no;yr ai;ci er;ay
+托麗諾艾爾	to;fq li;ll no;yr ai;ci er;ay
 吟唱存在	yn;kj ih;ki cp;uz zl;ut
 根地黑門	gf;mg di;ty hz;ha mf;aa
 妖怪學校的新人教師	yk;ny gy;xu xt;zb xc;mj de;bu xn;jq rf;pd jc;wx ui;vb
@@ -116060,7 +116060,7 @@ use_preset_vocabulary: false
 樺太	hw;mh tl;dd
 皇族	hd;bw zu;fu
 姬之島	ji;ni vi;dd dk;nu
-夏空託卡塔	xw;wz ks;xg to;yq ka;ub ta;td
+夏空托卡塔	xw;wz ks;xg to;fq ka;ub ta;td
 雪宮時音	xt;yx gs;bl ui;os yn;lo
 去抵達	qu;ts di;fd da;zy
 啾刺	jq;kq ci;dc
@@ -116708,7 +116708,7 @@ use_preset_vocabulary: false
 馬隆	ma;ah ls;eu
 蝶毒	dx;im du;fm
 安蓓薩	an;bn bz;cb sa;ci
-芙蘿菈貝爾託姆	fu;cf lo;cl la;cl bz;ob er;ay to;yq mu;nm
+芙蘿菈貝爾托姆	fu;cf lo;cl la;cl bz;ob er;ay to;fq mu;nm
 前田廣美	qm;qd tm;aa gd;gh mz;dy
 燒雞娘	uk;hy ji;vx nd;nl
 大愛	da;ad ai;xw
@@ -116789,7 +116789,7 @@ use_preset_vocabulary: false
 返老還童的前妻在我班上	fj;zf lk;lb hr;zh ts;ll de;bu qm;qd qi;na zl;ut wo;pd bj;dw uh;aa
 綾奈優妮可	ly;sl nl;du yb;rw ni;nn ke;dk
 黑羽強襲龍	hz;ha yu;xx qd;gi xi;yl ls;lg
-瑪納加爾姆維託尼爾森	ma;wm na;sn jw;lk er;ay mu;nm wz;sv to;yq ni;ub er;ay sf;ml
+瑪納加爾姆維托尼爾森	ma;wm na;sn jw;lk er;ay mu;nm wz;sv to;fq ni;ub er;ay sf;ml
 昭島優花	vk;ov dk;nu yb;rw hw;ch
 玖蝶	jq;wj dx;im
 緣神	yr;st uf;uu
@@ -116886,7 +116886,7 @@ use_preset_vocabulary: false
 北堂臨風	bz;ag th;tk ln;ik fg;ji
 經典組	jy;sg dm;ba zu;sq
 尋找看不見的你的方法	xp;ck vk;fg kj;ou bu;ad jm;oe de;bu ni;re de;bu fh;dg fa;dq
-傑森託德	jx;rj sf;ml to;yq de;xx
+傑森托德	jx;rj sf;ml to;fq de;xx
 裝備組	vd;yv bz;ry zu;sq
 劉衿劉佩	lq;dj jn;yj lq;dj pz;rb
 露娜柴爾德	lu;yl na;nn il;mc er;ay de;xx
@@ -117476,7 +117476,7 @@ use_preset_vocabulary: false
 兇鳥狂死香	xs;ex nc;ph kd;qw si;db xd;ho
 獨自熱鬧	du;qu zi;pa re;hv nk;du
 豌豆藤蔓	wj;dw db;aa tg;ct wj;cm
-俄八託洛斯	ee;rw ba;pd to;yq lo;dg si;jq
+俄八托洛斯	ee;rw ba;pd to;fq lo;dg si;jq
 深山醫生	uf;dm uj;aa yi;yu ug;na
 從入門到精通	cs;xv ru;pd mf;aa dk;dv jy;mq ts;zy
 真斷鋼劍	vf;uj dr;ja gh;jg jm;dq
@@ -117724,7 +117724,7 @@ use_preset_vocabulary: false
 從零開始的逆襲	cs;xv ly;yl kl;mk ui;nt de;bu ni;zn xi;yl
 太陽暖洋洋的草	tl;dd yh;ey nr;oy yh;dy yh;dy de;bu ck;cz
 礒部花凜	il;uy bu;ek hw;ch ln;db
-普魯託	pu;ob lu;yo to;yq
+普魯托	pu;ob lu;yo to;fq
 蘇州市	su;ch vb;id ui;wj
 一縷	yi;aa lv;sl
 薇薇與魔法之島	wz;cw wz;cw yu;ba mo;gm fa;dq vi;dd dk;nu
@@ -117824,8 +117824,8 @@ use_preset_vocabulary: false
 擒龍虎	qn;fq ls;lg hu;hj
 迪斯帕忒耳	di;zy si;jq pa;jb te;xy er;aa
 朧隱夜鳥	ls;ol yn;ej ye;wd nc;ph
-託洛洛	to;yq lo;dg lo;dg
-威尼卡託比歐	wz;gn ni;ub ka;ub to;yq bi;bb ou;qq
+托洛洛	to;fq lo;dg lo;dg
+威尼卡托比歐	wz;gn ni;ub ka;ub to;fq bi;bb ou;qq
 奧菲以諾	ao;db fz;cf yi;rd no;yr
 達爾文事變	da;zy er;ay wf;wi ui;aa bm;ws
 特德汗	te;ns de;xx hj;dg
@@ -117993,7 +117993,7 @@ use_preset_vocabulary: false
 超能力女孩	ik;zv ng;sb li;gp nv;aa hl;zh
 稻妻幕府	dk;hj qi;na mu;jm fu;gf
 羅思賢	lo;sv si;xt xm;by
-巴託洛梅奧科萊奧尼	ba;ag to;yq lo;dg mz;mm ao;db ke;hd ll;cl ao;db ni;ub
+巴托洛梅奧科萊奧尼	ba;ag to;fq lo;dg mz;mm ao;db ke;hd ll;cl ao;db ni;ub
 去戀愛吧	qu;ts lm;xs ai;xw ba;kb
 你給予的奇蹟	ni;re ji;sh yu;sa de;bu qi;dk ji;zz
 徘戶駭	pl;xf hu;pk hl;mh
@@ -120132,7 +120132,7 @@ use_preset_vocabulary: false
 男大姐	nj;tl da;ad jx;nq
 名爲繭的女孩	my;xk wz;vh jm;ci de;bu nv;aa hl;zh
 花月夜	hw;ch yt;pa ye;wd
-巴託羅梅烏斯	ba;ag to;yq lo;sv mz;mm wu;ph si;jq
+巴托羅梅烏斯	ba;ag to;fq lo;sv mz;mm wu;ph si;jq
 彆扭英雄	bx;gb nq;fi yy;cy xs;vh
 故事大湯鍋	gu;wg ui;aa da;ad th;dy go;jg
 風花百合	fg;ji hw;ch bl;ab he;rk
@@ -120188,7 +120188,7 @@ use_preset_vocabulary: false
 元一	yr;aw yi;aa
 七囚人	qi;ag qq;kr rf;pd
 老謝斯特寧	lk;lb xx;yu si;jq te;ns ny;bd
-維託	wz;sv to;yq
+維托	wz;sv to;fq
 空皇	ks;xg hd;bw
 賽博女鬼	sl;bb bo;uc nv;aa gv;pd
 蘇格蘭警長	su;ch ge;mg lj;cj jy;yj vh;ad
@@ -120232,7 +120232,7 @@ use_preset_vocabulary: false
 赤城博昭	ii;tb ig;ti bo;uc vk;ov
 尼奧比	ni;ub ao;db bi;bb
 無限未來	wu;rh xm;eg wz;ex ll;ad
-普拉託妮克	pu;ob la;fl to;yq ni;nn ke;eg
+普拉托妮克	pu;ob la;fl to;fq ni;nn ke;eg
 約亞希姆	yt;su ya;aa xi;ib mu;nm
 圓果望見	yr;ky go;tm wh;wo jm;oe
 手掌英雄	ub;pa vh;uk yy;cy xs;vh
@@ -120873,7 +120873,7 @@ use_preset_vocabulary: false
 怪異之皮	gy;xu yi;tg vi;dd pi;ad
 禁言	jn;ul yj;wk
 青溟劍	qy;of my;dm jm;dq
-伊吉克普洛託	yi;ry ji;ku ke;eg pu;ob lo;dg to;yq
+伊吉克普洛托	yi;ry ji;ku ke;eg pu;ob lo;dg to;fq
 通往夢想的一片碎片	ts;zy wh;xv mg;cx xd;xx de;bu yi;aa pm;pa sv;uz pm;pa
 炎不破	yj;hh bu;ad po;up
 努昂諾塔	nu;ln ah;oe no;yr ta;td
@@ -121049,7 +121049,7 @@ use_preset_vocabulary: false
 鳴潮先行公約	my;kn ik;di xm;ne xy;xi gs;sb yt;su
 卡皮巴拉	ka;ub pi;ad ba;ag la;fl
 貝烈尼凱	bz;ob lx;hl ni;ub kl;jq
-阿列謝託波洛	aa;ek lx;dd xx;yu to;yq bo;dp lo;dg
+阿列謝托波洛	aa;ek lx;dd xx;yu to;fq bo;dp lo;dg
 平行線的美學	py;aa xy;xi xm;sq de;bu mz;dy xt;zb
 卡佩菈愛梅拉妲露格尼卡	ka;ub pz;rb la;cl ai;xw mz;mm la;fl da;nd lu;yl ge;mg ni;ub ka;ub
 釘宮理人	dy;jd gs;bl li;wl rf;pd
@@ -121702,7 +121702,7 @@ use_preset_vocabulary: false
 最初的天使	zv;oq iu;yd de;bu tm;ad ui;rl
 終端	vs;sd dr;le
 射殺戀人之日	ue;cu ua;uu lm;xs rf;pd vi;dd ri;aa
-潘恩託姆	pj;df en;xy to;yq mu;nm
+潘恩托姆	pj;df en;xy to;fq mu;nm
 跳嚇	tc;zv xw;kh
 伊瓦爾拉格納森	yi;ry wa;ad er;ay la;fl ge;mg na;sn sf;ml
 電子終極龍	dm;yd zi;aa vs;sd ji;mj ls;lg
@@ -121767,7 +121767,7 @@ use_preset_vocabulary: false
 泡沫年代的奢華盛宴	pk;db mo;dm nm;ra dl;ry de;bu ue;dv hw;ca ug;mi yj;bn
 逃離憂鬱吧	tk;zv li;vl yb;xw yu;mp ba;kb
 咖喱棒	ga;kj li;kl bh;mf
-麥託什	ml;lx to;yq uf;ru
+麥托什	ml;lx to;fq uf;ru
 塞繆爾加利根	sl;tb mb;sl er;ay jw;lk li;hd gf;mg
 多塊魔像	do;xx ky;tg mo;gm xd;rx
 暖女王	nr;oy nv;aa wh;aa
@@ -122261,7 +122261,7 @@ use_preset_vocabulary: false
 以進化魔劍和遊戲知識傲視羣倫	yi;rd jn;zv hw;rb mo;gm jm;dq he;hk yb;zy xi;gd vi;ku ui;yg ao;ra ui;ju qp;yj lp;rl
 香緹雅	xd;ho ti;su ya;vy
 春夏冬中	ip;of xw;wz ds;wd vs;aa
-卡託莉的解謎檔案	ka;ub to;yq li;cl de;bu jx;jn mi;ym dh;md an;ma
+卡托莉的解謎檔案	ka;ub to;fq li;cl de;bu jx;jn mi;ym dh;md an;ma
 伴你圓夢	bj;rb ni;re yr;ky mg;cx
 生活黑客的糜爛生活	ug;na ho;du hz;ha ke;bg de;bu mi;mm lj;hj ug;na ho;du
 巴比倫沒有海	ba;ag bi;bb lp;rl mz;du yb;ou hl;dm
@@ -122337,7 +122337,7 @@ use_preset_vocabulary: false
 早潮	zk;ou ik;di
 弗雷斯貝爾古的少女	fu;aa lz;yt si;jq bz;ob er;ay gu;uk de;bu uk;xp nv;aa
 的世界自由過活	de;bu ui;ca jx;tj zi;pa yb;aa go;zg ho;du
-基沃託斯晄輪大祭	ji;tq wo;dy to;yq si;jq hd;og lp;il da;ad ji;uy
+基沃托斯晄輪大祭	ji;tq wo;dy to;fq si;jq hd;og lp;il da;ad ji;uy
 転結	vr;iy jx;sj
 在與你相伴的地方	zl;ut yu;ba ni;re xd;mo bj;rb de;bu di;ty fh;dg
 龍姬混	ls;lg ji;ni hp;dk
@@ -122481,7 +122481,7 @@ use_preset_vocabulary: false
 真戀	vf;uj lm;xs
 喜歡你哦	xi;uk hr;qv ni;re oo;kw
 彩色戀愛	cl;pc se;db lm;xs ai;xw
-阿爾貝託佩恩	aa;ek er;ay bz;ob to;yq pz;rb en;xy
+阿爾貝托佩恩	aa;ek er;ay bz;ob to;fq pz;rb en;xy
 精靈姬艾爾多麗澤的故事	jy;mq ly;wl ji;ni ai;ci er;ay do;xx li;ll ze;dx de;bu gu;wg ui;aa
 掌中開拓村的異世界建國記	vh;uk vs;aa kl;mk to;fu cp;mc de;bu yi;tg ui;ca jx;tj jm;zy go;kh ji;yj
 日子	ri;aa zi;aa
@@ -122732,7 +122732,7 @@ use_preset_vocabulary: false
 澤田亞希	ze;dx tm;aa ya;aa xi;ib
 下睫毛明顯	xw;ab jx;oj mk;pg my;oo xm;ys
 汪大砰	wh;dw da;ad pg;up
-李託	li;mz to;yq
+李托	li;mz to;fq
 好想聽你說月色真美	hk;nz xd;xx ty;ex ni;re uo;yd yt;pa se;db vf;uj mz;dy
 弗列基亞斯	fu;aa lx;dd ji;tq ya;aa si;jq
 黑木美幸	hz;ha mu;ad mz;dy xy;tu
@@ -122891,7 +122891,7 @@ use_preset_vocabulary: false
 內藤舞亞	nz;kr tg;ct wu;rf ya;aa
 西格莉卡	xi;aa ge;mg li;cl ka;ub
 黑塔人類紀行	hz;ha ta;td rf;pd lz;yl ji;sj xy;xi
-埃那託斯	ai;tu na;el to;yq si;jq
+埃那托斯	ai;tu na;el to;fq si;jq
 薇薇娜	wz;cw wz;cw na;nn
 綾紬蘆花	ly;sl ib;sy lu;cl hw;ch
 孫芝雅	sp;zx vi;cv ya;vy
@@ -123180,7 +123180,7 @@ use_preset_vocabulary: false
 崇音	is;uz yn;lo
 洛英冰姬	lo;dg yy;cy by;du ji;ni
 希德卡蓋諾	xi;ib de;xx ka;ub gl;ch no;yr
-託夏	to;yq xw;wz
+托夏	to;fq xw;wz
 清音希特	qy;dq yn;lo xi;ib te;ns
 有病病並有病	yb;ou by;bb by;bb by;qy yb;ou by;bb
 陽木胡桃	yh;ey mu;ad hu;og tk;mv
@@ -123230,7 +123230,7 @@ use_preset_vocabulary: false
 思多法克萊讓	si;xt do;xx fa;dq ke;eg ll;cl rh;yx
 小義	xc;ad yi;yw
 好實祈	hk;nz ui;bg qi;uj
-希波呂託斯	xi;ib bo;dp lv;kk to;yq si;jq
+希波呂托斯	xi;ib bo;dp lv;kk to;fq si;jq
 天月麻雀	tm;ad yt;pa ma;gl qt;vx
 氪石	ke;qk ui;kp
 迷世之子	mi;zm ui;ca vi;dd zi;aa
@@ -123423,7 +123423,7 @@ use_preset_vocabulary: false
 栗花花	li;mx hw;ch hw;ch
 伊述	yi;ry uu;zu
 只是轉生無法填補心中的空缺	vi;kb ui;op vr;iv ug;na wu;rh fa;dq tm;tv bu;yf xn;dd vs;aa de;bu ks;xg qt;fd
-卡託娜	ka;ub to;yq na;nn
+卡托娜	ka;ub to;fq na;nn
 呱呱	gu;kg gu;kg
 妙奇變身少女	mc;nu qi;dk bm;ws uf;pp uk;xp nv;aa
 灼熱支配艾娃	vo;hu re;hv vi;uy pz;yj ai;ci wa;ng
@@ -124102,7 +124102,7 @@ use_preset_vocabulary: false
 喜歡喜歡喜歡只是好喜歡	xi;uk hr;qv xi;uk hr;qv xi;uk hr;qv vi;kb ui;op hk;nz xi;uk hr;qv
 十字架冰彈	ui;aa zi;bz jw;mj by;du dj;gd
 卡威治	ka;ub wz;gn vi;dt
-凱爾希思衡託	kl;jq er;ay xi;ib si;xt hg;xd to;yq
+凱爾希思衡托	kl;jq er;ay xi;ib si;xt hg;xd to;fq
 妙齡吸血鬼	mc;nu ly;il xi;kj xt;pa gv;pd
 愚人節之雨	yu;xy rf;pd jx;vj vi;dd yu;ad
 殘火之鳶	cj;dj ho;dd vi;dd yr;ny
@@ -125453,7 +125453,7 @@ use_preset_vocabulary: false
 鈴木彩	ly;jl mu;ad cl;pc
 煦光	xu;hx gd;ea
 龍騎士的寵兒	ls;lg qi;mq ui;aa de;bu is;bl er;ej
-佩爾佩託亞	pz;rb er;ay pz;rb to;yq ya;aa
+佩爾佩托亞	pz;rb er;ay pz;rb to;fq ya;aa
 傷口與繃帶	uh;ry kb;aa yu;ba bg;sb dl;jb
 皇甫規	hd;bw fu;ad gv;fj
 黃金旋律黑膠唱片	hd;cb jn;ra xr;fp lv;xy hz;ha jc;ol ih;ki pm;pa
@@ -125478,7 +125478,7 @@ use_preset_vocabulary: false
 滑稽暗黑兔	hw;dg ji;hv an;oy hz;ha tu;dd
 三角圓舞曲	sj;aa jc;dy yr;ky wu;rf qu;aa
 馬爾庫特	ma;ah er;ay ku;gi te;ns
-託莉阿羅哈歐艾	to;yq li;cl aa;ek lo;sv ha;kh ou;qq ai;ci
+托莉阿羅哈歐艾	to;fq li;cl aa;ek lo;sv ha;kh ou;qq ai;ci
 莫斯阿甲	mo;cd si;jq aa;ek jw;aa
 總覺得帶點科幻風的小遊戲	zs;sc jt;jb de;xc dl;jb dm;hv ke;hd hr;yg fg;ji de;bu xc;ad yb;zy xi;gd
 岡崎依瑠花	gh;ku qi;uq yi;ry lq;wl hw;ch
@@ -125623,7 +125623,7 @@ use_preset_vocabulary: false
 聖獸神	ug;wk ub;qu uf;uu
 草木青時	ck;cz mu;ad qy;of ui;os
 雜賀陽葵	za;vm he;bj yh;ey kv;cg
-硫酸怪人託凱爾	lq;ui sr;yj gy;xu rf;pd to;yq kl;jq er;ay
+硫酸怪人托凱爾	lq;ui sr;yj gy;xu rf;pd to;fq kl;jq er;ay
 終音無章	vs;sd yn;lo wu;rh vh;lz
 工藤文音	gs;aa tg;ct wf;wi yn;lo
 睡覺卡比	uv;oi jc;jb ka;ub bi;bb
@@ -127850,7 +127850,7 @@ use_preset_vocabulary: false
 蘇溪東吳	su;ch xi;dx ds;ad wu;kd
 饕餮記	tk;uh tx;ut ji;yj
 梁淵	ld;md yr;da
-歐克託帕莉妮婭露塔可可	ou;qq ke;eg to;yq pa;jb li;cl ni;nn ya;ny lu;yl ta;td ke;dk ke;dk
+歐克托帕莉妮婭露塔可可	ou;qq ke;eg to;fq pa;jb li;cl ni;nn ya;ny lu;yl ta;td ke;dk ke;dk
 卡爾漢普頓	ka;ub er;ay hj;dh pu;ob dp;yt
 瀧野智	ls;dl ye;ly vi;ov
 司諾	si;gk no;yr
