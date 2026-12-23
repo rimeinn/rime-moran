@@ -2,7 +2,7 @@
 -- Synopsis: 適用於魔然方案默認模式的按鍵處理器
 -- Author: ksqsf
 -- License: MIT license
--- Version: 0.6.1
+-- Version: 0.6.2
 
 -- 主要功能：
 -- 1. 選擇第二個首選項，但可用於跳過 emoji 濾鏡產生的候選
@@ -12,6 +12,7 @@
 -- 4. Ctrl-S 在兩個字集間快速切換
 
 -- ChangeLog:
+--  0.6.2: 快速重複上屏不再依賴 auto_select
 --  0.6.1: 優化 Ctrl-S 在無 reset 時的行爲
 --  0.6.0: 增加 Ctrl-S
 --  0.5.1: 優化快捷鍵 consume 邏輯
@@ -294,8 +295,41 @@ local function variant_toggle_processor(key_event, env)
     return kAccepted
 end
 
+-- 快速重複上屏：輸入 quick_repeat/input 指定的按鍵序列後，直接上屏最近一次提交的內容。
+-- 不依賴 speller.auto_select，避免 `;` 產生符號候選時選單不唯一而無法自動上屏。
+local function quick_repeat_processor(key_event, env)
+    local input = env.quick_repeat_input
+    if key_event.keycode ~= input:byte(-1)
+        or key_event:ctrl() or key_event:alt() or key_event:shift() or key_event:super()
+    then
+        return kNoop
+    end
+    local context = env.engine.context
+    if context.input ~= input:sub(1, -2) then
+        return kNoop
+    end
+    local history = context.commit_history
+    if history == nil then
+        return kNoop
+    end
+    local text
+    for _, record in history:iter() do
+        if record.type ~= "thru" then
+            text = record.text
+            break
+        end
+    end
+    if not text or text == "" then
+        return kNoop
+    end
+    env.engine:commit_text(text)
+    context:clear()
+    return kAccepted
+end
+
 return {
     init = function(env)
+        local cfg = env.engine.schema.config
         env.processors = {
             semicolon_processor,
             force_segmentation_processor,
@@ -303,7 +337,12 @@ return {
             variant_toggle_processor,
         }
 
-        local cfg = env.engine.schema.config
+        local repeat_input = cfg:get_string("quick_repeat/input")
+        if repeat_input and repeat_input ~= "" then
+            env.quick_repeat_input = repeat_input
+            table.insert(env.processors, 1, quick_repeat_processor)
+        end
+
         if cfg:get_bool("moran/shorthands") then
             table.insert(env.processors, shorthand_processor)
         end
