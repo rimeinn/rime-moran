@@ -6,7 +6,7 @@
 
 ---
 name: moran_english
-version: "20261026"
+version: "20261224"
 sort: original
 use_preset_vocabulary: false
 ...
@@ -49325,7 +49325,6 @@ ClashX	ClashX
 ClashX Pro	ClashXPro
 Claude	Claude
 Claude Code	ClaudeCode
-Claude+	Claude
 Claudel	Claudel
 Clausewitz	Clausewitz
 Clausius	Clausius
