@@ -2,7 +2,7 @@
 -- Synopsis: 适用于魔然方案默认模式的按键处理器
 -- Author: ksqsf
 -- License: MIT license
--- Version: 0.6.1
+-- Version: 0.6.2
 
 -- 主要功能：
 -- 1. 选择第二个首选项，但可用于跳过 emoji 滤镜产生的候选
@@ -12,6 +12,7 @@
 -- 4. Ctrl-S 在两个字集间快速切换
 
 -- ChangeLog:
+--  0.6.2: 新增 quick_repeat/lua_commit，按需启用 Lua 快速重复上屏
 --  0.6.1: 优化 Ctrl-S 在无 reset 时的行为
 --  0.6.0: 增加 Ctrl-S
 --  0.5.1: 优化快捷键 consume 逻辑
@@ -294,16 +295,38 @@ local function variant_toggle_processor(key_event, env)
     return kAccepted
 end
 
+local function make_quick_repeat_processor(cfg)
+    if not cfg:get_bool("quick_repeat/lua_commit") then return nil end
+    local input = cfg:get_string("quick_repeat/input")
+    if not input or input == "" or (cfg:get_int("quick_repeat/size") or 1) ~= 1 then return nil end
+
+    local prefix, code = input:sub(1, -2), input:byte(-1)
+    return function(key, env)
+        if key.keycode ~= code or key.modifier ~= 0 then return kNoop end
+        local ctx = env.engine.context
+        if ctx.input ~= prefix or ctx.caret_pos ~= #prefix then return kNoop end
+        for _, record in ctx.commit_history:iter() do
+            if record.type ~= "thru" and record.text ~= "" then
+                env.engine:commit_text(record.text)
+                ctx:clear()
+                return kAccepted
+            end
+        end
+        return kNoop
+    end
+end
+
 return {
     init = function(env)
+        local cfg = env.engine.schema.config
         env.processors = {
             semicolon_processor,
             force_segmentation_processor,
             steal_auxcode_processor,
             variant_toggle_processor,
+            make_quick_repeat_processor(cfg),
         }
 
-        local cfg = env.engine.schema.config
         if cfg:get_bool("moran/shorthands") then
             table.insert(env.processors, shorthand_processor)
         end

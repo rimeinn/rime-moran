@@ -1,7 +1,7 @@
 schema:
   schema_id: moran
   name: 魔然
-  version: "20261018"
+  version: "20261229"
   author:
     - 自然碼發明人：周志農
     - 方案製作：ksqsf
@@ -198,6 +198,7 @@ japanese_o:
 quick_repeat:  # 快速重複上屏
   input: ";d"
   size: 1
+  lua_commit: false  # 元書鄰鍵糾錯產生額外候選時，可開啓此項直接上屏（僅限 size: 1）
   initial_quality: 0
 
 chaifen:
