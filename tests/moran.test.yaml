@@ -442,22 +442,37 @@ deploy:
       - send: 'pk{Shift+V}'
         assert: eq(commit, '跑著跑著')
 
+  quick_repeat_default:
+    patch:
+      speller/auto_select: false
+    tests:
+      - send: 'nihk ;d'
+        assert: eq(commit, '你好') and eq(cand[1].text, '你好')
+
+  quick_repeat_lua_commit:
+    patch:
+      speller/auto_select: false
+      quick_repeat/lua_commit: true
+    tests:
+      - send: 'nihk ;d'
+        assert: eq(commit, '你好你好')
+      - send: 'nihk ;{Home}d'
+        assert: eq(commit, '你好')
+
+  quick_repeat_custom:
+    patch:
+      speller/auto_select: false
+      quick_repeat/lua_commit: true
+      quick_repeat/input: ';f'
+    tests:
+      - send: 'nihk ;f'
+        assert: eq(commit, '你好你好')
+
   disable_sentence_candidates_upto_1:
     patch:
       moran/disable_sentence_candidates_upto: 1
     tests:
       - send: 'a'
         assert: eq(#cand, 1)
-
-  quick_repeat:
-    tests:
-      - send: 'nihk ;d'
-        assert: eq(commit, '你好你好')
-  quick_repeat_custom_input:
-    patch:
-      quick_repeat/input: ';f'
-    tests:
-      - send: 'nihk ;f'
-        assert: eq(commit, '你好你好')
 
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rimeinn/mira/refs/heads/master/spec/mira.schema.json

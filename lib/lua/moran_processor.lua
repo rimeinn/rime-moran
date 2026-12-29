@@ -12,7 +12,7 @@
 -- 4. Ctrl-S 在兩個字集間快速切換
 
 -- ChangeLog:
---  0.6.2: 快速重複上屏不再依賴 auto_select
+--  0.6.2: 新增 quick_repeat/lua_commit，按需啓用 Lua 快速重複上屏
 --  0.6.1: 優化 Ctrl-S 在無 reset 時的行爲
 --  0.6.0: 增加 Ctrl-S
 --  0.5.1: 優化快捷鍵 consume 邏輯
@@ -295,36 +295,25 @@ local function variant_toggle_processor(key_event, env)
     return kAccepted
 end
 
--- 快速重複上屏：輸入 quick_repeat/input 指定的按鍵序列後，直接上屏最近一次提交的內容。
--- 不依賴 speller.auto_select，避免 `;` 產生符號候選時選單不唯一而無法自動上屏。
-local function quick_repeat_processor(key_event, env)
-    local input = env.quick_repeat_input
-    if key_event.keycode ~= input:byte(-1)
-        or key_event:ctrl() or key_event:alt() or key_event:shift() or key_event:super()
-    then
-        return kNoop
-    end
-    local context = env.engine.context
-    if context.input ~= input:sub(1, -2) then
-        return kNoop
-    end
-    local history = context.commit_history
-    if history == nil then
-        return kNoop
-    end
-    local text
-    for _, record in history:iter() do
-        if record.type ~= "thru" then
-            text = record.text
-            break
+local function make_quick_repeat_processor(cfg)
+    if not cfg:get_bool("quick_repeat/lua_commit") then return nil end
+    local input = cfg:get_string("quick_repeat/input")
+    if not input or input == "" or (cfg:get_int("quick_repeat/size") or 1) ~= 1 then return nil end
+
+    local prefix, code = input:sub(1, -2), input:byte(-1)
+    return function(key, env)
+        if key.keycode ~= code or key.modifier ~= 0 then return kNoop end
+        local ctx = env.engine.context
+        if ctx.input ~= prefix or ctx.caret_pos ~= #prefix then return kNoop end
+        for _, record in ctx.commit_history:iter() do
+            if record.type ~= "thru" and record.text ~= "" then
+                env.engine:commit_text(record.text)
+                ctx:clear()
+                return kAccepted
+            end
         end
-    end
-    if not text or text == "" then
         return kNoop
     end
-    env.engine:commit_text(text)
-    context:clear()
-    return kAccepted
 end
 
 return {
@@ -335,13 +324,8 @@ return {
             force_segmentation_processor,
             steal_auxcode_processor,
             variant_toggle_processor,
+            make_quick_repeat_processor(cfg),
         }
-
-        local repeat_input = cfg:get_string("quick_repeat/input")
-        if repeat_input and repeat_input ~= "" then
-            env.quick_repeat_input = repeat_input
-            table.insert(env.processors, 1, quick_repeat_processor)
-        end
 
         if cfg:get_bool("moran/shorthands") then
             table.insert(env.processors, shorthand_processor)
