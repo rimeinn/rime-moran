@@ -38,6 +38,8 @@ speller:
       - derive/^(.)(.);(\w)(\w)$/\1\2`\4/
       - derive/^(.)(.);(\w)(\w)$/``\3\4/
       - derive/^(.)(.);(\w)(\w)$/``\3/
+      - derive/^(.)(.);(\w)(\w)$/```\4/
+      - derive/^(.)(.);(\w)(\w)$/``\3`/
   algebra:
     __patch:
       - moran:/algebra/user_force_top?

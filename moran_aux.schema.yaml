@@ -1,7 +1,7 @@
 schema:
   schema_id: moran_aux
   name: 輔篩·魔然
-  version: "20261016"
+  version: "20261230"
   author:
     - 自然碼發明人：周志農
     - 方案製作：ksqsf
@@ -271,7 +271,7 @@ recognizer:
     uppercase: "[A-Z][-_+.'A-Za-z]*$"
     punct: '^/([0-9]0?|[A-Za-z]+)$'
     # 反查
-    reverse_universal: "(^(`[a-z`]+))|(^([a-z]{2}(`[a-z`]?|[a-z`]`))|^([a-z]{4}`))"
+    reverse_universal: "(^``[a-z][a-z`]?)|(^```[a-z])|(^([a-z]{2}(`[a-z`]?|[a-z`]`))|^([a-z]{4}`))"
     reverse_tick: "(^`$)|(^`[a-zA-Z]+$)"
     reverse_tiger: "^ohm[a-z]+$"
     reverse_stroke: "^obh[a-z]*$"

@@ -1,7 +1,7 @@
 schema:
   schema_id: moran_sentence
   name: 整句·魔然
-  version: "20261015"
+  version: "20261230"
   author:
     - 自然碼發明人：周志農
     - 方案製作：ksqsf
@@ -278,7 +278,7 @@ recognizer:
     shijian: "^N[0-9]+"
     uppercase: "[A-Z][-_+.'A-Za-z]*$"
     punct: '^/([0-9]0?|[A-Za-z]+)$'
-    reverse_universal: "(^(`[a-z`]+))|(^([a-z]{2}(`[a-z`]?|[a-z`]`))|^([a-z]{4}`))"
+    reverse_universal: "(^``[a-z][a-z`]?)|(^```[a-z])|(^([a-z]{2}(`[a-z`]?|[a-z`]`))|^([a-z]{4}`))"
     reverse_tick: "(^`$)|(^`[a-zA-Z]+$)"
     reverse_tiger: "^ohm[a-z]+$"
     reverse_stroke: "^obh[A-Za-z]*$"
