@@ -6,7 +6,7 @@
 
 ---
 name: moran.chars
-version: "20261229"
+version: "20261230"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -126199,7 +126199,6 @@ use_preset_vocabulary: false
 𳇏	bk;jb	0
 𳇏	pk;jb	0
 𳇐	ji;jg	0
-𳇑	aa;jj	0
 𳇑	ji;jj	0
 𳇒	qr;jq	0
 𳇓	ao;jk	0
