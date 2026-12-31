@@ -130,14 +130,11 @@ function Module.get_quickcode_hint(env, cand, gcand)
     return codes_hint
 end
 
-function Module.func(translation, env)
-    if not env.enable_aux_hint and not env.enable_quick_code_hint then
-        for cand in translation:iter() do
-            yield(cand)
-        end
-        return
-    end
+function Module.tags_match(_, env)
+    return env.enable_aux_hint or env.enable_quick_code_hint or false
+end
 
+function Module.func(translation, env)
     local major_sep = " ¦ "
     local minor_sep = env.quick_code_hint_indicator
     if #minor_sep == 0 then
