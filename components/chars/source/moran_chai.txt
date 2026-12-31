@@ -8,7 +8,7 @@
 #
 # Primary Author: ksqsf
 # Contributors: 吕奉先, SunShine, 吥捨洳楓, 三山剑客, Kuroame, 吾因孰
-# Last-Modified-Date: 2026-11-24
+# Last-Modified-Date: 2026-12-31
 
 ⺁	px	{⺁}	
 ⺄	yi	{乙}	
@@ -14937,7 +14937,7 @@
 朆	wc	勿曾	
 朆	cw	曾勿	
 朇	hb	會卑	
-月	pa	丿丨	
+月	pa	丿一	
 月	oy	{月}	
 月	yt	{月}	
 有	ou	月十	
