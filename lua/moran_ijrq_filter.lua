@@ -49,14 +49,11 @@ function Module.fini(env)
     env.last_first_cand = nil
 end
 
-function Module.func(t_input, env)
-    if not env.enabled or moran.is_reverse_lookup(env) then
-        for cand in t_input:iter() do
-            yield(cand)
-        end
-        return
-    end
+function Module.tags_match(seg, env)
+    return env.enabled and not moran.segment_is_reverse_lookup(seg) or false
+end
 
+function Module.func(t_input, env)
     local context = env.engine.context
     local input = context.input
     local input_len = utf8.len(input)

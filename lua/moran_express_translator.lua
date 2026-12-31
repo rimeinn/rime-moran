@@ -89,13 +89,6 @@ local kChar = 1
 local kWord = 2
 
 function top.init(env)
-    -- Rime 組件
-    env.fixed = Component.Translator(env.engine, "", "table_translator@fixed")
-    env.smart = Component.Translator(env.engine, "", "script_translator@smart")
-    env.rfixed = moran.Thunk(function()
-            return ReverseLookup(env.engine.schema.config:get_string("fixed/dictionary") or "moran_fixed")
-    end)
-
     -- 簡快碼相關配置項
     env.quick_code_indicator = env.engine.schema.config:get_string("moran/quick_code_indicator") or "⚡️"
     env.quick_code_in_sentence_making = moran.get_config_bool(env, "moran/quick_code_in_sentence_making", true)
@@ -137,6 +130,21 @@ function top.init(env)
 
     -- disable_sentence_candidates_upto
     env.disable_sentence_candidates_upto = env.engine.schema.config:get_int("moran/disable_sentence_candidates_upto") or 0
+
+    -- Rime 組件
+    env.fixed = Component.Translator(env.engine, "", "table_translator@fixed")
+    if Component.ScriptTranslator then
+        env.smart = Component.ScriptTranslator(env.engine, "", "script_translator@smart")
+        env.smart.spelling_hints = env.enable_word_filter and 3 or 0
+        env.bypass_smart_transform = not env.enable_word_filter
+    else
+        -- 兼容舊版 librime-lua
+        env.smart = Component.Translator(env.engine, "", "script_translator@smart")
+        env.bypass_smart_transform = false
+    end
+    env.rfixed = moran.Thunk(function()
+            return ReverseLookup(env.engine.schema.config:get_string("fixed/dictionary") or "moran_fixed")
+    end)
 
     -- output 狀態
     env.output_i = 0
@@ -419,6 +427,9 @@ end
 -- | Query the smart translator for input, and transform the comment
 -- | for candidates whose length is 2 or 3 characters long.
 function top.raw_query_smart(env, input, seg, with_comment)
+    if env.bypass_smart_transform then
+        return moran.query_translation(env.smart, input, seg, nil)
+    end
     local transform = function(cand)
         local cand_len = utf8.len(cand.text)
         if cand_len == 2 or cand_len == 3 then
