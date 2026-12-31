@@ -1,10 +1,12 @@
 -- Moran Translator (for Express Editor)
 -- Copyright (c) 2023, 2024, 2025, 2026 ksqsf
 --
--- Ver: 0.12.3
+-- Ver: 0.12.4
 --
 -- This file is part of Project Moran
 -- Licensed under GPLv3
+--
+-- 0.12.4: 修復前導分隔符未被剝離的問題。
 --
 -- 0.12.3: 增加 `f 標記表示「重排但無提示符」，以解決此前
 -- quick_code_indicator_skip_chars = true 時單字不被重排的問題。
@@ -139,6 +141,11 @@ function top.init(env)
     -- output 狀態
     env.output_i = 0
     env.output_injected_secondary = {}
+    env.output_seg = nil
+
+    -- 其他配置
+    local delim = (env.engine.schema.config:get_string("speller/delimiters") or " '")
+    env.leading_delimiters = "^[" .. delim:gsub("(%W)", "%%%1") .. "]+"
 end
 
 function top.fini(env)
@@ -157,14 +164,15 @@ local function mark_fixed(env, cand, is_char)
     end
 end
 
-function top.func(input, seg, env)
-    top.output_begin(env)
+function top.func(raw_input, seg, env)
+    top.output_begin(env, seg)
 
     -- 每 10% 的翻譯觸發一次 GC
     if math.random() < 0.1 then
         collectgarbage()
     end
 
+    local input = raw_input:gsub(env.leading_delimiters, "")
     local input_len = utf8.len(input)
     local inflexible = env.engine.context:get_option("inflexible")
     local suppress_smart = env.disable_sentence_candidates_upto >= input_len
@@ -365,14 +373,17 @@ function top.func(input, seg, env)
 end
 
 -- | 每次 translation 開始前應該初始化 output 狀態
-function top.output_begin(env)
+function top.output_begin(env, seg)
     env.output_i = 0
     env.output_injected_secondary = {}
+    env.output_seg = seg
 end
 
 -- | 支持候選注入的 yield
 function top.output(env, cand)
     -- 注意：需要保證 spelling hint 僅對 3 字以下詞開啓
+    cand._start = env.output_seg._start                  -- output_seg._start >= cand._start
+    cand._end = math.min(env.output_seg._end, cand._end) -- 保證後續未翻譯的輸入不被誤吞
     yield(cand)
     env.output_i = env.output_i + 1
     if env.output_i == 1 then
