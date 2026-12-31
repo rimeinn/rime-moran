@@ -1,7 +1,7 @@
 schema:
   schema_id: moran
   name: 魔然
-  version: "20261230"
+  version: "20261231"
   author:
     - 自然碼發明人：周志農
     - 方案製作：ksqsf
@@ -134,7 +134,7 @@ smart:         # 整句輸入模式設置，在 top_translator 中被調用
   prism: moran
   initial_quality: 5
   max_homophones: 7
-  spelling_hints: 3
+  spelling_hints: 3  # 若未開啓詞輔時可能被 translator 自動修改爲 0
   contextual_suggestions: true
   preedit_format:
     - xform/([a-z][a-z][a-z][a-z])o/$1°/

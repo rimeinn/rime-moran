@@ -511,24 +511,25 @@ end
 
 
 --- charset comment filter
-local function charset_comment_filter(input,env)
-  local b = env.engine.context:get_option("unicode_comment")--開關狀態
+local function charset_comment_filter(input)
   for cand in input:iter() do
-    if b then
-     for s, r in pairs(charset) do
-       if (exists(is_charset(s), cand.text)) then
-         local comment = cand.comment .. " " .. s
-         yield(ShadowCandidate(cand, cand.type, cand.text, comment))
-         break
-       end--if
-      end--for
-     end--if
-      yield(cand)
-   end
+    for s in pairs(charset) do
+      if exists(is_charset(s), cand.text) then
+        local comment = cand.comment .. " " .. s
+        yield(ShadowCandidate(cand, cand.type, cand.text, comment))
+        break
+      end
+    end
+    yield(cand)
+  end
 end
 
-
-return charset_comment_filter
+return {
+    func = charset_comment_filter,
+    tags_match = function(_, env)
+        return env.engine.context:get_option("unicode_comment")
+    end,
+}
 
 -- Local Variables:
 -- lua-indent-level: 2

@@ -44,22 +44,21 @@ local function C2U(char)
     return unicode_h
 end
 
-local function unicode_display_filter(input, env)
-    local context = env.engine.context
-    local input_text = context.input
-    local udpf_switch = context:get_option("unicode_comment")
+local function unicode_display_filter(input)
     for cand in input:iter() do
-        if #input_text >= 1 and udpf_switch then
-            local char = cand.text
-            if utf8.len(char) == 1 then
-                local unicode_h = C2U(char)
-                --yield(Candidate(input_text, cand.start, cand._end, cand.text, cand.comment.."["..unicode_h.."]"))    --DEL
-                local comment = cand.comment.."[U+"..unicode_h.."]"
-                yield(ShadowCandidate(cand, cand.type, cand.text, comment))
-            end  --if
-        end  --if
+        local char = cand.text
+        if utf8.len(char) == 1 then
+            local comment = cand.comment .. "[U+" .. C2U(char) .. "]"
+            yield(ShadowCandidate(cand, cand.type, char, comment))
+        end
         yield(cand)
-    end  --for
+    end
 end
 
-return unicode_display_filter
+return {
+    func = unicode_display_filter,
+    tags_match = function(_, env)
+        local context = env.engine.context
+        return context:get_option("unicode_comment") and #context.input > 0
+    end,
+}

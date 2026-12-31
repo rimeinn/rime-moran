@@ -157,27 +157,19 @@ end
 function Capitalizer.fini(env)
 end
 
-function Capitalizer.func(t_input, env)
-    local composition = env.engine.context.composition
-    if composition:empty() then
-        return
-    end
-
-    local segmentation = composition:toSegmentation()
-    local seg = segmentation:back()
-    local iter = moran.iter_translation(t_input)
+function Capitalizer.tags_match(seg, env)
     if not seg:has_tag("english") then
-        moran.yield_all(iter)
-        return
+        return false
     end
+    local input = env.engine.context.composition:toSegmentation().input:sub(seg._start + 1, seg._end)
+    return #input > 0 and not input:match("^[a-z]+$")
+end
 
-    -- If input is non-proper, do nothing.
+function Capitalizer.func(t_input, env)
+    local segmentation = env.engine.context.composition:toSegmentation()
+    local seg = segmentation:back()
     local input = segmentation.input:sub(seg._start + 1, seg._end)
-    if #input == 0 or input:match("^[a-z]+$") then
-        moran.yield_all(iter)
-        return
-    end
-
+    local iter = moran.iter_translation(t_input)
     local input_all_caps = input:match("^[A-Z]+$")
     local input_only_first_cap = not input_all_caps and input:match("^[A-Z][a-z]*$")
 
