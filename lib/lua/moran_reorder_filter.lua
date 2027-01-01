@@ -1,10 +1,12 @@
 -- Moran Reorder Filter
--- Copyright (c) 2023, 2024, 2025, 2026 ksqsf
+-- Copyright (c) 2023--2027 ksqsf
 --
--- Ver: 0.3.3
+-- Ver: 0.3.4
 --
 -- This file is part of Project Moran
 -- Licensed under GPLv3
+--
+-- 0.3.4: 適配翻譯器剝離前導分隔符的變更。
 --
 -- 0.3.3: 適配 `f 標記。
 --
@@ -55,6 +57,8 @@ function Top.init(env)
     env.reorder_threshold = 50
     env.quick_code_indicator = env.engine.schema.config:get_string("moran/quick_code_indicator") or "⚡️"
     env.pin_indicator = env.engine.schema.config:get_string("moran/pin/indicator") or "📌"
+    local delim = env.engine.schema.config:get_string("speller/delimiter") or " '"
+    env.leading_delimiters = "^[" .. delim:gsub("(%W)", "%%%1") .. "]+"
 end
 
 function Top.fini(env)
@@ -191,7 +195,7 @@ end
 function Top.try_yield_match(env, ctx, fcand)
     for si = #ctx.smart_list, 1, -1 do
         local scand = ctx.smart_list[si]
-        if Top.candidate_match(scand, fcand) then
+        if Top.candidate_match(env, scand, fcand) then
             Top.yield_smart_in_place_of_fixed(env, scand, fcand)
             table.remove(ctx.smart_list, si)
             return true
@@ -226,11 +230,11 @@ end
 --- 檢查 scand 是否可以替代 fcand 。
 ---
 --- Preedit 檢查確保 scand 不單單對應於從輸入的前綴。
-function Top.candidate_match(scand, fcand)
+function Top.candidate_match(env, scand, fcand)
     if scand.text ~= fcand.text or is_fixed_marker(scand.comment) then
         return false
     end
-    local spreedit = scand.preedit
+    local spreedit = scand.preedit:gsub(env.leading_delimiters, "")
     local fpreedit = fcand.preedit
     if spreedit == fpreedit then
         return true
