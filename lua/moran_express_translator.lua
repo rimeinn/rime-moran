@@ -219,7 +219,7 @@ local function output_fixed(env, code, seg, input_len, is_sentence_making)
     end
 end
 
--- 動詞模式下，將指定的碼表候選注入首選之後。
+-- | 動詞模式下，將指定的碼表候選注入首選之後。
 local function prepare_injections(env, fixed_input, fixed_seg, is_sentence_making)
     local deferred = {}
     local priority = env.inject_prioritize
@@ -241,6 +241,7 @@ local function prepare_injections(env, fixed_input, fixed_seg, is_sentence_makin
     end
 end
 
+-- | 輸出詞輔候選。
 local function output_word_filter(env, raw_input, seg, input_len)
     -- 詞輔在正常輸出之前，以提高其優先級
     if env.enable_word_filter and (input_len == 5 or input_len == 7) then
@@ -267,6 +268,7 @@ local function output_word_filter(env, raw_input, seg, input_len)
     end
 end
 
+-- | 輸出整句候選。
 local function output_smart(env, raw_input, seg, fixed_input, input_len)
     -- smart 在 fixed 之後輸出。
     -- 當需要詞輔時，保留 comment，以「提前」（用戶輸入詞輔前）提示輔助碼。
@@ -338,8 +340,11 @@ function top.func(raw_input, seg, env)
         collectgarbage()
     end
 
+    -- 不帶前導分隔符的輸入，給 fixed 用
     local fixed_input, fixed_seg = fixed_query_args(env, raw_input, seg)
+    -- 大部分邏輯判斷應該忽略前導分隔符
     local input_len = utf8.len(fixed_input)
+
     local is_sentence_making = env.engine.context.input ~= raw_input
     local suppress_smart = env.disable_sentence_candidates_upto >= input_len
 
