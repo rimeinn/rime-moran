@@ -1,10 +1,12 @@
 -- Moran Translator (for Express Editor)
--- Copyright (c) 2023, 2024, 2025, 2026 ksqsf
+-- Copyright (c) 2023--2027 ksqsf
 --
--- Ver: 0.12.4
+-- Ver: 0.13.0
 --
 -- This file is part of Project Moran
 -- Licensed under GPLv3
+--
+-- 0.13.0: 重構。
 --
 -- 0.12.4: 修復前導分隔符未被剝離的問題。
 --
@@ -152,7 +154,7 @@ function top.init(env)
     env.output_seg = nil
 
     -- 其他配置
-    local delim = (env.engine.schema.config:get_string("speller/delimiters") or " '")
+    local delim = (env.engine.schema.config:get_string("speller/delimiter") or " '")
     env.leading_delimiters = "^[" .. delim:gsub("(%W)", "%%%1") .. "]+"
 end
 
@@ -172,6 +174,162 @@ local function mark_fixed(env, cand, is_char)
     end
 end
 
+local function strip_leading_delimiters(env, input)
+    return (input:gsub(env.leading_delimiters, ""))
+end
+
+-- 碼表按 segment.start + input.length 計算候選終點。
+-- smart 則使用原始輸入，以保留正確的音節圖。
+local function fixed_query_args(env, input, seg)
+    local code = strip_leading_delimiters(env, input)
+    if #code == #input then
+        return code, seg
+    end
+    local fixed_seg = Segment(seg._start + #input - #code, seg._end)
+    fixed_seg.tags = seg.tags
+    return code, fixed_seg
+end
+
+local function output_fixed(env, code, seg, input_len, is_sentence_making)
+    if is_sentence_making and not env.quick_code_in_sentence_making then
+        return
+    end
+    local fixed_res = env.fixed:query(code, seg)
+    if fixed_res == nil then
+        return
+    end
+    if input_len == 4 and not env.engine.context:get_option("inflexible") then
+        return
+    end
+    if input_len > 4 and is_sentence_making then
+        return
+    end
+
+    for cand in fixed_res:iter() do
+        local len = utf8.len(cand.text)
+        if input_len == 4 then
+            -- 固詞模式默認只輸出二字詞，按配置加入單字及長詞。
+            if len == 2 or (len == 1 and env.inject_fixed_chars)
+                or (len > 2 and env.inject_fixed_words) then
+                top.output_from_fixed(env, cand, is_sentence_making)
+            end
+        elseif not is_sentence_making or len == 1 then
+            top.output_from_fixed(env, cand, is_sentence_making)
+        end
+    end
+end
+
+-- 動詞模式下，將指定的碼表候選注入首選之後。
+local function prepare_injections(env, fixed_input, fixed_seg, is_sentence_making)
+    local deferred = {}
+    local priority = env.inject_prioritize
+    for cand in moran.query_translation(env.fixed, fixed_input, fixed_seg, nil) do
+        local len = utf8.len(cand.text)
+        if (env.inject_fixed_chars and len == 1) or
+            (env.inject_fixed_words and len > 2 and not is_sentence_making) then
+            local kind = len == 1 and kChar or kWord
+            mark_fixed(env, cand:get_genuine(), len == 1)
+            if priority == kAny or priority == kind then
+                table.insert(env.output_injected_secondary, cand)
+            else
+                table.insert(deferred, cand)
+            end
+        end
+    end
+    for _, cand in ipairs(deferred) do
+        table.insert(env.output_injected_secondary, cand)
+    end
+end
+
+local function output_word_filter(env, raw_input, seg, input_len)
+    -- 詞輔在正常輸出之前，以提高其優先級
+    if env.enable_word_filter and (input_len == 5 or input_len == 7) then
+        local real_input = raw_input:sub(1, -2)
+        local user_ac = raw_input:sub(-1)
+        local iter = top.raw_query_smart(env, real_input, seg, true)
+        for cand in iter do
+            local preedit = strip_leading_delimiters(env, cand.preedit)
+            local len_match = (input_len == 7 and #preedit == 8) or (input_len == 5 and #preedit == 5)
+            local idx = len_match and cand.comment:find(user_ac)
+            local only_sp = (preedit:sub(3,3) == ' ') and (#preedit < 6 or preedit:sub(6,6) == ' ')
+            if only_sp and idx then
+                cand._end = cand._end + 1
+                cand.preedit = raw_input
+                if env.word_filter_match_indicator then
+                    cand.comment = env.word_filter_match_indicator
+                end
+                top.output(env, cand)
+            end
+            if #preedit <= 2 then
+                break
+            end
+        end
+    end
+end
+
+local function output_smart(env, raw_input, seg, fixed_input, input_len)
+    -- smart 在 fixed 之後輸出。
+    -- 當需要詞輔時，保留 comment，以「提前」（用戶輸入詞輔前）提示輔助碼。
+    local smart_iter = top.raw_query_smart(env, raw_input, seg, env.enable_word_filter and env.enable_aux_hint)
+    local ijrq_enabled = env.ijrq_enable
+        and ((input_len == 4) or (input_len == 5 and fixed_input:sub(5,5) == env.ijrq_suffix))
+    if not ijrq_enabled then
+        -- 不啓用出簡讓全時
+        for cand in smart_iter do
+            top.output(env, cand)
+        end
+    else
+        -- 啓用出簡讓全時
+        local immediate_set = {}
+        local deferred_set = {}
+        for cand in smart_iter do
+            local cand_len = utf8.len(cand.text)
+            local defer = false
+            -- 如果輸出有詞，說明在拼詞，用戶很可能要使用高頻字，故此時停止出簡讓全。
+            if (ijrq_enabled and cand_len > 1) then
+                ijrq_enabled = false
+            end
+            if (ijrq_enabled and cand_len == 1) then
+                local fixed_codes = env.rfixed():lookup(cand.text)
+                for code in fixed_codes:gmatch("%S+") do
+                    if #code < 4
+                        and string.sub(fixed_input, 1, #code) == code
+                    then
+                        defer = true
+                        if env.ijrq_hint and not env.enable_quick_code_hint
+                            and strip_leading_delimiters(env, cand.preedit):sub(1, 4) == fixed_input:sub(1, 4) then
+                            cand.comment = code
+                        end
+                        break
+                    end
+                end
+            end
+            if (not defer) then
+                table.insert(immediate_set, cand)
+            else
+                table.insert(deferred_set, cand)
+            end
+            if not ijrq_enabled and #immediate_set >= env.ijrq_defer then
+                break
+            end
+        end
+        for i = 1, math.min(env.ijrq_defer, #immediate_set) do
+            top.output(env, immediate_set[i])
+        end
+        for i = 1, #deferred_set do
+            top.output(env, deferred_set[i])
+        end
+        for i = math.min(env.ijrq_defer, #immediate_set) + 1, #immediate_set do
+            top.output(env, immediate_set[i])
+        end
+        if not ijrq_enabled then
+            for cand in smart_iter do
+                top.output(env, cand)
+            end
+        end
+    end
+end
+
 function top.func(raw_input, seg, env)
     top.output_begin(env, seg)
 
@@ -180,201 +338,27 @@ function top.func(raw_input, seg, env)
         collectgarbage()
     end
 
-    local input = raw_input:gsub(env.leading_delimiters, "")
-    local input_len = utf8.len(input)
-    local inflexible = env.engine.context:get_option("inflexible")
+    local fixed_input, fixed_seg = fixed_query_args(env, raw_input, seg)
+    local input_len = utf8.len(fixed_input)
+    local is_sentence_making = env.engine.context.input ~= raw_input
     local suppress_smart = env.disable_sentence_candidates_upto >= input_len
 
-    -- 用戶尚未選過字時，調用碼表。
-    local is_sentence_making = not (env.engine.context.input == input)
-    if not is_sentence_making or env.quick_code_in_sentence_making then
-        local fixed_res = env.fixed:query(input, seg)
-        -- 如果輸入長度爲 4，只輸出 2 字詞。
-        if fixed_res ~= nil then
-            if (input_len == 4) then
-                if inflexible and env.inject_fixed_words and env.inject_fixed_chars then
-                    -- 如果固詞, inject_fixed_words 和 inject_fixed_chars 同時打開，則理解爲掛接用法，直接輸出碼表。
-                    for cand in fixed_res:iter() do
-                        top.output_from_fixed(env, cand, is_sentence_making)
-                    end
-                elseif inflexible and env.inject_fixed_words then
-                    -- 固詞 + 長詞 = 只有詞
-                    for cand in fixed_res:iter() do
-                        if utf8.len(cand.text) > 1 then
-                            top.output_word_from_fixed(env, cand, is_sentence_making)
-                        end
-                    end
-                elseif inflexible and env.inject_fixed_chars then
-                    -- 固詞 + 單字 = 只有單字和二字詞
-                    for cand in fixed_res:iter() do
-                        local cand_len = utf8.len(cand.text)
-                        if cand_len == 1 then
-                            top.output_char_from_fixed(env, cand)
-                        elseif cand_len == 2 then
-                            top.output_word_from_fixed(env, cand, is_sentence_making)
-                        end
-                    end
-                elseif inflexible then
-                    -- 如果只打開固詞模式，則 *只* 優先輸出 2 字詞
-                    for cand in fixed_res:iter() do
-                        local cand_len = utf8.len(cand.text)
-                        if cand_len == 2 then
-                            top.output_word_from_fixed(env, cand, is_sentence_making)
-                        end
-                    end
-                else
-                    -- 否則，什麼都不輸出。
-                end
-            elseif input_len < 4 then          -- 造句模式下，只使用固定單字（詞語無法固定）
-                for cand in fixed_res:iter() do
-                    if not is_sentence_making or utf8.len(cand.text) == 1 then
-                        top.output_from_fixed(env, cand, is_sentence_making)
-                    end
-                end
-            elseif not is_sentence_making then  -- input_len > 4，輸出所有
-                for cand in fixed_res:iter() do
-                    top.output_from_fixed(env, cand, is_sentence_making)
-                end
-            end
-        end
+    output_fixed(env, fixed_input, fixed_seg, input_len, is_sentence_making)
+    if env.output_i == 0 and input_len == 4 then
+        prepare_injections(env, fixed_input, fixed_seg, is_sentence_making)
     end
-
-    local fixed_triggered = env.output_i > 0
-
-    -- 注入到首選後的選項
-    -- 目前的用例：在動詞模式下處理 inject_fixed_chars 和 inject_fixed_words
-    -- 注意，爲了提高常規情況（inject_prioritize = kAny）的性能，
-    -- (1) 在此種情況下，下面的代碼會直接修改 env.output_injected_secondary
-    -- (2) inject_prioritize != kAny 時會先把結果寄存在 inject_chars 和 inject_words 中
-    --     在遍歷完成後才得到 env.output_injected_secondary
-    env.output_injected_secondary = {}
-    local inject_has_priority = env.inject_prioritize and (env.inject_prioritize ~= kAny)
-    local inject_chars = {}  -- valid only when inject_has_priority
-    local inject_words = {}  -- valid only when inject_has_priority
-    local num_injections = 0 -- valid only when inject_has_priority
-    if (not fixed_triggered and input_len == 4) then
-        for cand in moran.query_translation(env.fixed, input, seg, nil) do
-            local cand_len = utf8.len(cand.text)
-            if (env.inject_fixed_chars and cand_len == 1) or (env.inject_fixed_words and cand_len > 2 and not is_sentence_making) then
-                mark_fixed(env, cand:get_genuine(), cand_len == 1)
-                if not inject_has_priority then
-                    table.insert(env.output_injected_secondary, cand)
-                else
-                    num_injections = num_injections + 1
-                    if cand_len == 1 then
-                        inject_chars[num_injections] = cand
-                    else
-                        inject_words[num_injections] = cand
-                    end
-                end
-            end
-        end
-    end
-    if inject_has_priority then
-        if env.inject_prioritize == kChar then
-            env.output_injected_secondary = top.append_lists(num_injections, inject_chars, inject_words)
-        elseif env.inject_prioritize == kWord then
-            env.output_injected_secondary = top.append_lists(num_injections, inject_words, inject_chars)
-        else
-            log.error("env.inject_prioritize has an invalid value: " .. tostring(env.inject_prioritize))
-        end
-    end
-
-    -- 詞輔在正常輸出之前，以提高其優先級
-    if env.enable_word_filter and not suppress_smart and (input_len == 5 or input_len == 7) then
-        local real_input = input:sub(1, input_len - 1)
-        local user_ac = input:sub(input_len, input_len)
-        local iter = top.raw_query_smart(env, real_input, seg, true)
-        for cand in iter do
-            local len_match = (input_len == 7 and #cand.preedit == 8) or (input_len == 5 and #cand.preedit == 5)
-            local idx = len_match and cand.comment:find(user_ac)
-            local only_sp = (cand.preedit:sub(3,3) == ' ') and (#cand.preedit < 6 or cand.preedit:sub(6,6) == ' ')
-            if only_sp and idx then
-                cand._end = cand._end + 1
-                cand.preedit = input
-                if env.word_filter_match_indicator then
-                    cand.comment = env.word_filter_match_indicator
-                end
-                top.output(env, cand)
-            end
-            if #cand.preedit <= 2 then
-                break
-            end
-        end
-    end
-
-    -- smart 在 fixed 之後輸出。
-    -- 當需要詞輔時，保留 comment，以「提前」（用戶輸入詞輔前）提示輔助碼。
-    local smart_iter = nil
     if not suppress_smart then
-        smart_iter = top.raw_query_smart(env, input, seg, env.enable_word_filter and env.enable_aux_hint)
-    end
-    if smart_iter ~= nil then
-        local ijrq_enabled = env.ijrq_enable
-            and ((input_len == 4) or (input_len == 5 and input:sub(5,5) == env.ijrq_suffix))
-        if not ijrq_enabled then
-            -- 不啓用出簡讓全時
-            for cand in smart_iter do
-                top.output(env, cand)
-            end
-        else
-            -- 啓用出簡讓全時
-            local immediate_set = {}
-            local deferred_set = {}
-            for cand in smart_iter do
-                local cand_len = utf8.len(cand.text)
-                local defer = false
-                -- 如果輸出有詞，說明在拼詞，用戶很可能要使用高頻字，故此時停止出簡讓全。
-                if (ijrq_enabled and cand_len > 1) then
-                    ijrq_enabled = false
-                end
-                if (ijrq_enabled and cand_len == 1) then
-                    local fixed_codes = env.rfixed():lookup(cand.text)
-                    for code in fixed_codes:gmatch("%S+") do
-                        if #code < 4
-                            and string.sub(input, 1, #code) == code
-                        then
-                            defer = true
-                            if env.ijrq_hint and cand.preedit:sub(1,4) == input:sub(1,4) and not env.enable_quick_code_hint then
-                                cand.comment = code
-                            end
-                            break
-                        end
-                    end
-                end
-                if (not defer) then
-                    table.insert(immediate_set, cand)
-                else
-                    table.insert(deferred_set, cand)
-                end
-                if not ijrq_enabled and #immediate_set >= env.ijrq_defer then
-                    break
-                end
-            end
-            for i = 1, math.min(env.ijrq_defer, #immediate_set) do
-                top.output(env, immediate_set[i])
-            end
-            for i = 1, #deferred_set do
-                top.output(env, deferred_set[i])
-            end
-            for i = math.min(env.ijrq_defer, #immediate_set) + 1, #immediate_set do
-                top.output(env, immediate_set[i])
-            end
-            if not ijrq_enabled then
-                for cand in smart_iter do
-                    top.output(env, cand)
-                end
-            end
-        end
+        output_word_filter(env, raw_input, seg, input_len)
+        output_smart(env, raw_input, seg, fixed_input, input_len)
     end
 
-    -- 最后：如果 smart 輸出爲空，並且 fixed 之前沒有調用過，此時再嘗試調用一下
+    -- 若前面都沒有輸出候選，放寬碼表候選的限制。
     if env.output_i == 0 then
-        for cand in moran.query_translation(env.fixed, input, seg, nil) do
+        for cand in moran.query_translation(env.fixed, fixed_input, fixed_seg, nil) do
             local is_char = utf8.len(cand.text) == 1
             if not is_sentence_making or is_char then
                 mark_fixed(env, cand, is_char)
-                yield(cand)
+                top.output(env, cand)
             end
         end
     end
@@ -390,7 +374,7 @@ end
 -- | 支持候選注入的 yield
 function top.output(env, cand)
     -- 注意：需要保證 spelling hint 僅對 3 字以下詞開啓
-    cand._start = env.output_seg._start                  -- output_seg._start >= cand._start
+    cand._start = env.output_seg._start                  -- 消耗前導分隔符
     cand._end = math.min(env.output_seg._end, cand._end) -- 保證後續未翻譯的輸入不被誤吞
     yield(cand)
     env.output_i = env.output_i + 1
@@ -398,29 +382,17 @@ function top.output(env, cand)
         -- drain injected cands
         local cands = env.output_injected_secondary
         env.output_injected_secondary = {}
-        for i, c in pairs(cands) do
+        for _, c in ipairs(cands) do
             top.output(env, c)
         end
     end
 end
 
-function top.output_char_from_fixed(env, cand)
-    mark_fixed(env, cand, true)
-    top.output(env, cand)
-end
-
-function top.output_word_from_fixed(env, cand, is_sentence_making)
-    if not is_sentence_making or utf8.len(cand.text) == 2 then
-        cand.comment = env.quick_code_indicator
-        top.output(env, cand)
-    end
-end
-
 function top.output_from_fixed(env, cand, is_sentence_making)
-    if utf8.len(cand.text) == 1 then
-        top.output_char_from_fixed(env, cand)
-    else
-        top.output_word_from_fixed(env, cand, is_sentence_making)
+    local len = utf8.len(cand.text)
+    if not is_sentence_making or len == 1 or len == 2 then
+        mark_fixed(env, cand, len == 1)
+        top.output(env, cand)
     end
 end
 
@@ -444,22 +416,6 @@ function top.raw_query_smart(env, input, seg, with_comment)
         return cand
     end
     return moran.query_translation(env.smart, input, seg, transform)
-end
-
--- Merge non-nil values in l1 and l2 into a new list.
-function top.append_lists(max, l1, l2)
-    local result = {}
-    for i = 1, max do
-        if l1[i] ~= nil then
-            table.insert(result, l1[i])
-        end
-    end
-    for i = 1, max do
-        if l2[i] ~= nil then
-            table.insert(result, l2[i])
-        end
-    end
-    return result
 end
 
 return top
