@@ -53,6 +53,10 @@ deploy:
         assert: eq(commit, ".5")
       - send: wz'wz{Tab}1
         assert: eq(cand[1].text, '位') and eq(cand[1].comment, '⚡️')
+      - send: vu'chv{Tab}11
+        assert: eq(commit, '主艙') and eq(cand[1], nil)
+      - send: vu'chv{Tab}1
+        assert: eq(cand[1].text, '艙') and eq(cand[1].comment, '⚡️')
 
   std_t2s:
     options:
@@ -185,6 +189,10 @@ deploy:
         assert: eq(cand[1].text, "鏈接") and eq(cand[1].comment, "")
       - send: lmjxz
         assert: eq(cand[1].text, "連接") and eq(cand[1].comment, "🎯")
+      - send: vu'lmjxz{Tab}1
+        assert: eq(cand[1].text, "連接") and eq(cand[1].comment, "🎯")
+      - send: vu'lmjxz{Tab}11
+        assert: eq(commit, '主連接') and eq(cand[1], nil)
 
   word_ijrq:
     patch:
